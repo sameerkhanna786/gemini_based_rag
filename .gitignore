@@ -6,6 +6,7 @@
 # Python
 __pycache__/
 *.py[cod]
+.DS_Store
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -15,11 +16,17 @@ build/
 dist/
 *.egg-info/
 
-# Local paper corpus and generated indexes
-papers/
+# Local scratch files and non-canonical downloads
 pdfs/
-vector_db/
 indexes/
 *.pdf
 *.npy
 *.npz
+
+# Curated example corpus and lightweight TF-IDF index are committed.
+!papers/REF_*.pdf
+!papers/numbered/REF_*.pdf
+!vector_db/
+vector_db/*
+!vector_db/fetal_mri/
+!vector_db/fetal_mri/**

@@ -7,6 +7,12 @@ class ChunkingTest(unittest.TestCase):
     def test_normalize_text_repairs_line_break_hyphenation(self):
         self.assertEqual(normalize_text("bio-\nmetry\n measurement"), "biometry measurement")
 
+    def test_normalize_text_repairs_common_pdf_artifacts(self):
+        self.assertEqual(
+            normalize_text("ﬁndings\u00a0and risk\u2011stratiﬁcation"),
+            "findings and risk-stratification",
+        )
+
     def test_chunk_pages_preserves_page_range_and_overlap(self):
         pages = [
             (1, " ".join(f"alpha{i}" for i in range(60))),

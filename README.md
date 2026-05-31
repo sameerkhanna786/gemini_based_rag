@@ -18,14 +18,18 @@ generic enough to reuse with other PDF folders.
 
 ## What Gets Committed
 
-The repo commits source code, manifests, tests, and small JSON reports. It does not commit:
+The repo commits a ready-to-use teaching corpus:
+
+- source code, manifests, tests, and JSON reports
+- canonical PDFs under `papers/REF_###.pdf`
+- the numbered corpus view under `papers/numbered/`
+- the rebuilt lightweight TF-IDF index under `vector_db/fetal_mri/`
+
+It does not commit:
 
 - `.env.local` or any API key
-- downloaded PDFs
-- generated TF-IDF/vector indexes
-
-Those files are ignored because PDF licenses and derived text/index files may not be safe to
-publish. Build them locally or inside your deployment environment.
+- ad hoc duplicate publisher downloads with non-canonical filenames
+- scratch indexes outside `vector_db/fetal_mri/`
 
 ## Quick Start
 
@@ -57,8 +61,8 @@ papers/
   REF_014.pdf
 ```
 
-For this example corpus, `papers/numbered/` is a local numbered-only view of the downloaded
-reference PDFs. It is ignored by git.
+For this example corpus, `papers/numbered/` is a numbered-only view of the canonical
+reference PDFs. It is committed so the included index can be used immediately.
 
 ## Download Open PDFs
 
@@ -80,14 +84,11 @@ python3 -m fetal_rag fetch-references \
 The fetcher does not bypass paywalls, login walls, or bot-gated publisher pages. Failures are
 recorded in the report so you can add PDFs manually if you have access and permission.
 
-Refresh the ignored numbered-only PDF view before building the example corpus:
+If you download publisher-named PDFs manually, add their mapping to
+`data/pdf_aliases.json` and refresh the canonical numbered corpus:
 
 ```bash
-mkdir -p papers/numbered
-find papers/numbered -maxdepth 1 -type l -name 'REF_*.pdf' -delete
-for f in papers/REF_*.pdf; do
-  ln -sfn "../$(basename "$f")" "papers/numbered/$(basename "$f")"
-done
+python3 scripts/sync_numbered_papers.py
 ```
 
 ## Build The RAG Index
@@ -108,7 +109,7 @@ Default chunking is designed for RAG:
 - long table-like text is split so chunks stay bounded
 - every chunk stores source ID, source title, page range, word count, and strategy metadata
 
-Generated index files:
+Committed index files:
 
 ```text
 vector_db/fetal_mri/chunks.jsonl
@@ -173,17 +174,18 @@ for context in answer.contexts:
 ## Evaluate The RAG
 
 The project includes a small grounded QA evaluator. It reads questions from
-`data/qa_eval_questions.json`, retrieves contexts, asks Gemini, and checks:
+`data/qa_eval_questions.json` and can run in two modes:
 
-- expected source PDFs were retrieved
-- the answer includes citations
-- required facts from the PDF text are present
+- deterministic mode checks that expected source PDFs were retrieved and required facts
+  are present in the retrieved PDF chunks
+- optional live mode asks Gemini, then checks citations and required answer facts
 
-Run retrieval-only checks:
+Run deterministic retrieval and context-fact checks:
 
 ```bash
 python3 scripts/evaluate_grounded_qa.py \
   --retrieval-only \
+  --validate-context-terms \
   --index-dir vector_db/fetal_mri \
   --questions data/qa_eval_questions.json \
   --report data/qa_eval_retrieval_only_report.json
@@ -195,24 +197,32 @@ Run full LLM checks:
 python3 scripts/evaluate_grounded_qa.py \
   --index-dir vector_db/fetal_mri \
   --questions data/qa_eval_questions.json \
-  --report data/qa_eval_report.json
+  --report data/qa_eval_live_report.json
 ```
 
 The script sleeps between LLM calls by default to stay friendlier to free-tier rate limits.
+Free-tier Gemini quota can still stop the live evaluation; the deterministic retrieval/context
+check is the committed CI-friendly gate.
+
+Run the full corpus audit:
+
+```bash
+python3 scripts/audit_corpus.py
+```
 
 ## Current Example Corpus Status
 
 Current local reports show:
 
 - 49 numbered references in the manifest
-- 27 PDFs downloaded locally
-- 27 PDFs chunked successfully
-- 673 chunks in the rebuilt TF-IDF index
-- 17,941 TF-IDF vocabulary terms
-- retrieval validation passed 17/17 checks
-- Gemini grounded QA evaluation passed 5/5 checks
-- 22 references still unresolved because no open PDF was found or the publisher returned
-  non-PDF/403/bot-gated content
+- 44 PDFs committed locally
+- 44 PDFs chunked successfully
+- 930 chunks in the rebuilt TF-IDF index
+- 21,665 TF-IDF vocabulary terms
+- title-based retrieval validation passed 44/44 checks
+- deterministic grounded QA retrieval/context validation passed 10/10 checks
+- no live Gemini calls are required for the committed test suite
+- 5 references remain unresolved: `REF_020`, `REF_029`, `REF_036`, `REF_039`, `REF_044`
 
 Detailed reports:
 
@@ -222,6 +232,7 @@ data/numbered_pdf_coverage_report.json
 data/numbered_pdf_download_report.json
 data/retrieval_validation_report.json
 data/qa_eval_report.json
+data/qa_eval_retrieval_only_report.json
 ```
 
 ## Hugging Face Spaces
@@ -232,8 +243,8 @@ This repo can run as a Docker Space.
 2. Add `GEMINI_API_KEY` as a Space secret.
 3. Set `RAG_INDEX_DIR=vector_db/fetal_mri`.
 4. Set `RAG_RETRIEVAL_BACKEND=tfidf`.
-5. Build the index in the Space only if you have permission to store the PDFs or derived text
-   there.
+5. Use the committed `vector_db/fetal_mri` index, or rebuild it in the Space if you change
+   the PDFs.
 
 The web app entrypoint is `app.py`, served on port `7860`.
 
@@ -241,11 +252,13 @@ The web app entrypoint is `app.py`, served on port `7860`.
 
 ```bash
 python3 -m unittest discover -s tests
-python3 -m compileall fetal_rag tests
+python3 -m compileall fetal_rag tests scripts
 python3 -m fetal_rag health --index-dir vector_db/fetal_mri
+python3 scripts/audit_corpus.py
 ```
 
-The unit tests do not call Gemini. The evaluator is opt-in because it uses live API quota.
+The unit tests do not call Gemini. The live evaluator is opt-in because it uses live API
+quota.
 
 ## Notes For Students
 

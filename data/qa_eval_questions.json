@@ -33,5 +33,40 @@
     "expected_sources": ["REF_045"],
     "required_terms": ["10", "12.5", "15", "mild", "moderate", "severe"],
     "top_k": 6
+  },
+  {
+    "id": "garel_biometry_parameters",
+    "question": "In Garel's fetal cerebral biometry paper, which MR biometric parameters did the paper analyze?",
+    "expected_sources": ["REF_005"],
+    "required_terms": ["biparietal", "fronto-occipital", "corpus callosum", "atrial", "vermis"],
+    "top_k": 6
+  },
+  {
+    "id": "csp_mri_trend",
+    "question": "In the normal fetal Cavum Septum Pellucidum MRI biometric data paper, what trend did the authors report for CSP width and height between 27 and 42 weeks gestation?",
+    "expected_sources": ["REF_009"],
+    "required_terms": ["decrease", "width", "height", "27", "42"],
+    "top_k": 6
+  },
+  {
+    "id": "dandy_walker_triad",
+    "question": "According to the SMFM Dandy-Walker Malformation consult, what three findings define the classic triad of Dandy-Walker malformation?",
+    "expected_sources": ["REF_023"],
+    "required_terms": ["vermis", "posterior fossa", "fourth ventricle"],
+    "top_k": 6
+  },
+  {
+    "id": "posterior_fossa_growth_trajectories",
+    "question": "In Vatansever et al.'s multidimensional fetal posterior fossa study, what were the main objectives of the fetal neuroimaging study?",
+    "expected_sources": ["REF_010"],
+    "required_terms": ["posterior fossa", "growth", "second", "third", "malformations"],
+    "top_k": 6
+  },
+  {
+    "id": "clivus_supraocciput_angle",
+    "question": "In the clivus-supraocciput angle paper, what practical advantage did the authors describe for this measurement in evaluating the fetal posterior fossa?",
+    "expected_sources": ["REF_048"],
+    "required_terms": ["posterior fossa", "independent", "gestational age"],
+    "top_k": 6
   }
 ]

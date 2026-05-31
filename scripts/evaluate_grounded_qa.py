@@ -35,6 +35,7 @@ def _evaluate_case(
     case: dict[str, Any],
     *,
     retrieval_only: bool,
+    validate_context_terms: bool,
 ) -> dict[str, Any]:
     question = str(case["question"])
     top_k = int(case.get("top_k") or 6)
@@ -42,6 +43,13 @@ def _evaluate_case(
     retrieved_sources = [result.chunk.source_id for result in contexts]
     expected_sources = [str(source) for source in case.get("expected_sources", [])]
     source_pass = all(source in retrieved_sources for source in expected_sources)
+
+    required_terms = [str(term) for term in case.get("required_terms", [])]
+    context_text = "\n".join(result.chunk.text for result in contexts)
+    missing_context_terms = [
+        term for term in required_terms if not _term_present(context_text, term)
+    ]
+    context_term_pass = not missing_context_terms
 
     result: dict[str, Any] = {
         "id": case.get("id", question[:40]),
@@ -51,12 +59,16 @@ def _evaluate_case(
         "source_pass": source_pass,
         "answer": "",
         "citation_pass": retrieval_only,
-        "required_term_pass": retrieval_only,
-        "missing_terms": [],
+        "required_term_pass": context_term_pass if validate_context_terms else retrieval_only,
+        "missing_terms": missing_context_terms if validate_context_terms else [],
+        "context_required_term_pass": context_term_pass,
+        "missing_context_terms": missing_context_terms,
         "error": "",
     }
     if retrieval_only:
-        result["passed"] = source_pass
+        result["passed"] = source_pass and (
+            context_term_pass if validate_context_terms else True
+        )
         return result
 
     try:
@@ -66,7 +78,6 @@ def _evaluate_case(
         result["passed"] = False
         return result
     answer_text = answer.answer
-    required_terms = [str(term) for term in case.get("required_terms", [])]
     missing_terms = [term for term in required_terms if not _term_present(answer_text, term)]
     citation_pass = "[C" in answer_text
     result.update(
@@ -100,6 +111,14 @@ def main() -> int:
         help="Only verify retrieved sources; do not call Gemini.",
     )
     parser.add_argument(
+        "--validate-context-terms",
+        action="store_true",
+        help=(
+            "In retrieval-only mode, also verify required terms are present in "
+            "the retrieved context text."
+        ),
+    )
+    parser.add_argument(
         "--sleep-between",
         type=float,
         default=8.0,
@@ -113,12 +132,20 @@ def main() -> int:
     for index, case in enumerate(questions):
         if index > 0 and not args.retrieval_only and args.sleep_between > 0:
             time.sleep(args.sleep_between)
-        cases.append(_evaluate_case(engine, case, retrieval_only=args.retrieval_only))
+        cases.append(
+            _evaluate_case(
+                engine,
+                case,
+                retrieval_only=args.retrieval_only,
+                validate_context_terms=args.validate_context_terms,
+            )
+        )
     report = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "index_dir": args.index_dir,
         "questions": args.questions,
         "retrieval_only": args.retrieval_only,
+        "validate_context_terms": args.validate_context_terms,
         "passed": sum(1 for case in cases if case["passed"]),
         "failed": sum(1 for case in cases if not case["passed"]),
         "cases": cases,

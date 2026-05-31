@@ -1,266 +1,996 @@
 {
-  "generated_at": "2026-05-31T19:13:39.524885+00:00",
+  "generated_at": "2026-05-31T20:17:12.661764+00:00",
   "index_dir": "vector_db/fetal_mri",
   "retrieval_backend": "tfidf",
+  "validation_type": "title_lookup_all_indexed_references",
+  "top_k": 10,
   "checks": [
     {
-      "name": "automated_biometry_reporting",
-      "question": "automated fetal brain biometry reporting 3-dimensional T2-weighted MRI 20-40 weeks gestational age",
+      "name": "title_lookup_REF_001",
+      "question": "Ng YS, Quadri B, Baker C, et al. Use of Web-Based Calculator for the Implementation of ACR TI-RADS Risk-Stratification System. J Digit Imaging. 2022;35(1):21-28.",
+      "expected_source_id": "REF_001",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_001",
+          "score": 0.37680446499878917,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_001:0000:53704f7f716c5405"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_001",
+          "score": 0.3653616035897218,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_001:0005:ec23fd6d81846e68"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_001",
+          "score": 0.351348694946765,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_001:0006:e4d2079d52532307"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_001",
+          "score": 0.3369585831552701,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_001:0009:7021ca8d30113f52"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_001",
+          "score": 0.333374231949956,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_001:0008:2537fc01c64564a5"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_001",
+          "score": 0.3172423371568611,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_001:0003:3b35f4ae79f5af11"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_001",
+          "score": 0.30374089020867107,
+          "page_start": 3,
+          "page_end": 5,
+          "chunk_id": "REF_001:0004:431a816b2a258fd9"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_001",
+          "score": 0.28319521941627973,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_001:0001:9a99685601f6b850"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_001",
+          "score": 0.2707971020148149,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_001:0007:b65f2ce425afe78b"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_001",
+          "score": 0.23616479613973682,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_001:0002:042d92bb2c2f4eab"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_002",
+      "question": "Luis A, Uus A, Matthew J, et al. Towards automated fetal brain biometry reporting for 3-dimensional T2-weighted 0.55-3T magnetic resonance imaging at 20-40 weeks gestational age range. Pediatr Radiol. 2025;55:366-383.",
       "expected_source_id": "REF_002",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_002",
-          "score": 0.257999808072295,
-          "page_start": 2,
-          "page_end": 2,
-          "chunk_id": "REF_002:0001:44ae9cc4e4633c05"
+          "score": 0.31732672701082704,
+          "page_start": 18,
+          "page_end": 18,
+          "chunk_id": "REF_002:0022:0aaa33afabd501d9"
         },
         {
           "rank": 2,
           "source_id": "REF_002",
-          "score": 0.25069720614350816,
-          "page_start": 13,
-          "page_end": 15,
-          "chunk_id": "REF_002:0013:2b13bf0d6ec34c9f"
+          "score": 0.3162501452981399,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_002:0001:7d1bc80819fcd5db"
         },
         {
           "rank": 3,
           "source_id": "REF_002",
-          "score": 0.2266377266118412,
-          "page_start": 4,
-          "page_end": 6,
-          "chunk_id": "REF_002:0006:c173e7abbc0af740"
+          "score": 0.3017760720975379,
+          "page_start": 13,
+          "page_end": 15,
+          "chunk_id": "REF_002:0013:15d5947aac9451c9"
         },
         {
           "rank": 4,
           "source_id": "REF_002",
-          "score": 0.2191966740442987,
-          "page_start": 6,
-          "page_end": 7,
-          "chunk_id": "REF_002:0007:7e0f94f1ec5ad4da"
+          "score": 0.29688105238633994,
+          "page_start": 17,
+          "page_end": 17,
+          "chunk_id": "REF_002:0019:220ade97f43eb628"
         },
         {
           "rank": 5,
           "source_id": "REF_002",
-          "score": 0.20869373203729474,
+          "score": 0.2920066806815958,
+          "page_start": 17,
+          "page_end": 17,
+          "chunk_id": "REF_002:0020:0523f0b253efeb2b"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_002",
+          "score": 0.27017369760552057,
+          "page_start": 10,
+          "page_end": 13,
+          "chunk_id": "REF_002:0011:60bf3ee75dc21421"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_002",
+          "score": 0.2698365773365961,
           "page_start": 3,
           "page_end": 3,
           "chunk_id": "REF_002:0003:c040039ed56bf3f7"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_002",
+          "score": 0.2666424542477957,
+          "page_start": 4,
+          "page_end": 6,
+          "chunk_id": "REF_002:0006:32360897ed3213c5"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_002",
+          "score": 0.26383678461990767,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_002:0007:0476fca4d5ef9136"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_002",
+          "score": 0.2628104543337646,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_002:0000:f337ea24e148f178"
         }
       ]
     },
     {
-      "name": "normative_biometry",
-      "question": "normative biometry of the fetal brain using magnetic resonance imaging measurements gestational age",
+      "name": "title_lookup_REF_003",
+      "question": "Kyriakopoulou V, Vatansever D, Davidson A, et al. Normative biometry of the fetal brain using magnetic resonance imaging. Brain Struct Funct. 2017;222(5):2295-2307.",
       "expected_source_id": "REF_003",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_003",
-          "score": 0.24482849567935083,
-          "page_start": 1,
-          "page_end": 1,
-          "chunk_id": "REF_003:0000:cfb7cfbd47ccc012"
+          "score": 0.36599950732017755,
+          "page_start": 13,
+          "page_end": 13,
+          "chunk_id": "REF_003:0022:258b83f275979a5d"
         },
         {
           "rank": 2,
-          "source_id": "REF_002",
-          "score": 0.22526059756641786,
-          "page_start": 2,
-          "page_end": 2,
-          "chunk_id": "REF_002:0001:44ae9cc4e4633c05"
+          "source_id": "REF_003",
+          "score": 0.2662627534672372,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_003:0000:0c907009923c1678"
         },
         {
           "rank": 3,
-          "source_id": "REF_002",
-          "score": 0.19182644062844378,
-          "page_start": 10,
-          "page_end": 13,
-          "chunk_id": "REF_002:0011:97e89b2eed5f6563"
+          "source_id": "REF_003",
+          "score": 0.24849966404517881,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_003:0010:79d3f79b2c50d403"
         },
         {
           "rank": 4,
-          "source_id": "REF_013",
-          "score": 0.18680432504774908,
-          "page_start": 11,
-          "page_end": 11,
-          "chunk_id": "REF_013:0014:4b2c8d774f77b1c8"
+          "source_id": "REF_003",
+          "score": 0.23695136300026068,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_003:0008:af2773d594f651c5"
         },
         {
           "rank": 5,
-          "source_id": "REF_002",
-          "score": 0.17846902087841468,
-          "page_start": 3,
-          "page_end": 3,
-          "chunk_id": "REF_002:0003:c040039ed56bf3f7"
+          "source_id": "REF_003",
+          "score": 0.23538570705396036,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_003:0001:d7e66fc7994ab2da"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_013",
+          "score": 0.2325089218692133,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_013:0014:ed6faed6c047c95e"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_003",
+          "score": 0.23107890359117708,
+          "page_start": 12,
+          "page_end": 13,
+          "chunk_id": "REF_003:0020:188c04c39b8aaff1"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_003",
+          "score": 0.23089793400282577,
+          "page_start": 10,
+          "page_end": 11,
+          "chunk_id": "REF_003:0015:59b6c97ef5c761a1"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_003",
+          "score": 0.22565065491484523,
+          "page_start": 9,
+          "page_end": 10,
+          "chunk_id": "REF_003:0013:89b4377b2183ee96"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_003",
+          "score": 0.21881517780067267,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_003:0011:dc7e6b1dd5c38891"
         }
       ]
     },
     {
-      "name": "fetas_platform",
-      "question": "Fetal Assessment Suite FetAS web-based platform automatic fetal MRI analysis AI",
+      "name": "title_lookup_REF_004",
+      "question": "Costanzo A, Lim A, Pereira M, et al. Fetal Assessment Suite (FetAS): a web-based platform for automatic fetal MRI analysis using AI. Sci Rep. 2025;16(1):2502.",
       "expected_source_id": "REF_004",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_004",
-          "score": 0.30637172865638057,
+          "score": 0.31253570666913555,
           "page_start": 1,
           "page_end": 1,
-          "chunk_id": "REF_004:0000:9d6886aee4a056fe"
+          "chunk_id": "REF_004:0000:086cef99ab48bd5c"
         },
         {
           "rank": 2,
           "source_id": "REF_004",
-          "score": 0.2550428404200902,
+          "score": 0.2800384198267928,
+          "page_start": 18,
+          "page_end": 18,
+          "chunk_id": "REF_004:0020:7c118a4b77f915f9"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_004",
+          "score": 0.27376616901379797,
           "page_start": 16,
           "page_end": 17,
           "chunk_id": "REF_004:0017:be86d0004aa545f2"
         },
         {
-          "rank": 3,
-          "source_id": "REF_004",
-          "score": 0.2433158740509372,
-          "page_start": 2,
-          "page_end": 2,
-          "chunk_id": "REF_004:0002:f85a59254f4b5fc7"
-        },
-        {
           "rank": 4,
           "source_id": "REF_004",
-          "score": 0.23827913058782638,
+          "score": 0.259223824252657,
           "page_start": 17,
           "page_end": 17,
-          "chunk_id": "REF_004:0018:6f891685621d6490"
+          "chunk_id": "REF_004:0018:b72c690ba18b82ee"
         },
         {
           "rank": 5,
           "source_id": "REF_004",
-          "score": 0.21845307024172186,
+          "score": 0.25689133374266787,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_004:0002:65cb73695d98643c"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_004",
+          "score": 0.25242845083494425,
+          "page_start": 17,
+          "page_end": 18,
+          "chunk_id": "REF_004:0019:630d56810b0961a3"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_004",
+          "score": 0.2453030868091449,
           "page_start": 15,
           "page_end": 17,
           "chunk_id": "REF_004:0016:dbad0f6886751733"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_004",
+          "score": 0.24198572325512022,
+          "page_start": 14,
+          "page_end": 16,
+          "chunk_id": "REF_004:0015:62bafe67b1a51195"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_004",
+          "score": 0.23992921441479342,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_004:0008:7a277c146cdc95d8"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_004",
+          "score": 0.23629102654221557,
+          "page_start": 13,
+          "page_end": 14,
+          "chunk_id": "REF_004:0014:61f64bae237d1af3"
         }
       ]
     },
     {
-      "name": "isuog_guidelines",
-      "question": "ISUOG practice guidelines updated performance of fetal magnetic resonance imaging",
+      "name": "title_lookup_REF_005",
+      "question": "Garel C. Fetal cerebral biometry: Normal parenchymal findings and ventricular size. Eur Radiol. 2005;15(4):809-813.",
+      "expected_source_id": "REF_005",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_005",
+          "score": 0.28535079381310025,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_005:0000:7ef9016fbb3d8594"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_013",
+          "score": 0.2525443083388525,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_013:0014:ed6faed6c047c95e"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_005",
+          "score": 0.23832785243680327,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_005:0007:95038b633552b150"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_005",
+          "score": 0.21928828740173148,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_005:0006:c10b234107cbd37b"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_005",
+          "score": 0.20957095927235528,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_005:0001:f72d15f3083f805b"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_011",
+          "score": 0.19476730941406623,
+          "page_start": 10,
+          "page_end": 10,
+          "chunk_id": "REF_011:0017:84dc5ef04257fd54"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_005",
+          "score": 0.1943570035132985,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_005:0005:5e5641f515ab70d2"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_007",
+          "score": 0.1916992047055046,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_007:0011:015de99249896ce9"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_007",
+          "score": 0.18007104869563,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_007:0012:aca224d59bb9107f"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_047",
+          "score": 0.17584820028931072,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_047:0013:7eef093c5ed362b5"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_006",
+      "question": "Prayer D, Malinger G, De Catte L, et al. ISUOG Practice Guidelines (updated): performance of fetal magnetic resonance imaging. Ultrasound Obstet Gynecol. 2023;61(2):278-287.",
       "expected_source_id": "REF_006",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_006",
-          "score": 0.2777840222663025,
-          "page_start": 1,
-          "page_end": 1,
-          "chunk_id": "REF_006:0000:b22c2153dccdf5fd"
+          "score": 0.3132770503428969,
+          "page_start": 9,
+          "page_end": 10,
+          "chunk_id": "REF_006:0016:512dfd52bb5b9db8"
         },
         {
           "rank": 2,
           "source_id": "REF_006",
-          "score": 0.2290455959151422,
+          "score": 0.3066852666422056,
           "page_start": 9,
           "page_end": 9,
-          "chunk_id": "REF_006:0014:8c4812357535c2de"
+          "chunk_id": "REF_006:0013:07aa0f6507cbbc96"
         },
         {
           "rank": 3,
           "source_id": "REF_006",
-          "score": 0.22316008477230903,
-          "page_start": 9,
-          "page_end": 9,
-          "chunk_id": "REF_006:0013:3e8d7d2ae14d461b"
+          "score": 0.30268958336223617,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_006:0000:70797b82a1f34d36"
         },
         {
           "rank": 4,
           "source_id": "REF_006",
-          "score": 0.2213174623779027,
+          "score": 0.2893783614368525,
           "page_start": 9,
-          "page_end": 10,
-          "chunk_id": "REF_006:0016:4e073a68f74b4fe1"
+          "page_end": 9,
+          "chunk_id": "REF_006:0014:538fcc0c7e55a363"
         },
         {
           "rank": 5,
-          "source_id": "REF_004",
-          "score": 0.22075952329925744,
-          "page_start": 17,
-          "page_end": 18,
-          "chunk_id": "REF_004:0019:ad284eeaf5b22d6a"
+          "source_id": "REF_006",
+          "score": 0.2780681778165219,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_006:0011:e7aa3306b8a6caf5"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_006",
+          "score": 0.25799629419903786,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_006:0003:ad138240bb598891"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_006",
+          "score": 0.23945078039060383,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_006:0001:d2c32b0268e25b80"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_006",
+          "score": 0.23920082986741364,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_006:0002:5ccef6834f8ab797"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_006",
+          "score": 0.23567313252251756,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_006:0010:ee5330660786dc51"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_006",
+          "score": 0.2350113717436228,
+          "page_start": 10,
+          "page_end": 10,
+          "chunk_id": "REF_006:0018:3d9f693a841db856"
         }
       ]
     },
     {
-      "name": "brainstem_development",
-      "question": "normal human brainstem development fetal MRI pons medulla quantitative study",
+      "name": "title_lookup_REF_007",
+      "question": "Tilea B, Alberti C, Adamsbaum C, et al. Cerebral biometry in fetal magnetic resonance imaging: new reference data. Ultrasound Obstet Gynecol. 2009;33(2):173-181.",
+      "expected_source_id": "REF_007",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_007",
+          "score": 0.27412866286704624,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_007:0001:b0422e946003ad22"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_007",
+          "score": 0.269710041757294,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_007:0000:37bbbca2510d2dfa"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_007",
+          "score": 0.26850446898185176,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_007:0007:9dd0324219bd0051"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_007",
+          "score": 0.2490877864523339,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_007:0014:faadd541a71b0ca1"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_007",
+          "score": 0.24788850399820286,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_007:0008:8915e34fd55e6eb9"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_007",
+          "score": 0.2470296162791007,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_007:0005:a71c1aa6d7216175"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_007",
+          "score": 0.2449934366725934,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_007:0011:015de99249896ce9"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_011",
+          "score": 0.24076987439620268,
+          "page_start": 10,
+          "page_end": 10,
+          "chunk_id": "REF_011:0017:84dc5ef04257fd54"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_007",
+          "score": 0.23870502593783355,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_007:0009:1e0dfe60bb6e934c"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_007",
+          "score": 0.23494008878227746,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_007:0013:a3a1d19ac0147b93"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_008",
+      "question": "Corroenne R, Grevent D, Kasprian G, Stirnemann J, Ville Y, Mahallati H, Salomon LJ. Corpus callosal reference ranges: systematic review of methodology of biometric chart construction and measurements obtained. Ultrasound",
+      "expected_source_id": "REF_008",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_008",
+          "score": 0.42950723978020505,
+          "page_start": 7,
+          "page_end": 7,
+          "chunk_id": "REF_008:0012:c1877ab12e62d7a7"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_008",
+          "score": 0.382801969795575,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_008:0013:1be29c3204dba137"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_008",
+          "score": 0.35425804266153366,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_008:0011:69ff4827a4d0c6be"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_008",
+          "score": 0.34473697892815663,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_008:0014:2b46d64565f687e2"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_008",
+          "score": 0.34183493999457076,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_008:0002:f288a0ced8f638f5"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_008",
+          "score": 0.34117607024830615,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_008:0000:5b4657a62e5cb1cb"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_008",
+          "score": 0.30915477790263585,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_008:0001:692657ae79542b8a"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_008",
+          "score": 0.3065109908917787,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_008:0008:849f9deec113ab35"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_008",
+          "score": 0.303990985286773,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_008:0007:59941c7770a0f6bb"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_008",
+          "score": 0.30167434560926526,
+          "page_start": 9,
+          "page_end": 9,
+          "chunk_id": "REF_008:0018:5d0ae7af32846386"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_009",
+      "question": "Kertes I, Hoffman D, Yahal O, Berknstadt M, Bar-Yosef O, Ezra O, Katorza E. The normal fetal Cavum Septum Pellucidum in MR imaging - New biometric data. Eur J Radiol. 2021;135:109470. doi:10.1016/j.ejrad.2020.109470. PMI",
+      "expected_source_id": "REF_009",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_009",
+          "score": 0.4311977190469909,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_009:0000:158b547de7827f03"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_009",
+          "score": 0.40113953608462205,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_009:0011:ab9a80a9ebd53703"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_009",
+          "score": 0.38300398634652877,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_009:0009:7221af79da4c7ac9"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_009",
+          "score": 0.3801835255332221,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_009:0010:43e417722be41a75"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_009",
+          "score": 0.34671689087246566,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_009:0006:435e9ef30086f7c6"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_009",
+          "score": 0.3392416975912057,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_009:0008:39de8ae6dde45d30"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_009",
+          "score": 0.3182014812545602,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_009:0001:1de443a76815b54f"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_009",
+          "score": 0.31738851730965506,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_009:0002:9729eaf02d228c53"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_009",
+          "score": 0.31420643959929495,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_009:0005:24a9dbac100c5af0"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_002",
+          "score": 0.28801503640064724,
+          "page_start": 17,
+          "page_end": 17,
+          "chunk_id": "REF_002:0019:220ade97f43eb628"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_010",
+      "question": "Vatansever D, Kyriakopoulou V, Allsop JM, Fox M, Chew A, Hajnal JV, Rutherford MA. Multidimensional Analysis of Fetal Posterior Fossa in Health and Disease. Cerebellum. 2013;12(5):632-644. doi:10.1007/s12311-013-0470-2. ",
+      "expected_source_id": "REF_010",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_003",
+          "score": 0.3858271565568828,
+          "page_start": 13,
+          "page_end": 13,
+          "chunk_id": "REF_003:0022:258b83f275979a5d"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_010",
+          "score": 0.38367435194878347,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_010:0001:3a0e371f5e278da2"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_010",
+          "score": 0.34701407854632615,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_010:0000:d87b86940c692c92"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_010",
+          "score": 0.28447992108858483,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_010:0002:eb70a012cabfb3fe"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_010",
+          "score": 0.28210163762185736,
+          "page_start": 12,
+          "page_end": 13,
+          "chunk_id": "REF_010:0018:c453d4a3318d0bb3"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_010",
+          "score": 0.2787978695743804,
+          "page_start": 12,
+          "page_end": 13,
+          "chunk_id": "REF_010:0019:59d7518c4ae3f0b7"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_010",
+          "score": 0.26293439419920517,
+          "page_start": 12,
+          "page_end": 12,
+          "chunk_id": "REF_010:0017:dfe6a162fa849652"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_010",
+          "score": 0.26211572781099834,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_010:0003:58d81b770f92daf1"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_010",
+          "score": 0.260091818144289,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_010:0009:f7c9ed9d0f889be0"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_010",
+          "score": 0.25893354500144766,
+          "page_start": 3,
+          "page_end": 5,
+          "chunk_id": "REF_010:0005:498d8146b8dbdf50"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_011",
+      "question": "Dovjak GO, Schmidbauer V, Brugger PC, et al. Normal human brainstem development in vivo: a quantitative fetal MRI study. Ultrasound Obstet Gynecol. 2021;58(2):254-263. doi:10.1002/uog.22162. PMID 32730667.",
       "expected_source_id": "REF_011",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_011",
-          "score": 0.2887499375169576,
-          "page_start": 8,
-          "page_end": 9,
-          "chunk_id": "REF_011:0014:233801285b6b98fb"
+          "score": 0.4281105840773582,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_011:0020:b5e29f9b9191788a"
         },
         {
           "rank": 2,
           "source_id": "REF_011",
-          "score": 0.28746247588282964,
-          "page_start": 5,
+          "score": 0.4214890564323258,
+          "page_start": 6,
           "page_end": 6,
-          "chunk_id": "REF_011:0008:b1d36b29154e9fb2"
+          "chunk_id": "REF_011:0010:444aed11261b3582"
         },
         {
           "rank": 3,
           "source_id": "REF_011",
-          "score": 0.2471532293542354,
-          "page_start": 6,
-          "page_end": 8,
-          "chunk_id": "REF_011:0011:6cb2f0d9085b0095"
+          "score": 0.35394059327994354,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_011:0014:8c371a1b30685db3"
         },
         {
           "rank": 4,
           "source_id": "REF_011",
-          "score": 0.24579965177336688,
-          "page_start": 3,
-          "page_end": 3,
-          "chunk_id": "REF_011:0002:8f0326286f18ab74"
+          "score": 0.34802477317642455,
+          "page_start": 9,
+          "page_end": 10,
+          "chunk_id": "REF_011:0015:3ad3e8dd290bac5e"
         },
         {
           "rank": 5,
           "source_id": "REF_011",
-          "score": 0.24254655058011104,
-          "page_start": 4,
+          "score": 0.3360490409581227,
+          "page_start": 5,
           "page_end": 5,
-          "chunk_id": "REF_011:0005:10c18b1e995db57a"
+          "chunk_id": "REF_011:0007:8667620a1c7355ca"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_011",
+          "score": 0.32992199179464254,
+          "page_start": 6,
+          "page_end": 8,
+          "chunk_id": "REF_011:0011:f06b78bfdb232d2d"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_011",
+          "score": 0.30350280490870035,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_011:0013:5c52b40a14afeba1"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_011",
+          "score": 0.2936279113378595,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_011:0008:d4f1f3544d67ec4b"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_011",
+          "score": 0.28235653641810604,
+          "page_start": 6,
+          "page_end": 6,
+          "chunk_id": "REF_011:0009:8230e69d284dea84"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_011",
+          "score": 0.2775768276187536,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_011:0006:18cdc606ce7a35e8"
         }
       ]
     },
     {
-      "name": "automatic_linear_measurements",
-      "question": "automatic linear measurements fetal brain MRI deep neural networks cerebral biparietal diameter",
+      "name": "title_lookup_REF_012",
+      "question": "Avisdris N, Yehuda B, Ben-Zvi O, et al. Automatic linear measurements of the fetal brain on MRI with deep neural networks. Int J Comput Assist Radiol Surg. 2021;16(8):1481-1492.",
       "expected_source_id": "REF_012",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_012",
-          "score": 0.25014522481379053,
-          "page_start": 1,
-          "page_end": 2,
-          "chunk_id": "REF_012:0001:b6b20ff1a878d3a1"
+          "score": 0.2720968434957097,
+          "page_start": 9,
+          "page_end": 10,
+          "chunk_id": "REF_012:0012:b94197886d195de0"
         },
         {
           "rank": 2,
           "source_id": "REF_012",
-          "score": 0.22965686744070973,
+          "score": 0.27208814410428034,
           "page_start": 3,
           "page_end": 4,
           "chunk_id": "REF_012:0004:ec16fe62112212dc"
@@ -268,231 +998,2367 @@
         {
           "rank": 3,
           "source_id": "REF_012",
-          "score": 0.2256948525085035,
+          "score": 0.2694268347593667,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_012:0001:b6b20ff1a878d3a1"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_012",
+          "score": 0.26441637404513546,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_012:0002:b5f7a8babf1480d5"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_013",
+          "score": 0.2571592122608548,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_013:0014:ed6faed6c047c95e"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_012",
+          "score": 0.2536850457158397,
+          "page_start": 12,
+          "page_end": 14,
+          "chunk_id": "REF_012:0016:0c51774bcbee6d5a"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_012",
+          "score": 0.25067141278509936,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_012:0003:c557220112885249"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_012",
+          "score": 0.2454653284122673,
           "page_start": 1,
           "page_end": 1,
           "chunk_id": "REF_012:0000:98d774dbc9f3a632"
         },
         {
-          "rank": 4,
-          "source_id": "REF_013",
-          "score": 0.223054142322601,
-          "page_start": 1,
-          "page_end": 1,
-          "chunk_id": "REF_013:0000:61c774921782bb76"
+          "rank": 9,
+          "source_id": "REF_012",
+          "score": 0.24113287941873682,
+          "page_start": 10,
+          "page_end": 11,
+          "chunk_id": "REF_012:0014:6cfe50c9e2a50e80"
         },
         {
-          "rank": 5,
-          "source_id": "REF_014",
-          "score": 0.20583469012683142,
-          "page_start": 14,
-          "page_end": 15,
-          "chunk_id": "REF_014:0022:1040d7a5e32551d7"
+          "rank": 10,
+          "source_id": "REF_012",
+          "score": 0.24112302690842427,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_012:0011:500b387a9f11f5ec"
         }
       ]
     },
     {
-      "name": "automatic_biometry_ml",
-      "question": "automatic biometry fetal brain MRIs deep machine learning techniques",
+      "name": "title_lookup_REF_013",
+      "question": "She J, Huang H, Ye Z, et al. Automatic biometry of fetal brain MRIs using deep and machine learning techniques. Sci Rep. 2023;13(1):17860.",
       "expected_source_id": "REF_013",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_013",
-          "score": 0.2418370985367888,
+          "score": 0.3371763230619011,
           "page_start": 1,
           "page_end": 1,
-          "chunk_id": "REF_013:0000:61c774921782bb76"
+          "chunk_id": "REF_013:0000:df72dd36e34d3e51"
         },
         {
           "rank": 2,
           "source_id": "REF_013",
-          "score": 0.2112127915479769,
-          "page_start": 2,
-          "page_end": 3,
-          "chunk_id": "REF_013:0003:496ca77843845fb7"
+          "score": 0.27353564050009027,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_013:0014:ed6faed6c047c95e"
         },
         {
           "rank": 3,
-          "source_id": "REF_013",
-          "score": 0.1980566263009086,
-          "page_start": 11,
-          "page_end": 11,
-          "chunk_id": "REF_013:0014:4b2c8d774f77b1c8"
+          "source_id": "REF_045",
+          "score": 0.2734392122743805,
+          "page_start": 19,
+          "page_end": 19,
+          "chunk_id": "REF_045:0024:f495bbec206d6550"
         },
         {
           "rank": 4,
           "source_id": "REF_013",
-          "score": 0.19618326234584507,
-          "page_start": 8,
-          "page_end": 9,
-          "chunk_id": "REF_013:0008:8b8ff263d26fddb5"
+          "score": 0.2435379701569547,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_013:0003:7a276d507b006a09"
         },
         {
           "rank": 5,
           "source_id": "REF_013",
-          "score": 0.18477843729667487,
+          "score": 0.24161157648119336,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_013:0008:707debec197f7ba3"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_013",
+          "score": 0.24027054421944097,
+          "page_start": 10,
+          "page_end": 11,
+          "chunk_id": "REF_013:0013:8bb191b78ffc5887"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_013",
+          "score": 0.23816536109084577,
           "page_start": 9,
           "page_end": 9,
-          "chunk_id": "REF_013:0009:82e789191eccb1a0"
+          "chunk_id": "REF_013:0009:9bada138ef40e4e0"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_013",
+          "score": 0.2258756225878426,
+          "page_start": 10,
+          "page_end": 10,
+          "chunk_id": "REF_013:0012:b6f135cb77ea0c19"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_013",
+          "score": 0.22486226379936883,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_013:0001:3e8dcc5bfcf68b37"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_002",
+          "score": 0.22372444058998636,
+          "page_start": 17,
+          "page_end": 17,
+          "chunk_id": "REF_002:0020:0523f0b253efeb2b"
         }
       ]
     },
     {
-      "name": "ventriculomegaly_deep_learning",
-      "question": "automatic ventriculomegaly detection fetal brain MRI step-by-step deep learning 2D 3D linear measurements",
+      "name": "title_lookup_REF_014",
+      "question": "Vahedifard F, et al. Automatic Ventriculomegaly Detection in Fetal Brain MRI: A Step-by-Step Deep Learning Model for Novel 2D-3D Linear Measurements. Diagnostics. 2023;13(14):2355.",
       "expected_source_id": "REF_014",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_014",
-          "score": 0.27273413981889616,
-          "page_start": 14,
-          "page_end": 15,
-          "chunk_id": "REF_014:0022:1040d7a5e32551d7"
+          "score": 0.371956050144148,
+          "page_start": 18,
+          "page_end": 18,
+          "chunk_id": "REF_014:0028:8641103e4f260b7d"
         },
         {
           "rank": 2,
           "source_id": "REF_014",
-          "score": 0.26306747889247784,
-          "page_start": 18,
-          "page_end": 18,
-          "chunk_id": "REF_014:0028:ad0685cead2fd3a9"
+          "score": 0.33587008604625124,
+          "page_start": 14,
+          "page_end": 15,
+          "chunk_id": "REF_014:0022:d8cbbeef5465bab5"
         },
         {
           "rank": 3,
           "source_id": "REF_014",
-          "score": 0.2623005364507247,
-          "page_start": 15,
-          "page_end": 16,
-          "chunk_id": "REF_014:0023:cb70783a73fac1c7"
+          "score": 0.3303304758380372,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_014:0000:67f05770007a4aeb"
         },
         {
           "rank": 4,
           "source_id": "REF_014",
-          "score": 0.23618610611149807,
-          "page_start": 1,
-          "page_end": 1,
-          "chunk_id": "REF_014:0000:d1ef27212b768d82"
+          "score": 0.31465721575513805,
+          "page_start": 10,
+          "page_end": 11,
+          "chunk_id": "REF_014:0016:c89d01389f8fad0d"
         },
         {
           "rank": 5,
           "source_id": "REF_014",
-          "score": 0.2305087746564285,
+          "score": 0.31268230580783896,
+          "page_start": 15,
+          "page_end": 16,
+          "chunk_id": "REF_014:0023:cf0cdd04ca13bc89"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_014",
+          "score": 0.30911961028624557,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_014:0001:154586e21f9fc6f5"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_014",
+          "score": 0.28021627214432127,
+          "page_start": 13,
+          "page_end": 14,
+          "chunk_id": "REF_014:0020:88702a71b12bde31"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_014",
+          "score": 0.2762870685292068,
           "page_start": 14,
           "page_end": 15,
-          "chunk_id": "REF_014:0021:34b9b4a28612eadb"
+          "chunk_id": "REF_014:0021:a0ceba3ac49ad911"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_014",
+          "score": 0.2668442428815164,
+          "page_start": 12,
+          "page_end": 13,
+          "chunk_id": "REF_014:0019:ce6537de05381540"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_014",
+          "score": 0.2647859277664365,
+          "page_start": 11,
+          "page_end": 12,
+          "chunk_id": "REF_014:0018:d752c124d661d897"
         }
       ]
     },
     {
-      "name": "ventriculomegaly_counseling",
-      "question": "fetal cerebral ventriculomegaly what tell prospective parents prenatal diagnosis",
+      "name": "title_lookup_REF_015",
+      "question": "Pagani G, Thilaganathan B, Prefumo F. Neurodevelopmental outcome in isolated mild fetal ventriculomegaly: systematic review and meta-analysis. Ultrasound Obstet Gynecol. 2014;44(3):254-260.",
+      "expected_source_id": "REF_015",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_015",
+          "score": 0.40009006820247794,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_015:0000:0a1b20a071e46799"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_015",
+          "score": 0.3751695131056005,
+          "page_start": 7,
+          "page_end": 7,
+          "chunk_id": "REF_015:0013:084b96e28b51c205"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_015",
+          "score": 0.3372130577769199,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_015:0007:c0cba492e230a5dc"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_015",
+          "score": 0.3153615955035934,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_015:0001:3d0c39fe2150fd4f"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_015",
+          "score": 0.29830280365786727,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_015:0002:d69b91e204373a5f"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_015",
+          "score": 0.29611117892545114,
+          "page_start": 6,
+          "page_end": 6,
+          "chunk_id": "REF_015:0008:a273da6305a9bc60"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_018",
+          "score": 0.29260766183037706,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_018:0008:997a8a4da0de03f1"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_015",
+          "score": 0.2917865324478533,
+          "page_start": 6,
+          "page_end": 6,
+          "chunk_id": "REF_015:0009:f642af7251f983f9"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_015",
+          "score": 0.2829204705706173,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_015:0010:76a7d8f7be142f7a"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_015",
+          "score": 0.28064480475154663,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_015:0003:7699aca2c23f0660"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_016",
+      "question": "Giorgione V, Haratz KK, Constantini S, Birnbaum R, Malinger G. Fetal cerebral ventriculomegaly: What do we tell the prospective parents?. Prenat Diagn. 2022;42(13):1674-1681.",
       "expected_source_id": "REF_016",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_016",
-          "score": 0.2787030757359985,
+          "score": 0.49927885305631436,
           "page_start": 8,
           "page_end": 8,
-          "chunk_id": "REF_016:0012:27e2c4d44f96d19f"
+          "chunk_id": "REF_016:0012:3702ecca8e6ecafb"
         },
         {
           "rank": 2,
           "source_id": "REF_016",
-          "score": 0.24762527623981886,
+          "score": 0.34034660195392674,
           "page_start": 1,
           "page_end": 1,
-          "chunk_id": "REF_016:0000:01e4d0ea9e280350"
+          "chunk_id": "REF_016:0000:123172b27a7f12ca"
         },
         {
           "rank": 3,
           "source_id": "REF_016",
-          "score": 0.21347201408455685,
-          "page_start": 5,
-          "page_end": 6,
-          "chunk_id": "REF_016:0007:e5b90cd1eb89ac7e"
+          "score": 0.33077916876445024,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_016:0008:84f73025f955cbd1"
         },
         {
           "rank": 4,
           "source_id": "REF_016",
-          "score": 0.20524009505374202,
-          "page_start": 1,
-          "page_end": 2,
-          "chunk_id": "REF_016:0001:1039b463255cb0ec"
+          "score": 0.3189622230643263,
+          "page_start": 7,
+          "page_end": 7,
+          "chunk_id": "REF_016:0010:364e6a9eb6aad797"
         },
         {
           "rank": 5,
           "source_id": "REF_016",
-          "score": 0.18820600559960554,
+          "score": 0.2896079976025505,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_016:0007:45e1e6979467c0c3"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_016",
+          "score": 0.28054840069398335,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_016:0011:1ab7c2b98c9a8921"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_016",
+          "score": 0.27628654257696883,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_016:0001:bde1bb520fb73992"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_016",
+          "score": 0.2549107365600637,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_016:0004:53b022289b25512c"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_016",
+          "score": 0.25267247178530083,
           "page_start": 7,
           "page_end": 7,
-          "chunk_id": "REF_016:0010:2a034b5fbbfe6f5d"
+          "chunk_id": "REF_016:0009:03f8bd3a2e8aece0"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_016",
+          "score": 0.25059036979713867,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_016:0002:103663e618e52113"
         }
       ]
     },
     {
-      "name": "rag_healthcare",
-      "question": "retrieval augmented generation large language models healthcare systematic review",
+      "name": "title_lookup_REF_017",
+      "question": "Carta S, Kaelin Agten A, Belcaro C, Bhide A. Outcome of fetuses with prenatal diagnosis of isolated severe bilateral ventriculomegaly: systematic review and meta-analysis. Ultrasound Obstet Gynecol. 2018;52(2):165-173.",
+      "expected_source_id": "REF_017",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_017",
+          "score": 0.5345709689266318,
+          "page_start": 33,
+          "page_end": 34,
+          "chunk_id": "REF_017:0019:001d8eea6b0de394"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_016",
+          "score": 0.3276120255192828,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_016:0012:3702ecca8e6ecafb"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_017",
+          "score": 0.32676561462343556,
+          "page_start": 32,
+          "page_end": 34,
+          "chunk_id": "REF_017:0018:597f43bfb082f9c0"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_017",
+          "score": 0.30178841339798296,
+          "page_start": 1,
+          "page_end": 3,
+          "chunk_id": "REF_017:0000:5271a4159c2d7e0e"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_017",
+          "score": 0.2970339807755683,
+          "page_start": 19,
+          "page_end": 22,
+          "chunk_id": "REF_017:0012:265fc137b6181adb"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_017",
+          "score": 0.28723894155278007,
+          "page_start": 16,
+          "page_end": 18,
+          "chunk_id": "REF_017:0010:e1ef3a4a2ed91adc"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_017",
+          "score": 0.2709446891030015,
+          "page_start": 10,
+          "page_end": 12,
+          "chunk_id": "REF_017:0006:fce8df691720a09c"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_017",
+          "score": 0.2558620767218778,
+          "page_start": 9,
+          "page_end": 10,
+          "chunk_id": "REF_017:0005:eb50323b9e0187d2"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_017",
+          "score": 0.2554829187724114,
+          "page_start": 13,
+          "page_end": 14,
+          "chunk_id": "REF_017:0008:0e7e9f2095f7cc59"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_017",
+          "score": 0.25244676744419603,
+          "page_start": 14,
+          "page_end": 16,
+          "chunk_id": "REF_017:0009:63667e47db77e94d"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_018",
+      "question": "Barzilay E, Bar-Yosef O, Dorembus S, Achiron R, Katorza E. Fetal Brain Anomalies Associated with Ventriculomegaly or Asymmetry: An MRI-Based Study. AJNR Am J Neuroradiol. 2017;38(2):371-375.",
+      "expected_source_id": "REF_018",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_018",
+          "score": 0.4809100583386776,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_018:0000:1b9a600d8872a136"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_018",
+          "score": 0.338788522073788,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_018:0001:6dba5679cb1bccb7"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_018",
+          "score": 0.3026719355111505,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_018:0004:94082f756e7d6d2b"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_019",
+          "score": 0.29068571709393043,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_019:0011:ba17d2df1c0027b2"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_018",
+          "score": 0.2877835095694589,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_018:0007:abd30143235ddb92"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_018",
+          "score": 0.2854923162244382,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_018:0005:b5b0d67016cd6a97"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_018",
+          "score": 0.2823047304702871,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_018:0006:d461a5ef9724a31d"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_018",
+          "score": 0.2637065362083763,
+          "page_start": 6,
+          "page_end": 6,
+          "chunk_id": "REF_018:0009:75fd1371126bd74e"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_018",
+          "score": 0.25173895893757436,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_018:0008:997a8a4da0de03f1"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_018",
+          "score": 0.22995288124753593,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_018:0002:64f1a5ec7e9fa2a7"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_019",
+      "question": "Meyer R, Yinon Y, Hoffmann C, Achiron R, Bar-Yosef O, Katorza E. Neurodevelopmental outcome of fetal isolated ventricular asymmetry without dilation: a cohort study. Ultrasound Obstet Gynecol. 2018;52(4):467-472.",
+      "expected_source_id": "REF_019",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_019",
+          "score": 0.3956998172423188,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_019:0001:f3ec3309993e305e"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_019",
+          "score": 0.3621257286408323,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_019:0011:ba17d2df1c0027b2"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_019",
+          "score": 0.35617102331419254,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_019:0000:d87b02653e90c081"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_019",
+          "score": 0.3542958375358444,
+          "page_start": 6,
+          "page_end": 6,
+          "chunk_id": "REF_019:0014:2c4c0cb3761bb48f"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_019",
+          "score": 0.3323869859204294,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_019:0004:a85fa0923a92adda"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_019",
+          "score": 0.3307921255931347,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_019:0009:a9d1b5c9233aa4c0"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_019",
+          "score": 0.3166850355183653,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_019:0006:932cebd52a4173ea"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_019",
+          "score": 0.3165902546113647,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_019:0005:6e2401b98d84d2b7"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_019",
+          "score": 0.30365843010770616,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_019:0010:9d35c6b5df140d69"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_019",
+          "score": 0.2992516408402769,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_019:0008:5d31d8dba044d7e8"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_021",
+      "question": "Aldinger KA, Doherty D. The genetics of cerebellar malformations. Semin Fetal Neonatal Med. 2016;21(5):321-332.",
+      "expected_source_id": "REF_021",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_021",
+          "score": 0.26939011867625934,
+          "page_start": 15,
+          "page_end": 18,
+          "chunk_id": "REF_021:0019:c371911732da6dd1"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_021",
+          "score": 0.26612826003600076,
+          "page_start": 18,
+          "page_end": 20,
+          "chunk_id": "REF_021:0020:a9f7d3239b527fd0"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_021",
+          "score": 0.24454626249071867,
+          "page_start": 14,
+          "page_end": 15,
+          "chunk_id": "REF_021:0018:411bfed0b0750337"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_021",
+          "score": 0.24098222362201974,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_021:0002:38d9c0302fcfa139"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_021",
+          "score": 0.24032544756235708,
+          "page_start": 12,
+          "page_end": 13,
+          "chunk_id": "REF_021:0015:b56da00d1a1d06e4"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_021",
+          "score": 0.23346802174164494,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_021:0003:29312014b68aac4f"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_021",
+          "score": 0.22783976420630475,
+          "page_start": 11,
+          "page_end": 12,
+          "chunk_id": "REF_021:0014:7d63767e18a487b0"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_021",
+          "score": 0.2259323247547829,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_021:0001:3d9971ad4148059e"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_021",
+          "score": 0.2228680885226592,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_021:0007:d46f3b1871e0a2ca"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_021",
+          "score": 0.21968865187398762,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_021:0000:f7b234a89093a173"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_022",
+      "question": "Poretti A, Boltshauser E, Doherty D. Cerebellar hypoplasia: differential diagnosis and diagnostic approach. Am J Med Genet C Semin Med Genet. 2014;166C(2):211-226.",
+      "expected_source_id": "REF_022",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_022",
+          "score": 0.33372831704376293,
+          "page_start": 16,
+          "page_end": 16,
+          "chunk_id": "REF_022:0034:699d25242f95dd60"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_022",
+          "score": 0.31648601384520564,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_022:0000:c0d3d4c8a3f499f0"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_022",
+          "score": 0.27594376871982945,
+          "page_start": 15,
+          "page_end": 15,
+          "chunk_id": "REF_022:0030:b8f619a24096c5bb"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_022",
+          "score": 0.2514260387300964,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_022:0002:8b9c9442193c4056"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_022",
+          "score": 0.23971029049604303,
+          "page_start": 14,
+          "page_end": 15,
+          "chunk_id": "REF_022:0029:4c00693c0d82fe8c"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_022",
+          "score": 0.23404255192385764,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_022:0006:1c95e140edc0f443"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_022",
+          "score": 0.23276287322745,
+          "page_start": 13,
+          "page_end": 13,
+          "chunk_id": "REF_022:0023:e29df8b3ccbfeca2"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_022",
+          "score": 0.23195493006904955,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_022:0013:72935f9f26edf9ed"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_022",
+          "score": 0.23033319758350296,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_022:0005:d025d3a6d40db499"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_022",
+          "score": 0.22484447196406704,
+          "page_start": 9,
+          "page_end": 9,
+          "chunk_id": "REF_022:0015:0d98e24b3a53a6e8"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_023",
+      "question": "Society for Maternal-Fetal Medicine (SMFM), Monteagudo A. Dandy-Walker Malformation. Am J Obstet Gynecol. 2020;223(6):B38-B41.",
+      "expected_source_id": "REF_023",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_023",
+          "score": 0.3348558885676747,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_023:0000:20fb681b1a55f42a"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_023",
+          "score": 0.3186641259236268,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_023:0006:f468a512d47b41f0"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_023",
+          "score": 0.2745105920146971,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_023:0005:aebc197f4d36e93a"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_023",
+          "score": 0.26027714048774836,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_023:0001:f99481990866d1aa"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_023",
+          "score": 0.23625927378578024,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_023:0004:d6cf26ec5c54ff24"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_023",
+          "score": 0.22378920999690818,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_023:0002:3e64e7c518cb752f"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_023",
+          "score": 0.18332105881886016,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_023:0003:20e73daec4ed0d6d"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_006",
+          "score": 0.1570360373979477,
+          "page_start": 9,
+          "page_end": 9,
+          "chunk_id": "REF_006:0014:538fcc0c7e55a363"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_045",
+          "score": 0.1306385066092065,
+          "page_start": 17,
+          "page_end": 18,
+          "chunk_id": "REF_045:0020:3fa3c2b057c7c0c4"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_016",
+          "score": 0.10682797324813118,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_016:0008:84f73025f955cbd1"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_024",
+      "question": "Wang Y, Lei T, Zhen L, et al. Genetic diagnosis of fetal microcephaly at a single tertiary center in China. Front Genet. 2023;14:1112153.",
+      "expected_source_id": "REF_024",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_024",
+          "score": 0.35337844146040504,
+          "page_start": 13,
+          "page_end": 13,
+          "chunk_id": "REF_024:0023:b985823d9222539a"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_024",
+          "score": 0.34298184618767485,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_024:0001:38167cb4443e13ab"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_024",
+          "score": 0.3316731850840785,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_024:0000:a7823f0ff0a7a5cd"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_024",
+          "score": 0.2719861949780588,
+          "page_start": 10,
+          "page_end": 11,
+          "chunk_id": "REF_024:0015:7be4a50bb0c51f87"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_024",
+          "score": 0.2711059257468906,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_024:0017:828284b540af7e83"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_024",
+          "score": 0.2563677327832181,
+          "page_start": 10,
+          "page_end": 10,
+          "chunk_id": "REF_024:0014:ef9338069490d4c4"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_024",
+          "score": 0.24301399395307216,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_024:0003:d218d75addf7d096"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_024",
+          "score": 0.24144376776371823,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_024:0016:9a4f29bbf3d2490a"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_024",
+          "score": 0.23981407683454498,
+          "page_start": 10,
+          "page_end": 10,
+          "chunk_id": "REF_024:0013:ac3aefd2eb85c4e7"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_024",
+          "score": 0.23751673356139066,
+          "page_start": 11,
+          "page_end": 12,
+          "chunk_id": "REF_024:0018:0363b83a093cc808"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_025",
+      "question": "Hanzlik E, Gigante J. Microcephaly. Children (Basel). 2017;4(6):47.",
+      "expected_source_id": "REF_025",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_025",
+          "score": 0.2733224737117884,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_025:0000:953560cc52f1245d"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_025",
+          "score": 0.21214626943197534,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_025:0013:bec8a5ec08d90c43"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_025",
+          "score": 0.20570118201293372,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_025:0007:8d04bfb343363bdd"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_025",
+          "score": 0.19668123515097682,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_025:0001:789571e3986d725b"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_025",
+          "score": 0.19254581241712634,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_025:0004:684e94c98bcfd48c"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_025",
+          "score": 0.19151481317458693,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_025:0003:3ba874eb83ee6a1c"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_025",
+          "score": 0.1899641584163903,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_025:0005:9ff773ad7ba56cd5"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_025",
+          "score": 0.18922341856423866,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_025:0006:7d08b01450e11809"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_025",
+          "score": 0.17421893297332403,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_025:0008:cf150b09f3f1e810"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_025",
+          "score": 0.17421080040467757,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_025:0009:c36b06d530785358"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_026",
+      "question": "Shinar S, Chitayat D, Shannon P, Blaser S. Fetal macrocephaly: pathophysiology, prenatal diagnosis and management. Prenat Diagn. 2023;43(13):1650-1661.",
+      "expected_source_id": "REF_026",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_026",
+          "score": 0.5027487501618123,
+          "page_start": 12,
+          "page_end": 12,
+          "chunk_id": "REF_026:0019:bab75c35d7a90e8f"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_026",
+          "score": 0.3018408694052289,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_026:0000:b7361d3ae5a6a40f"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_026",
+          "score": 0.26715840445821465,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_026:0001:45e67fed2d8244cc"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_026",
+          "score": 0.2533675291718076,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_026:0002:c8f81ccb537e9f54"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_026",
+          "score": 0.24905070640021937,
+          "page_start": 10,
+          "page_end": 10,
+          "chunk_id": "REF_026:0013:c2718b78efe86ee1"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_026",
+          "score": 0.2448345577424708,
+          "page_start": 9,
+          "page_end": 10,
+          "chunk_id": "REF_026:0012:01267e986623aca4"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_026",
+          "score": 0.23622419116498727,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_026:0003:102134366a78bd10"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_026",
+          "score": 0.22981879426666235,
+          "page_start": 11,
+          "page_end": 12,
+          "chunk_id": "REF_026:0017:6b293757e0b2436c"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_026",
+          "score": 0.22558025532205017,
+          "page_start": 10,
+          "page_end": 11,
+          "chunk_id": "REF_026:0014:31fb04b4e6308105"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_026",
+          "score": 0.2215933941935858,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_026:0004:3729a647a96cdf00"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_027",
+      "question": "Alarc\u00f3n A, Carreras N, Muehlbacher T, et al. Foetal disruptive brain injuries: Diagnosing the underlying pathogenetic mechanisms with cranial ultrasonography. Dev Med Child Neurol. 2025;67(11):1383-1408.",
+      "expected_source_id": "REF_027",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_027",
+          "score": 0.31426007469927575,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_027:0001:5c60fe2038b2da34"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_027",
+          "score": 0.30503103690649164,
+          "page_start": 26,
+          "page_end": 26,
+          "chunk_id": "REF_027:0032:46fa51e68a6e0b71"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_027",
+          "score": 0.30008845420122976,
+          "page_start": 4,
+          "page_end": 7,
+          "chunk_id": "REF_027:0006:e6db821aea8864cf"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_027",
+          "score": 0.29401909356789757,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_027:0003:8fe70e0afa8339fa"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_027",
+          "score": 0.28029332018283715,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_027:0000:b4871a41764af9de"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_027",
+          "score": 0.278352204239714,
+          "page_start": 14,
+          "page_end": 15,
+          "chunk_id": "REF_027:0015:442c42ab62a8961f"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_027",
+          "score": 0.27703717574471604,
+          "page_start": 16,
+          "page_end": 17,
+          "chunk_id": "REF_027:0017:f81f5480d38f7970"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_027",
+          "score": 0.27455323659890274,
+          "page_start": 22,
+          "page_end": 23,
+          "chunk_id": "REF_027:0022:2dc3bb07dc584023"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_027",
+          "score": 0.2740971213842793,
+          "page_start": 12,
+          "page_end": 13,
+          "chunk_id": "REF_027:0013:b3df326a9d67b424"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_027",
+          "score": 0.26755539892951297,
+          "page_start": 20,
+          "page_end": 22,
+          "chunk_id": "REF_027:0021:187f03de23b5cc55"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_028",
+      "question": "Malinger G, Lev D, Kidron D, Heredia F, Hershkovitz R, Lerman-Sagie T. Differential diagnosis in fetuses with absent septum pellucidum. Ultrasound Obstet Gynecol. 2005;25(1):42-49. doi:10.1002/uog.1787. PMID 15593321.",
+      "expected_source_id": "REF_028",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_028",
+          "score": 0.4029079719553185,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_028:0000:4ae00e2665349737"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_028",
+          "score": 0.3439909051130585,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_028:0006:6c515698659b03e6"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_028",
+          "score": 0.326641797587921,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_028:0002:964bbcacec4ddd95"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_028",
+          "score": 0.32364787478536605,
+          "page_start": 1,
+          "page_end": 3,
+          "chunk_id": "REF_028:0001:e25334e4ba26a94e"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_028",
+          "score": 0.3143277843630253,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_028:0005:238ce211f87ad364"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_028",
+          "score": 0.3075799110123329,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_028:0003:39a649edc6a92924"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_028",
+          "score": 0.2976703985942573,
+          "page_start": 7,
+          "page_end": 7,
+          "chunk_id": "REF_028:0008:589cf60425f87f8a"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_028",
+          "score": 0.29750769902611457,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_028:0004:ab17af1eca65ea15"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_028",
+          "score": 0.2942117069219894,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_028:0007:cbc9c9139e442082"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_028",
+          "score": 0.2702662922689618,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_028:0010:692aa3764e930262"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_030",
+      "question": "Ding H, Zhao D, Cai A, Wei Q. Dilated cavum septi pellucidi as sole prenatal ultrasound defect: Case-base analysis of fetal outcomes. Eur J Obstet Gynecol Reprod Biol. 2019;237:85-88.",
+      "expected_source_id": "REF_030",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_030",
+          "score": 0.4123497337965581,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_030:0000:b2345fa4353303dd"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_030",
+          "score": 0.34917243459833036,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_030:0008:69587b5a3c2191e8"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_030",
+          "score": 0.3459387230025261,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_030:0009:0c29682ec3c9c795"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_030",
+          "score": 0.3135911497653388,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_030:0007:f9d0fab81e7833ed"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_030",
+          "score": 0.3037914925697746,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_030:0003:a8f8afe7751ab888"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_030",
+          "score": 0.30004069656286925,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_030:0004:9a4291eeae3206f5"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_030",
+          "score": 0.2914905162668545,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_030:0001:b2fedb3b95b9224a"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_030",
+          "score": 0.27996987410992297,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_030:0006:13072dbc26c17469"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_030",
+          "score": 0.2609039593198348,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_030:0005:f6d3cedbf8b3a627"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_030",
+          "score": 0.24410135539605235,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_030:0002:67d17306b0a44a74"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_031",
+      "question": "Nunes JS, et al. Enlarged Cavum Septum Pellucidum: Diagnosis, Implications, and Prognosis. J Med Ultrasound. 2024;33(3):289-290.",
+      "expected_source_id": "REF_031",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_031",
+          "score": 0.38775320304110816,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_031:0003:38445a5e96fac601"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_031",
+          "score": 0.352297804163335,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_031:0001:b4c4228f4de64946"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_031",
+          "score": 0.29827521812245433,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_031:0000:5d4ce66f7a31fef0"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_031",
+          "score": 0.25254409334435923,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_031:0002:acae90d65609f755"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_030",
+          "score": 0.17276782975891386,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_030:0008:69587b5a3c2191e8"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_028",
+          "score": 0.15230073454523327,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_028:0009:aed2b22af984c22f"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_028",
+          "score": 0.14340624147721376,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_028:0006:6c515698659b03e6"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_009",
+          "score": 0.13819270071440157,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_009:0009:7221af79da4c7ac9"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_028",
+          "score": 0.1334258949878927,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_028:0000:4ae00e2665349737"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_033",
+          "score": 0.1332705804960369,
+          "page_start": 14,
+          "page_end": 16,
+          "chunk_id": "REF_033:0012:43da930d7b6722ee"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_032",
+      "question": "Sun H, Li K, Wang L, Zhao L, Yan C, Kong X, Liu N. Fetal agenesis of the corpus callosum: Clinical and genetic analysis in a series of 40 patients. Eur J Obstet Gynecol Reprod Biol. 2024;298:146-152. doi:10.1016/j.ejogrb",
+      "expected_source_id": "REF_032",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_032",
+          "score": 0.3503680525836821,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_032:0000:05b13bcf7fd97895"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_032",
+          "score": 0.31115185080619556,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_032:0008:625dce8171c4035d"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_032",
+          "score": 0.3102129774551439,
+          "page_start": 7,
+          "page_end": 7,
+          "chunk_id": "REF_032:0017:6ed9d318f1e8a899"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_032",
+          "score": 0.3061013454842411,
+          "page_start": 7,
+          "page_end": 7,
+          "chunk_id": "REF_032:0015:86bb2430705bcc57"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_032",
+          "score": 0.2695088767119768,
+          "page_start": 7,
+          "page_end": 7,
+          "chunk_id": "REF_032:0016:2c76fccd854b9e97"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_032",
+          "score": 0.2668255513576591,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_032:0011:4ceb6b81a97b35e0"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_032",
+          "score": 0.26488414295483736,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_032:0001:60b6e2548777bbd3"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_032",
+          "score": 0.25021403179240764,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_032:0012:35fca4fd71e6385f"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_032",
+          "score": 0.24909259309991869,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_032:0007:654abbe900ef1754"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_032",
+          "score": 0.24814183352895616,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_032:0014:9ab06269ae928668"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_033",
+      "question": "Santo S, D'Antonio F, Homfray T, et al. Counseling in fetal medicine: agenesis of the corpus callosum. Ultrasound Obstet Gynecol. 2012;40(5):513-521.",
+      "expected_source_id": "REF_033",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_033",
+          "score": 0.2837442102322959,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_033:0000:c68b18fce2b0d387"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_008",
+          "score": 0.2599451211758547,
+          "page_start": 9,
+          "page_end": 9,
+          "chunk_id": "REF_008:0018:5d0ae7af32846386"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_033",
+          "score": 0.24485384808174276,
+          "page_start": 20,
+          "page_end": 23,
+          "chunk_id": "REF_033:0017:c2e2d4e3810e649a"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_033",
+          "score": 0.2400229129339695,
+          "page_start": 22,
+          "page_end": 24,
+          "chunk_id": "REF_033:0018:b203b2528c6b9139"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_033",
+          "score": 0.2312456459241199,
+          "page_start": 19,
+          "page_end": 21,
+          "chunk_id": "REF_033:0016:048044a189fb3a26"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_033",
+          "score": 0.22558551756396067,
+          "page_start": 14,
+          "page_end": 16,
+          "chunk_id": "REF_033:0012:43da930d7b6722ee"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_018",
+          "score": 0.2241350473627969,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_018:0008:997a8a4da0de03f1"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_033",
+          "score": 0.22170745431508368,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_033:0001:1f2d46b59715e1d3"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_033",
+          "score": 0.22086809150309614,
+          "page_start": 16,
+          "page_end": 19,
+          "chunk_id": "REF_033:0014:dfc1b206f7687901"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_033",
+          "score": 0.2140563304113121,
+          "page_start": 11,
+          "page_end": 12,
+          "chunk_id": "REF_033:0009:d9baf33db2a46be0"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_034",
+      "question": "van Dijk T, Baas F, Barth PG, Poll-The BT. What's new in pontocerebellar hypoplasia? An update on genes and subtypes. Orphanet J Rare Dis. 2018;13(1):92.",
+      "expected_source_id": "REF_034",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_034",
+          "score": 0.515253371224235,
+          "page_start": 15,
+          "page_end": 16,
+          "chunk_id": "REF_034:0031:62ac4b040c559480"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_034",
+          "score": 0.355280281896915,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_034:0000:1810ceba15531d15"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_034",
+          "score": 0.3353900770522389,
+          "page_start": 14,
+          "page_end": 14,
+          "chunk_id": "REF_034:0024:674875166bcd1def"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_034",
+          "score": 0.3226668903785914,
+          "page_start": 14,
+          "page_end": 15,
+          "chunk_id": "REF_034:0027:a252236309922756"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_034",
+          "score": 0.3130494676246309,
+          "page_start": 13,
+          "page_end": 14,
+          "chunk_id": "REF_034:0023:d9a3754e183eb369"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_034",
+          "score": 0.31047196889927425,
+          "page_start": 14,
+          "page_end": 14,
+          "chunk_id": "REF_034:0025:7ec2ae26ac2f5b96"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_034",
+          "score": 0.2851955479032386,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_034:0003:0cc8f066410ec411"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_034",
+          "score": 0.2742065580974979,
+          "page_start": 15,
+          "page_end": 16,
+          "chunk_id": "REF_034:0030:07dda96050c734e2"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_034",
+          "score": 0.26789309458539134,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_034:0012:e6903330f462dd64"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_034",
+          "score": 0.26590757828169775,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_034:0001:4a11145093aa7059"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_035",
+      "question": "S\u00e1nchez-Albisua I, Fr\u00f6lich S, Barth PG, Steinlin M, Kr\u00e4geloh-Mann I. Natural course of pontocerebellar hypoplasia type 2A. Orphanet J Rare Dis. 2014;9:70.",
+      "expected_source_id": "REF_035",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_035",
+          "score": 0.4348260808029019,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_035:0018:c5721765ca06d5a8"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_035",
+          "score": 0.3435674597293791,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_035:0000:7bcbb23a9990c8e2"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_035",
+          "score": 0.3067663089296696,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_035:0017:b124a871142f5bac"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_035",
+          "score": 0.29783395594407996,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_035:0005:a5c7920936949473"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_034",
+          "score": 0.29340375078003383,
+          "page_start": 14,
+          "page_end": 14,
+          "chunk_id": "REF_034:0024:674875166bcd1def"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_035",
+          "score": 0.28524224500202316,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_035:0001:e10df1763c0c4621"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_035",
+          "score": 0.2768372172856435,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_035:0007:c27456bd1c19c40d"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_035",
+          "score": 0.2764706869802383,
+          "page_start": 9,
+          "page_end": 10,
+          "chunk_id": "REF_035:0013:52c4ddd88e8fedf1"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_035",
+          "score": 0.2626694348789166,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_035:0006:7fda711b0a625039"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_035",
+          "score": 0.2618163061949104,
+          "page_start": 9,
+          "page_end": 9,
+          "chunk_id": "REF_035:0012:a74841b2ff692bd5"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_037",
+      "question": "Amugongo LM, et al. Retrieval augmented generation for large language models in healthcare: A systematic review. Comput Biol Med. 2025;184:109355.",
       "expected_source_id": "REF_037",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_037",
-          "score": 0.3110614903424821,
-          "page_start": 4,
-          "page_end": 6,
-          "chunk_id": "REF_037:0005:6db656fa1b0c9026"
+          "score": 0.37483904014854563,
+          "page_start": 33,
+          "page_end": 33,
+          "chunk_id": "REF_037:0048:1a3575597ec41cc2"
         },
         {
           "rank": 2,
           "source_id": "REF_037",
-          "score": 0.28148794294240626,
+          "score": 0.3197925645868787,
           "page_start": 1,
           "page_end": 1,
-          "chunk_id": "REF_037:0000:76272a26c7736900"
+          "chunk_id": "REF_037:0000:1706fd8dc439a5b6"
         },
         {
           "rank": 3,
           "source_id": "REF_037",
-          "score": 0.2632557719979423,
-          "page_start": 2,
-          "page_end": 3,
-          "chunk_id": "REF_037:0003:760194bd14d711bd"
+          "score": 0.31090709466471034,
+          "page_start": 4,
+          "page_end": 6,
+          "chunk_id": "REF_037:0005:815ba6795c74ebb7"
         },
         {
           "rank": 4,
           "source_id": "REF_037",
-          "score": 0.26155177926576506,
-          "page_start": 1,
-          "page_end": 2,
-          "chunk_id": "REF_037:0001:5d535e06a0193b59"
+          "score": 0.2760166597586733,
+          "page_start": 28,
+          "page_end": 29,
+          "chunk_id": "REF_037:0039:ce6ee1191bed8926"
         },
         {
           "rank": 5,
           "source_id": "REF_037",
-          "score": 0.25867048362169015,
-          "page_start": 33,
+          "score": 0.2757595120281665,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_037:0001:f4244514e48e5598"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_037",
+          "score": 0.27542863921416116,
+          "page_start": 32,
           "page_end": 33,
-          "chunk_id": "REF_037:0048:a640591452613229"
+          "chunk_id": "REF_037:0047:2b840483493e268f"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_037",
+          "score": 0.27444357147061904,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_037:0003:815bd6d738e64c7e"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_037",
+          "score": 0.269505066836246,
+          "page_start": 27,
+          "page_end": 28,
+          "chunk_id": "REF_037:0038:0c724900dfb40934"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_037",
+          "score": 0.2691156579342289,
+          "page_start": 9,
+          "page_end": 10,
+          "chunk_id": "REF_037:0011:e78e100a40b0d0c5"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_037",
+          "score": 0.2652863389980038,
+          "page_start": 26,
+          "page_end": 27,
+          "chunk_id": "REF_037:0036:9836e51f81957bdb"
         }
       ]
     },
     {
-      "name": "feta_2024",
-      "question": "FeTA 2024 challenge automated fetal brain MRI segmentation and biometry",
+      "name": "title_lookup_REF_038",
+      "question": "Wada A, et al. Retrieval-augmented generation elevates local LLM quality for radiology contrast media consultation. npj Digit Med. 2025;8:1.",
+      "expected_source_id": "REF_038",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_038",
+          "score": 0.29645067476525266,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_038:0017:e9732fbe9a777acb"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_038",
+          "score": 0.2935350519074947,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_038:0000:9129efefcc9f7d34"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_038",
+          "score": 0.285589477018533,
+          "page_start": 7,
+          "page_end": 7,
+          "chunk_id": "REF_038:0013:e35c38ef5762b315"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_038",
+          "score": 0.28009063403238665,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_038:0014:2053769b95fcd20a"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_038",
+          "score": 0.2761717864029154,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_038:0005:1882a2f8e3ad574d"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_038",
+          "score": 0.26105525767679344,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_038:0004:59aa68f33f8d1a9b"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_038",
+          "score": 0.24922616717837182,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_038:0001:c897fbed687248b7"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_038",
+          "score": 0.24817656826105872,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_038:0015:ca7a5ec3ebe735ac"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_038",
+          "score": 0.246955014501363,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_038:0016:df1b70c10f1fd875"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_038",
+          "score": 0.24664876480343823,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_038:0006:4cd8d5e465af21af"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_040",
+      "question": "Adams LC, et al. Agentic AI and Large Language Models in Radiology: Opportunities and Hallucination Challenges. Bioengineering. 2024;11(12):1303.",
+      "expected_source_id": "REF_040",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_040",
+          "score": 0.3112354347624228,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_040:0000:6b4ec90ea8790b48"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_040",
+          "score": 0.29888471537658645,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_040:0002:373b5c9f8269f954"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_040",
+          "score": 0.29722331923405026,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_040:0001:d5194ee95f36b26f"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_040",
+          "score": 0.2940951167825849,
+          "page_start": 10,
+          "page_end": 10,
+          "chunk_id": "REF_040:0012:faec586edbfcaefd"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_040",
+          "score": 0.2935430588667743,
+          "page_start": 9,
+          "page_end": 10,
+          "chunk_id": "REF_040:0010:070b655e7ee8b224"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_040",
+          "score": 0.2633800686752075,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_040:0007:bacac9cf1ce77f04"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_040",
+          "score": 0.2600092678438125,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_040:0004:63d3ea797f838460"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_040",
+          "score": 0.25084938280390084,
+          "page_start": 10,
+          "page_end": 10,
+          "chunk_id": "REF_040:0011:474cd434109ea271"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_040",
+          "score": 0.24961469155114024,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_040:0003:5cc9f66799073f79"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_040",
+          "score": 0.23384210879976983,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_040:0009:2b44cf19a7cfa484"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_041",
+      "question": "Sanchez T, Mihailov A, Mart\u00ed-Juan G, et al. Data quality biases normative models derived from fetal brain MRI. bioRxiv. 2026.",
+      "expected_source_id": "REF_041",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_041",
+          "score": 0.33553411070336786,
+          "page_start": 34,
+          "page_end": 34,
+          "chunk_id": "REF_041:0030:e0d2a2565a2ba967"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_041",
+          "score": 0.3170767865851784,
+          "page_start": 34,
+          "page_end": 35,
+          "chunk_id": "REF_041:0031:4b3b3d0c51ad5327"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_041",
+          "score": 0.2997955929081334,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_041:0001:335e87e550815925"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_041",
+          "score": 0.28366093264980974,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_041:0002:32340fbe8d789be3"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_041",
+          "score": 0.27895591883918996,
+          "page_start": 25,
+          "page_end": 26,
+          "chunk_id": "REF_041:0024:0b30c0635c3562b5"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_041",
+          "score": 0.2782395613720297,
+          "page_start": 18,
+          "page_end": 19,
+          "chunk_id": "REF_041:0016:a4d0e045019689bb"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_041",
+          "score": 0.2710346822189399,
+          "page_start": 20,
+          "page_end": 21,
+          "chunk_id": "REF_041:0019:73abb85fb6d302dc"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_041",
+          "score": 0.2705992166690822,
+          "page_start": 22,
+          "page_end": 23,
+          "chunk_id": "REF_041:0021:bd41b898dac6fb24"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_041",
+          "score": 0.26676273728580474,
+          "page_start": 24,
+          "page_end": 25,
+          "chunk_id": "REF_041:0023:f2f9fed83aad4fc1"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_041",
+          "score": 0.25386122746667056,
+          "page_start": 19,
+          "page_end": 20,
+          "chunk_id": "REF_041:0017:16f4910be99ea5da"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_042",
+      "question": "Sanchez T, et al. Biometry and volumetry in multi-centric fetal brain magnetic resonance imaging. Pediatr Radiol. 2025.",
+      "expected_source_id": "REF_042",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_042",
+          "score": 0.23455296509698148,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_042:0000:164a798875ecc3e8"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_042",
+          "score": 0.22716487029107818,
+          "page_start": 11,
+          "page_end": 12,
+          "chunk_id": "REF_042:0017:9ca4722fa5edcc50"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_042",
+          "score": 0.21323412861066596,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_042:0016:e264e00412a5a031"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_042",
+          "score": 0.2005625114713138,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_042:0011:eb94046b2201c941"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_042",
+          "score": 0.19059212287695929,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_042:0005:39ebe2a58ea9857e"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_042",
+          "score": 0.1836929543846307,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_042:0010:e5ba722f0e789d5d"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_042",
+          "score": 0.18133478987847945,
+          "page_start": 10,
+          "page_end": 10,
+          "chunk_id": "REF_042:0013:7c8c4247f1a069dc"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_042",
+          "score": 0.18105142741088423,
+          "page_start": 7,
+          "page_end": 7,
+          "chunk_id": "REF_042:0009:0fba34c6e5da00fa"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_042",
+          "score": 0.17556167356485164,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_042:0015:e2672850be3e2465"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_042",
+          "score": 0.16569731251537748,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_042:0003:87706c66e2b3cde4"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_043",
+      "question": "Zalevskyi V, Sanchez T, Kaandorp M, et al. Advances in automated fetal brain MRI segmentation and biometry: Insights from the FeTA 2024 challenge. Med Image Anal. 2026;109:103941.",
       "expected_source_id": "REF_043",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_043",
-          "score": 0.2523417292578068,
+          "score": 0.3451919604356,
           "page_start": 102,
           "page_end": 102,
           "chunk_id": "REF_043:0100:7ab31551f491e9e3"
@@ -500,7 +3366,7 @@
         {
           "rank": 2,
           "source_id": "REF_043",
-          "score": 0.2373822721061752,
+          "score": 0.32821625956595496,
           "page_start": 101,
           "page_end": 102,
           "chunk_id": "REF_043:0099:e89a213d3eb66f6c"
@@ -508,47 +3374,87 @@
         {
           "rank": 3,
           "source_id": "REF_043",
-          "score": 0.23482371395316354,
-          "page_start": 28,
-          "page_end": 29,
-          "chunk_id": "REF_043:0044:23743bd0ae796b34"
-        },
-        {
-          "rank": 4,
-          "source_id": "REF_043",
-          "score": 0.23333197691756435,
+          "score": 0.3280844050374546,
           "page_start": 103,
           "page_end": 105,
           "chunk_id": "REF_043:0103:7c7d3d3d22fc7934"
         },
         {
+          "rank": 4,
+          "source_id": "REF_043",
+          "score": 0.3184163462104325,
+          "page_start": 102,
+          "page_end": 102,
+          "chunk_id": "REF_043:0101:3e8587ac6c63221c"
+        },
+        {
           "rank": 5,
           "source_id": "REF_043",
-          "score": 0.21545046381973884,
+          "score": 0.2992783955134401,
+          "page_start": 28,
+          "page_end": 29,
+          "chunk_id": "REF_043:0044:f3da250c8acad231"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_043",
+          "score": 0.29385970446474535,
           "page_start": 105,
           "page_end": 106,
           "chunk_id": "REF_043:0104:3e589b6242b7726d"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_043",
+          "score": 0.287219072750043,
+          "page_start": 100,
+          "page_end": 101,
+          "chunk_id": "REF_043:0097:076eceec876c2159"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_043",
+          "score": 0.28693916635918143,
+          "page_start": 101,
+          "page_end": 101,
+          "chunk_id": "REF_043:0098:dd470c141544e1d1"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_043",
+          "score": 0.27951314005732886,
+          "page_start": 107,
+          "page_end": 107,
+          "chunk_id": "REF_043:0106:83092b999952412b"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_043",
+          "score": 0.27775000536459094,
+          "page_start": 103,
+          "page_end": 103,
+          "chunk_id": "REF_043:0102:cfcb019095306829"
         }
       ]
     },
     {
-      "name": "ventriculomegaly_classification_cdss",
-      "question": "AI-driven clinical decision support automated ventriculomegaly classification fetal brain MRI",
+      "name": "title_lookup_REF_045",
+      "question": "Aslan H, et al. AI-Driven Clinical Decision Support System for Automated Ventriculomegaly Classification from Fetal Brain MRI. Journal of Imaging (MDPI). 2025;11(12):444.",
       "expected_source_id": "REF_045",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_045",
-          "score": 0.28002209195169003,
+          "score": 0.31544779016545116,
           "page_start": 1,
           "page_end": 1,
-          "chunk_id": "REF_045:0000:3801826f5c03f984"
+          "chunk_id": "REF_045:0000:b08b0586805c8207"
         },
         {
           "rank": 2,
           "source_id": "REF_045",
-          "score": 0.26226064425466006,
+          "score": 0.2928685381428253,
           "page_start": 2,
           "page_end": 3,
           "chunk_id": "REF_045:0002:1ba0d5280a9c8e15"
@@ -556,95 +3462,175 @@
         {
           "rank": 3,
           "source_id": "REF_045",
-          "score": 0.2366009067841428,
+          "score": 0.27783693253900527,
           "page_start": 16,
           "page_end": 17,
-          "chunk_id": "REF_045:0019:8bdfb262d4871b1e"
+          "chunk_id": "REF_045:0019:415357113ce756f6"
         },
         {
           "rank": 4,
           "source_id": "REF_045",
-          "score": 0.2207762240545628,
+          "score": 0.27155964815675626,
           "page_start": 1,
           "page_end": 2,
-          "chunk_id": "REF_045:0001:5c726552e58b7591"
+          "chunk_id": "REF_045:0001:48ec86b0def47d6b"
         },
         {
           "rank": 5,
           "source_id": "REF_045",
-          "score": 0.20123733676980216,
+          "score": 0.25438169997266064,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_045:0010:a0c62c387a95cbaf"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_045",
+          "score": 0.2479102336603908,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_045:0005:ad847c7ae7ae700c"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_045",
+          "score": 0.24594018920239008,
           "page_start": 4,
           "page_end": 6,
-          "chunk_id": "REF_045:0006:d94dafefa53f5be0"
+          "chunk_id": "REF_045:0006:de9a718e81b1a7cd"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_045",
+          "score": 0.23159782990113364,
+          "page_start": 14,
+          "page_end": 15,
+          "chunk_id": "REF_045:0017:5191a427bb0e3851"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_045",
+          "score": 0.2184930283497516,
+          "page_start": 19,
+          "page_end": 19,
+          "chunk_id": "REF_045:0024:f495bbec206d6550"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_045",
+          "score": 0.21582061396215266,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_045:0003:58020125a3ae30b2"
         }
       ]
     },
     {
-      "name": "posterior_fossa_ntd",
-      "question": "posterior fossa morphometry fetuses neural tube defects spine MR-based morphometry",
+      "name": "title_lookup_REF_046",
+      "question": "Woitek R, Dvorak A, Weber M, et al. MR-based morphometry of the posterior fossa in fetuses with neural tube defects of the spine. PLOS One. 2014;9(11):e112585.",
       "expected_source_id": "REF_046",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_046",
-          "score": 0.31937067649291495,
+          "score": 0.40975550537190975,
           "page_start": 1,
           "page_end": 1,
-          "chunk_id": "REF_046:0000:cf4af3eea093b8d9"
+          "chunk_id": "REF_046:0000:2f59e66ba86d13a1"
         },
         {
           "rank": 2,
           "source_id": "REF_046",
-          "score": 0.3096512157659238,
+          "score": 0.38226746905940656,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_046:0001:cdb7296a104146cd"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_046",
+          "score": 0.35616506982270246,
           "page_start": 2,
           "page_end": 3,
           "chunk_id": "REF_046:0004:c3006defe109e828"
         },
         {
-          "rank": 3,
-          "source_id": "REF_046",
-          "score": 0.3072562178046339,
-          "page_start": 4,
-          "page_end": 5,
-          "chunk_id": "REF_046:0007:9929ab280dc1aa4a"
-        },
-        {
           "rank": 4,
           "source_id": "REF_046",
-          "score": 0.29801498276454824,
-          "page_start": 3,
-          "page_end": 4,
-          "chunk_id": "REF_046:0005:91ae50ebb694580a"
+          "score": 0.35578193662382873,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_046:0007:25d03453304559f6"
         },
         {
           "rank": 5,
           "source_id": "REF_046",
-          "score": 0.28849889474040236,
+          "score": 0.3552100199626572,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_046:0009:c5e1263193a760e5"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_046",
+          "score": 0.3451100179409675,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_046:0005:77f984a64716e086"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_046",
+          "score": 0.3412514170193309,
           "page_start": 6,
           "page_end": 7,
-          "chunk_id": "REF_046:0010:749132327063fa81"
+          "chunk_id": "REF_046:0010:595c40ec344dfbe0"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_046",
+          "score": 0.3266485514872947,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_046:0006:748c7d0a9f3e894f"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_046",
+          "score": 0.31755539886358136,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_046:0013:8c45c2c19c88b6f6"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_046",
+          "score": 0.2832598005249819,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_046:0011:a060d2a810efab83"
         }
       ]
     },
     {
-      "name": "posterior_fossa_brain_stem_reliability",
-      "question": "reliability MR imaging posterior fossa brain stem measurements open spinal dysraphism fetal surgery",
+      "name": "title_lookup_REF_047",
+      "question": "Aertsen M, Verduyckt J, De Keyzer F, et al. Reliability of MR Imaging-Based Posterior Fossa and Brain Stem Measurements in Open Spinal Dysraphism in the Era of Fetal Surgery. AJNR Am J Neuroradiol. 2019;40(1):191-198.",
       "expected_source_id": "REF_047",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
           "source_id": "REF_047",
-          "score": 0.40707129985508994,
+          "score": 0.4990428882329033,
           "page_start": 1,
           "page_end": 2,
-          "chunk_id": "REF_047:0000:fb630937bc518921"
+          "chunk_id": "REF_047:0000:cbd020b2c279fd43"
         },
         {
           "rank": 2,
           "source_id": "REF_047",
-          "score": 0.2744627780716739,
+          "score": 0.3401732458890779,
           "page_start": 3,
           "page_end": 4,
           "chunk_id": "REF_047:0004:f0fccf46f63d28ab"
@@ -652,174 +3638,246 @@
         {
           "rank": 3,
           "source_id": "REF_047",
-          "score": 0.2674585164153474,
-          "page_start": 3,
-          "page_end": 3,
-          "chunk_id": "REF_047:0002:cf1eaa8bddafdca4"
+          "score": 0.3400010028489416,
+          "page_start": 9,
+          "page_end": 9,
+          "chunk_id": "REF_047:0014:aba1eb741ffd7cc8"
         },
         {
           "rank": 4,
           "source_id": "REF_047",
-          "score": 0.25903216101432747,
+          "score": 0.3283545983753967,
+          "page_start": 5,
+          "page_end": 7,
+          "chunk_id": "REF_047:0009:4ee0c79f884819ce"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_047",
+          "score": 0.3167075277688117,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_047:0002:97a12a1b62c8f29d"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_047",
+          "score": 0.3162882057029693,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_047:0003:91a17578d73fc354"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_047",
+          "score": 0.3157124590436558,
           "page_start": 7,
           "page_end": 8,
-          "chunk_id": "REF_047:0010:e3c0e5b1c5687ad1"
+          "chunk_id": "REF_047:0010:6a5d0aceb83d294e"
         },
         {
-          "rank": 5,
+          "rank": 8,
           "source_id": "REF_047",
-          "score": 0.2544555312676204,
-          "page_start": 3,
+          "score": 0.314572244406619,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_047:0007:304de3832f8f3feb"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_047",
+          "score": 0.3038729889482886,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_047:0013:7eef093c5ed362b5"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_047",
+          "score": 0.29699214593251066,
+          "page_start": 2,
           "page_end": 3,
-          "chunk_id": "REF_047:0003:797791ffc837cd41"
+          "chunk_id": "REF_047:0001:46212799806e25f9"
         }
       ]
     },
     {
-      "name": "tilea_new_reference_data",
-      "question": "cerebral biometry in fetal magnetic resonance imaging new reference data Tilea Alberti Adamsbaum",
-      "expected_source_id": "REF_007",
+      "name": "title_lookup_REF_048",
+      "question": "D'Addario V, Pinto V, Di Cagno L, Pintucci A. The clivus-supraocciput angle: a useful measurement to evaluate the shape and size of the fetal posterior fossa and to diagnose Chiari II malformation. Ultrasound Obstet Gyne",
+      "expected_source_id": "REF_048",
       "passed": true,
       "retrieved": [
         {
           "rank": 1,
-          "source_id": "REF_007",
-          "score": 0.2534932284722685,
+          "source_id": "REF_048",
+          "score": 0.5128397655379867,
           "page_start": 1,
           "page_end": 1,
-          "chunk_id": "REF_007:0000:b01fea9a93ca5804"
+          "chunk_id": "REF_048:0000:7f937e80a5eaa713"
         },
         {
           "rank": 2,
-          "source_id": "REF_007",
-          "score": 0.25275499293137316,
-          "page_start": 1,
-          "page_end": 2,
-          "chunk_id": "REF_007:0001:1a12744a84cd381d"
-        },
-        {
-          "rank": 3,
-          "source_id": "REF_007",
-          "score": 0.24095392474759358,
-          "page_start": 4,
-          "page_end": 5,
-          "chunk_id": "REF_007:0007:881d6bc847655e3d"
-        },
-        {
-          "rank": 4,
-          "source_id": "REF_007",
-          "score": 0.21826364198582107,
-          "page_start": 5,
-          "page_end": 6,
-          "chunk_id": "REF_007:0008:993eb05408031538"
-        },
-        {
-          "rank": 5,
-          "source_id": "REF_007",
-          "score": 0.21437519848458947,
+          "source_id": "REF_048",
+          "score": 0.44343714162356895,
           "page_start": 3,
           "page_end": 4,
-          "chunk_id": "REF_007:0005:7ebf6f8a4b296a9f"
-        }
-      ]
-    },
-    {
-      "name": "severe_bilateral_ventriculomegaly_review",
-      "question": "isolated severe bilateral ventriculomegaly systematic review meta-analysis neurodevelopmental outcome Carta Kaelin Agten Belcaro Bhide",
-      "expected_source_id": "REF_017",
-      "passed": true,
-      "retrieved": [
-        {
-          "rank": 1,
-          "source_id": "REF_017",
-          "score": 0.4765693568403715,
-          "page_start": 33,
-          "page_end": 34,
-          "chunk_id": "REF_017:0019:001d8eea6b0de394"
-        },
-        {
-          "rank": 2,
-          "source_id": "REF_017",
-          "score": 0.29517523948723734,
-          "page_start": 32,
-          "page_end": 34,
-          "chunk_id": "REF_017:0018:597f43bfb082f9c0"
+          "chunk_id": "REF_048:0004:51f1a2b123cde281"
         },
         {
           "rank": 3,
-          "source_id": "REF_017",
-          "score": 0.29084794639484385,
-          "page_start": 19,
-          "page_end": 22,
-          "chunk_id": "REF_017:0012:a34815fafaf85234"
+          "source_id": "REF_048",
+          "score": 0.4200326065828479,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_048:0006:571e663a708c3eb4"
         },
         {
           "rank": 4,
-          "source_id": "REF_017",
-          "score": 0.28748518307151005,
-          "page_start": 1,
-          "page_end": 3,
-          "chunk_id": "REF_017:0000:5271a4159c2d7e0e"
-        },
-        {
-          "rank": 5,
-          "source_id": "REF_016",
-          "score": 0.27175285039878666,
-          "page_start": 8,
-          "page_end": 8,
-          "chunk_id": "REF_016:0012:27e2c4d44f96d19f"
-        }
-      ]
-    },
-    {
-      "name": "corpus_callosum_counseling",
-      "question": "counseling in fetal medicine agenesis of the corpus callosum Santo D'Antonio Homfray",
-      "expected_source_id": "REF_033",
-      "passed": true,
-      "retrieved": [
-        {
-          "rank": 1,
-          "source_id": "REF_033",
-          "score": 0.28039026948942086,
+          "source_id": "REF_048",
+          "score": 0.40783280567424085,
           "page_start": 1,
           "page_end": 2,
-          "chunk_id": "REF_033:0000:c68b18fce2b0d387"
-        },
-        {
-          "rank": 2,
-          "source_id": "REF_033",
-          "score": 0.24597919594228296,
-          "page_start": 20,
-          "page_end": 23,
-          "chunk_id": "REF_033:0017:c2e2d4e3810e649a"
-        },
-        {
-          "rank": 3,
-          "source_id": "REF_033",
-          "score": 0.23581141511535236,
-          "page_start": 19,
-          "page_end": 21,
-          "chunk_id": "REF_033:0016:048044a189fb3a26"
-        },
-        {
-          "rank": 4,
-          "source_id": "REF_033",
-          "score": 0.23375221672972843,
-          "page_start": 16,
-          "page_end": 19,
-          "chunk_id": "REF_033:0014:dfc1b206f7687901"
+          "chunk_id": "REF_048:0001:2e393154f69815a4"
         },
         {
           "rank": 5,
-          "source_id": "REF_033",
-          "score": 0.22100798633705215,
-          "page_start": 22,
-          "page_end": 24,
-          "chunk_id": "REF_033:0018:b203b2528c6b9139"
+          "source_id": "REF_048",
+          "score": 0.3823666670356086,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_048:0003:5f10c43cb8872761"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_048",
+          "score": 0.37901368281218356,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_048:0002:49ee333c25c49311"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_048",
+          "score": 0.37001421510511046,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_048:0005:befa4fd74f914fcb"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_048",
+          "score": 0.31743481576194177,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_048:0007:55a118f57d8ac373"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_046",
+          "score": 0.2988758548645063,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_046:0012:f3e68bafa9781cd8"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_047",
+          "score": 0.2450107616910678,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_047:0013:7eef093c5ed362b5"
+        }
+      ]
+    },
+    {
+      "name": "title_lookup_REF_049",
+      "question": "Bahlmann F, Reinhard I, Schramm T, Geipel A, Gembruch U, von Kaisenberg CS, Schmitz R, Stupin J, Chaoui R, Karl K, Kalache K, Faschingbauer F, Ponnath M, Rempen A, Kozlowski P. Cranial and cerebral signs in the diagnosis",
+      "expected_source_id": "REF_049",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_049",
+          "score": 0.4545271221132026,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_049:0000:0fc74d7b91652a54"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_049",
+          "score": 0.35551039838676474,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_049:0012:00392c4a17d43229"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_049",
+          "score": 0.33365731825137257,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_049:0005:243bce96ebd9fbeb"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_049",
+          "score": 0.33122579301590654,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_049:0010:ccd022d928d90faa"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_049",
+          "score": 0.3244225384822305,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_049:0009:d5d2d8478d92eb15"
+        },
+        {
+          "rank": 6,
+          "source_id": "REF_049",
+          "score": 0.31270842104121604,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_049:0016:a7cb274e7970e336"
+        },
+        {
+          "rank": 7,
+          "source_id": "REF_049",
+          "score": 0.3052560154934091,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_049:0001:221b011f2d962ccf"
+        },
+        {
+          "rank": 8,
+          "source_id": "REF_049",
+          "score": 0.3032531047736694,
+          "page_start": 4,
+          "page_end": 4,
+          "chunk_id": "REF_049:0006:5aab52fbcbce296b"
+        },
+        {
+          "rank": 9,
+          "source_id": "REF_049",
+          "score": 0.302381808632254,
+          "page_start": 7,
+          "page_end": 7,
+          "chunk_id": "REF_049:0013:4dbe67f063daf86a"
+        },
+        {
+          "rank": 10,
+          "source_id": "REF_049",
+          "score": 0.2993199451006504,
+          "page_start": 5,
+          "page_end": 5,
+          "chunk_id": "REF_049:0008:2161197ee6470ba5"
         }
       ]
     }
   ],
-  "passed": 17,
+  "passed": 44,
   "failed": 0
 }

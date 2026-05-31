@@ -12,6 +12,20 @@ from .types import DocumentChunk
 
 WHITESPACE_RE = re.compile(r"\s+")
 SENTENCE_BOUNDARY_RE = re.compile(r"(?<=[.!?])\s+(?=[\"'(\[]?[A-Z0-9])")
+PDF_TEXT_REPLACEMENTS = {
+    "\u00a0": " ",
+    "\u00ad": "",
+    "\u2010": "-",
+    "\u2011": "-",
+    "\u2012": "-",
+    "\u2013": "-",
+    "\u2014": "-",
+    "\ufb00": "ff",
+    "\ufb01": "fi",
+    "\ufb02": "fl",
+    "\ufb03": "ffi",
+    "\ufb04": "ffl",
+}
 
 
 @dataclass(frozen=True)
@@ -26,6 +40,9 @@ def normalize_text(text: str) -> str:
     """Normalize extraction artifacts while preserving readable prose."""
 
     text = text.replace("\r", "\n")
+    for before, after in PDF_TEXT_REPLACEMENTS.items():
+        text = text.replace(before, after)
+    text = text.replace("\x00", " ")
     text = re.sub(r"(\w)-\n(\w)", r"\1\2", text)
     text = text.replace("\n", " ")
     return WHITESPACE_RE.sub(" ", text).strip()

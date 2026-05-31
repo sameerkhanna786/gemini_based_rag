@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-05-31T19:14:15.209636+00:00",
+  "generated_at": "2026-05-31T20:17:12.548950+00:00",
   "index_dir": "vector_db/fetal_mri",
   "questions": "data/qa_eval_questions.json",
   "retrieval_only": true,
-  "passed": 5,
+  "validate_context_terms": true,
+  "passed": 10,
   "failed": 0,
   "cases": [
     {
@@ -23,6 +24,8 @@
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
       "error": "",
       "passed": true
     },
@@ -45,6 +48,8 @@
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
       "error": "",
       "passed": true
     },
@@ -57,16 +62,18 @@
       "retrieved_sources": [
         "REF_014",
         "REF_018",
+        "REF_019",
+        "REF_019",
         "REF_014",
-        "REF_045",
-        "REF_045",
-        "REF_018"
+        "REF_016"
       ],
       "source_pass": true,
       "answer": "",
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
       "error": "",
       "passed": true
     },
@@ -89,6 +96,8 @@
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
       "error": "",
       "passed": true
     },
@@ -100,10 +109,10 @@
       ],
       "retrieved_sources": [
         "REF_018",
-        "REF_018",
+        "REF_045",
         "REF_018",
         "REF_045",
-        "REF_045",
+        "REF_018",
         "REF_018"
       ],
       "source_pass": true,
@@ -111,6 +120,128 @@
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "garel_biometry_parameters",
+      "question": "In Garel's fetal cerebral biometry paper, which MR biometric parameters did the paper analyze?",
+      "expected_sources": [
+        "REF_005"
+      ],
+      "retrieved_sources": [
+        "REF_005",
+        "REF_007",
+        "REF_005",
+        "REF_005",
+        "REF_011",
+        "REF_007"
+      ],
+      "source_pass": true,
+      "answer": "",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "csp_mri_trend",
+      "question": "In the normal fetal Cavum Septum Pellucidum MRI biometric data paper, what trend did the authors report for CSP width and height between 27 and 42 weeks gestation?",
+      "expected_sources": [
+        "REF_009"
+      ],
+      "retrieved_sources": [
+        "REF_009",
+        "REF_009",
+        "REF_009",
+        "REF_009",
+        "REF_009",
+        "REF_009"
+      ],
+      "source_pass": true,
+      "answer": "",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "dandy_walker_triad",
+      "question": "According to the SMFM Dandy-Walker Malformation consult, what three findings define the classic triad of Dandy-Walker malformation?",
+      "expected_sources": [
+        "REF_023"
+      ],
+      "retrieved_sources": [
+        "REF_023",
+        "REF_023",
+        "REF_023",
+        "REF_023",
+        "REF_023",
+        "REF_023"
+      ],
+      "source_pass": true,
+      "answer": "",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "posterior_fossa_growth_trajectories",
+      "question": "In Vatansever et al.'s multidimensional fetal posterior fossa study, what were the main objectives of the fetal neuroimaging study?",
+      "expected_sources": [
+        "REF_010"
+      ],
+      "retrieved_sources": [
+        "REF_010",
+        "REF_003",
+        "REF_010",
+        "REF_010",
+        "REF_010",
+        "REF_010"
+      ],
+      "source_pass": true,
+      "answer": "",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "clivus_supraocciput_angle",
+      "question": "In the clivus-supraocciput angle paper, what practical advantage did the authors describe for this measurement in evaluating the fetal posterior fossa?",
+      "expected_sources": [
+        "REF_048"
+      ],
+      "retrieved_sources": [
+        "REF_048",
+        "REF_048",
+        "REF_048",
+        "REF_048",
+        "REF_048",
+        "REF_048"
+      ],
+      "source_pass": true,
+      "answer": "",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
       "error": "",
       "passed": true
     }

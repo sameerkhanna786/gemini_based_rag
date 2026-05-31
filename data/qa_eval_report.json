@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-05-31T19:15:43.445944+00:00",
+  "generated_at": "2026-05-31T20:16:55.862738+00:00",
   "index_dir": "vector_db/fetal_mri",
   "questions": "data/qa_eval_questions.json",
-  "retrieval_only": false,
-  "passed": 5,
+  "retrieval_only": true,
+  "validate_context_terms": true,
+  "passed": 10,
   "failed": 0,
   "cases": [
     {
@@ -19,10 +20,12 @@
         "REF_012"
       ],
       "source_pass": true,
-      "answer": "In experimental results on 214 volumes, the reported mean L1 differences for fetal brain MRI measurements were 1.55mm for Cerebral Biparietal Diameter (CBD), 1.45mm for Bone Biparietal Diameter (BBD), and 1.23mm for Trans Cerebellum Diameter (TCD) [C3].",
+      "answer": "",
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
       "error": "",
       "passed": true
     },
@@ -41,10 +44,12 @@
         "REF_011"
       ],
       "source_pass": true,
-      "answer": "The midbrain to pons to medulla oblongata area ratio changed from 2:1:1 in the early second trimester to 2:3:2 at the end of pregnancy [C1]. This change reflects a relative increase in the area of the pons and a relative decrease in the area of the midbrain during gestation [C3]. The areal contribution of the pons to the brainstem changed significantly from 30.9% to 44.1%, while the midbrain's contribution changed from 41.2% to 28.9% between the first and last five weeks of gestation [C2]. The medulla oblongata's areal contribution remained relatively stable [C2].",
+      "answer": "",
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
       "error": "",
       "passed": true
     },
@@ -57,16 +62,18 @@
       "retrieved_sources": [
         "REF_014",
         "REF_018",
+        "REF_019",
+        "REF_019",
         "REF_014",
-        "REF_045",
-        "REF_045",
-        "REF_018"
+        "REF_016"
       ],
       "source_pass": true,
-      "answer": "Lateral ventricular width should be measured in the axial plane, in the thalamic section, at the level of the atrium, and at the posterior margin of the glomus of the choroid plexus [C1]. Ventricular width less than 10 mm is considered normal during pregnancy [C1].",
+      "answer": "",
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
       "error": "",
       "passed": true
     },
@@ -85,10 +92,12 @@
         "REF_037"
       ],
       "source_pass": true,
-      "answer": "When external knowledge was included, GPT-4's average accuracy on medical multiple-choice questions increased from 73.44% to 79.97% [C1].",
+      "answer": "",
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
       "error": "",
       "passed": true
     },
@@ -100,17 +109,139 @@
       ],
       "retrieved_sources": [
         "REF_018",
-        "REF_018",
+        "REF_045",
         "REF_018",
         "REF_045",
-        "REF_045",
+        "REF_018",
         "REF_018"
       ],
       "source_pass": true,
-      "answer": "Based on the provided literature, the lateral ventricle width thresholds for defining mild, moderate, and severe ventriculomegaly are as follows:\n\n*   **Mild:** 10\u201312.5 mm [C5]\n*   **Moderate:** 12.5\u201315 mm [C5]\n*   **Severe:** \u226515 mm [C5]",
+      "answer": "",
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "garel_biometry_parameters",
+      "question": "In Garel's fetal cerebral biometry paper, which MR biometric parameters did the paper analyze?",
+      "expected_sources": [
+        "REF_005"
+      ],
+      "retrieved_sources": [
+        "REF_005",
+        "REF_007",
+        "REF_005",
+        "REF_005",
+        "REF_011",
+        "REF_007"
+      ],
+      "source_pass": true,
+      "answer": "",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "csp_mri_trend",
+      "question": "In the normal fetal Cavum Septum Pellucidum MRI biometric data paper, what trend did the authors report for CSP width and height between 27 and 42 weeks gestation?",
+      "expected_sources": [
+        "REF_009"
+      ],
+      "retrieved_sources": [
+        "REF_009",
+        "REF_009",
+        "REF_009",
+        "REF_009",
+        "REF_009",
+        "REF_009"
+      ],
+      "source_pass": true,
+      "answer": "",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "dandy_walker_triad",
+      "question": "According to the SMFM Dandy-Walker Malformation consult, what three findings define the classic triad of Dandy-Walker malformation?",
+      "expected_sources": [
+        "REF_023"
+      ],
+      "retrieved_sources": [
+        "REF_023",
+        "REF_023",
+        "REF_023",
+        "REF_023",
+        "REF_023",
+        "REF_023"
+      ],
+      "source_pass": true,
+      "answer": "",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "posterior_fossa_growth_trajectories",
+      "question": "In Vatansever et al.'s multidimensional fetal posterior fossa study, what were the main objectives of the fetal neuroimaging study?",
+      "expected_sources": [
+        "REF_010"
+      ],
+      "retrieved_sources": [
+        "REF_010",
+        "REF_003",
+        "REF_010",
+        "REF_010",
+        "REF_010",
+        "REF_010"
+      ],
+      "source_pass": true,
+      "answer": "",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "clivus_supraocciput_angle",
+      "question": "In the clivus-supraocciput angle paper, what practical advantage did the authors describe for this measurement in evaluating the fetal posterior fossa?",
+      "expected_sources": [
+        "REF_048"
+      ],
+      "retrieved_sources": [
+        "REF_048",
+        "REF_048",
+        "REF_048",
+        "REF_048",
+        "REF_048",
+        "REF_048"
+      ],
+      "source_pass": true,
+      "answer": "",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "context_required_term_pass": true,
+      "missing_context_terms": [],
       "error": "",
       "passed": true
     }
