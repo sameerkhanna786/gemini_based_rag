@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit the committed PDF corpus and rebuilt TF-IDF index."""
+"""Audit the committed PDF corpus and trained sklearn TF-IDF index."""
 
 from __future__ import annotations
 
@@ -148,6 +148,10 @@ def build_reports(args: argparse.Namespace) -> dict[str, Any]:
             "chunk_count": meta.get("chunk_count"),
             "vocabulary_size": meta.get("vocabulary_size"),
             "retrieval_backend": meta.get("retrieval_backend"),
+            "tfidf_implementation": meta.get("tfidf_implementation"),
+            "sklearn_version": meta.get("sklearn_version"),
+            "vectorizer_file": meta.get("vectorizer_file"),
+            "matrix_file": meta.get("matrix_file"),
         },
         "entries": entries,
     }
@@ -203,6 +207,11 @@ def build_reports(args: argparse.Namespace) -> dict[str, Any]:
         "chunked_pdfs": coverage_report["chunked_pdfs"],
         "chunk_count": meta.get("chunk_count"),
         "vocabulary_size": meta.get("vocabulary_size"),
+        "retrieval_backend": meta.get("retrieval_backend"),
+        "tfidf_implementation": meta.get("tfidf_implementation"),
+        "sklearn_version": meta.get("sklearn_version"),
+        "vectorizer_file": meta.get("vectorizer_file"),
+        "matrix_file": meta.get("matrix_file"),
         "chunking": chunking,
         "missing_references": missing_references,
         "validation": {

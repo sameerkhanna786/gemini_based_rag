@@ -79,8 +79,10 @@ class CorpusRagTest(unittest.TestCase):
         vectors = self.store.vectors
 
         self.assertEqual(metadata["retrieval_backend"], "tfidf")
+        self.assertEqual(metadata["tfidf_implementation"], "sklearn")
         self.assertEqual(metadata["chunk_count"], len(self.chunks))
-        self.assertEqual(len(vectors), len(self.chunks))
+        self.assertEqual(vectors.shape[0], len(self.chunks))
+        self.assertEqual(vectors.shape[1], metadata["vocabulary_size"])
         self.assertEqual(metadata["chunk_count"], self.summary["chunk_count"])
         self.assertEqual(metadata["vocabulary_size"], self.summary["vocabulary_size"])
 

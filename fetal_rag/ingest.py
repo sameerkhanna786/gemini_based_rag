@@ -88,7 +88,8 @@ def build_tfidf_index(
     overlap_words: int = 80,
     min_df: int = 1,
     max_df_ratio: float = 0.95,
-    max_terms_per_chunk: int | None = 700,
+    max_features: int | None = None,
+    max_terms_per_chunk: int | None = None,
 ) -> TfidfStore:
     chunks = collect_pdf_chunks(
         pdf_dir,
@@ -101,11 +102,13 @@ def build_tfidf_index(
         chunks,
         min_df=min_df,
         max_df_ratio=max_df_ratio,
+        max_features=max_features,
         max_terms_per_chunk=max_terms_per_chunk,
         build_config={
             "pdf_dir": str(pdf_dir),
             "manifest_path": str(manifest_path) if manifest_path else None,
             "chunk_words": chunk_words,
             "overlap_words": overlap_words,
+            "max_features": max_features,
         },
     )

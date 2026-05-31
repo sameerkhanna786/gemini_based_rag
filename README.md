@@ -7,7 +7,7 @@ This repo is intentionally simple:
 
 - PDF text is extracted with `pypdf`.
 - Chunks are sentence-aware, page-aware, and overlap enough for context continuity.
-- Retrieval uses a local TF-IDF index, so it runs on a laptop or Hugging Face Space
+- Retrieval uses a local sklearn TF-IDF index, so it runs on a laptop or Hugging Face Space
   without GPUs, vector databases, model downloads, or embedding API quota.
 - Gemini is used only for final grounded answer generation.
 - The model is instructed to answer only from retrieved chunks and to cite each
@@ -23,7 +23,7 @@ The repo commits a ready-to-use teaching corpus:
 - source code, manifests, tests, and JSON reports
 - curated PDFs under `papers/corpus/`
 - PDF-to-reference mapping in `data/pdf_corpus_files.json`
-- the rebuilt lightweight TF-IDF index under `vector_db/fetal_mri/`
+- the trained lightweight sklearn TF-IDF index under `vector_db/fetal_mri/`
 
 It does not commit:
 
@@ -49,7 +49,7 @@ RAG_RETRIEVAL_BACKEND=tfidf
 RAG_INDEX_DIR=vector_db/fetal_mri
 ```
 
-The committed corpus and TF-IDF index are ready to use immediately. Rebuild only when you add,
+The committed corpus and sklearn TF-IDF index are ready to use immediately. Rebuild only when you add,
 remove, or rename PDFs.
 
 ## Corpus Layout
@@ -112,11 +112,15 @@ Default chunking is designed for RAG:
 - long table-like text is split so chunks stay bounded
 - every chunk stores source ID, source title, page range, word count, and strategy metadata
 
+The sklearn vectorizer is trained during this build step. Use `--max-features` if you want
+to cap the vocabulary size for a smaller teaching/demo index.
+
 Committed index files:
 
 ```text
 vector_db/fetal_mri/chunks.jsonl
-vector_db/fetal_mri/tfidf_vectors.jsonl
+vector_db/fetal_mri/tfidf_vectorizer.joblib
+vector_db/fetal_mri/tfidf_matrix.npz
 vector_db/fetal_mri/tfidf_meta.json
 ```
 
@@ -138,14 +142,17 @@ This project separates retrieval from generation:
    split so chunks stay bounded.
 4. Every chunk stores `source_id`, source citation, PDF path, page range, word count,
    character count, overlap, and chunking strategy in `vector_db/fetal_mri/chunks.jsonl`.
-5. `fetal_rag.tfidf.TfidfStore` tokenizes each chunk, removes a small stopword list,
-   computes IDF weights across the chunk corpus, and writes normalized sparse TF-IDF vectors
-   to `vector_db/fetal_mri/tfidf_vectors.jsonl`.
-6. A query is tokenized with the same vocabulary and scored against chunk vectors by dot
-   product, which is cosine similarity because both sides are normalized.
-7. `retrieve` returns ranked chunks only. `ask` wraps those chunks as `[C1]`, `[C2]`, etc.,
+5. `fetal_rag.tfidf.TfidfStore` trains an sklearn `TfidfVectorizer` on the chunk text. The
+   vectorizer uses the project tokenizer, removes a small stopword list, applies sublinear
+   term frequency, computes IDF weights across the chunk corpus, and writes the trained
+   vectorizer to `tfidf_vectorizer.joblib`.
+6. The trained vectorizer transforms every chunk into a normalized sparse TF-IDF row and
+   writes the chunk matrix to `tfidf_matrix.npz`.
+7. A query is transformed with the same trained vectorizer and scored against chunk vectors
+   by dot product, which is cosine similarity because both sides are normalized.
+8. `retrieve` returns ranked chunks only. `ask` wraps those chunks as `[C1]`, `[C2]`, etc.,
    builds a grounded prompt, and calls Gemini only for answer synthesis.
-8. The prompt tells Gemini to use only retrieved context, cite every factual claim with
+9. The prompt tells Gemini to use only retrieved context, cite every factual claim with
    context labels, and say when the evidence is insufficient.
 
 TF-IDF is intentionally used here because it is lightweight, deterministic, cheap to run on
@@ -247,7 +254,7 @@ Current local reports show:
 - 49 numbered references in the manifest
 - 44 PDFs committed locally
 - 44 PDFs chunked successfully
-- 930 chunks in the rebuilt TF-IDF index
+- 930 chunks in the trained sklearn TF-IDF index
 - 21,665 TF-IDF vocabulary terms
 - title-based retrieval validation passed 44/44 checks
 - deterministic grounded QA retrieval/context validation passed 10/10 checks
@@ -296,7 +303,7 @@ Good RAG systems are mostly retrieval systems. Start by checking chunks and retr
 changing prompts. A practical loop is:
 
 1. Put a small set of known PDFs in `papers/corpus/`.
-2. Build the TF-IDF index.
+2. Build the sklearn TF-IDF index.
 3. Run `retrieve` for questions whose source paper you know.
 4. Adjust chunk size or filenames/manifest metadata if retrieval is poor.
 5. Only then call `ask` and evaluate the generated answer.

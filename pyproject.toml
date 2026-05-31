@@ -9,8 +9,10 @@ description = "Lightweight Gemini-backed PDF RAG helper for fetal brain MRI lite
 requires-python = ">=3.11"
 dependencies = [
   "google-genai>=1.9.0",
+  "joblib>=1.5,<1.6",
   "numpy>=2.0",
   "pypdf>=4.3",
+  "scikit-learn>=1.8,<1.9",
 ]
 
 [project.optional-dependencies]

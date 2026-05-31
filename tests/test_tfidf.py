@@ -26,6 +26,10 @@ class TfidfTest(unittest.TestCase):
             results = loaded.search("absent CSP corpus callosum", top_k=1)
 
             self.assertEqual(store.metadata["retrieval_backend"], "tfidf")
+            self.assertEqual(store.metadata["tfidf_implementation"], "sklearn")
+            self.assertTrue(loaded.vectorizer_path.exists())
+            self.assertTrue(loaded.matrix_path.exists())
+            self.assertEqual(loaded.vectors.shape[0], len(chunks))
             self.assertEqual(results[0].chunk.source_id, "A")
             self.assertGreater(results[0].score, 0)
 

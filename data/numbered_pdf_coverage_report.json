@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-31T20:47:26.294008+00:00",
+  "generated_at": "2026-05-31T20:56:16.308405+00:00",
   "manifest_path": "data/numbered_reference_manifest.json",
   "pdf_dir": "papers/corpus",
   "index_dir": "vector_db/fetal_mri",
@@ -28,7 +28,11 @@
   "index": {
     "chunk_count": 930,
     "vocabulary_size": 21665,
-    "retrieval_backend": "tfidf"
+    "retrieval_backend": "tfidf",
+    "tfidf_implementation": "sklearn",
+    "sklearn_version": "1.8.0",
+    "vectorizer_file": "tfidf_vectorizer.joblib",
+    "matrix_file": "tfidf_matrix.npz"
   },
   "entries": [
     {

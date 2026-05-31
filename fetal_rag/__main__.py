@@ -28,10 +28,11 @@ def _cmd_build(args: argparse.Namespace) -> None:
             overlap_words=args.overlap_words,
             min_df=args.min_df,
             max_df_ratio=args.max_df_ratio,
+            max_features=args.max_features,
             max_terms_per_chunk=args.max_terms_per_chunk,
         )
         print(
-            f"Built TF-IDF index at {store.index_dir} with "
+            f"Built sklearn TF-IDF index at {store.index_dir} with "
             f"{store.metadata['chunk_count']} chunks and "
             f"{store.metadata['vocabulary_size']} terms."
         )
@@ -138,7 +139,7 @@ def _cmd_health(args: argparse.Namespace) -> None:
 
         meta = TfidfStore(index_dir).metadata
         print(
-            f"TF-IDF index OK: {meta['chunk_count']} chunks, "
+            f"sklearn TF-IDF index OK: {meta['chunk_count']} chunks, "
             f"{meta['vocabulary_size']} terms"
         )
     else:
@@ -183,7 +184,12 @@ def build_parser() -> argparse.ArgumentParser:
     build.add_argument("--overlap-words", type=int, default=80)
     build.add_argument("--min-df", type=int, default=1)
     build.add_argument("--max-df-ratio", type=float, default=0.95)
-    build.add_argument("--max-terms-per-chunk", type=int, default=700)
+    build.add_argument("--max-features", type=int)
+    build.add_argument(
+        "--max-terms-per-chunk",
+        type=int,
+        help="Deprecated; sklearn TF-IDF uses --max-features for vocabulary limits.",
+    )
     build.set_defaults(func=_cmd_build)
 
     fetch = subparsers.add_parser(

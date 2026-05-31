@@ -101,7 +101,7 @@ def _index_status() -> str:
         if (INDEX_DIR / "tfidf_meta.json").exists():
             meta = TfidfStore(INDEX_DIR).metadata
             return (
-                f"TF-IDF index ready: {meta['chunk_count']} chunks, "
+                f"sklearn TF-IDF index ready: {meta['chunk_count']} chunks, "
                 f"{meta['vocabulary_size']} terms."
             )
         meta = VectorStore(INDEX_DIR).metadata

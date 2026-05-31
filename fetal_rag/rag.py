@@ -112,7 +112,7 @@ class RagEngine:
 
 
 class TfidfRagEngine:
-    """Use a local TF-IDF index for retrieval and Gemini for answer synthesis."""
+    """Use a local sklearn TF-IDF index for retrieval and Gemini synthesis."""
 
     def __init__(
         self,
