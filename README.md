@@ -22,13 +22,13 @@ The repo commits a ready-to-use teaching corpus:
 
 - source code, manifests, tests, and JSON reports
 - canonical PDFs under `papers/REF_###.pdf`
+- locally downloaded publisher-named PDFs under `papers/`
 - the numbered corpus view under `papers/numbered/`
 - the rebuilt lightweight TF-IDF index under `vector_db/fetal_mri/`
 
 It does not commit:
 
 - `.env.local` or any API key
-- ad hoc duplicate publisher downloads with non-canonical filenames
 - scratch indexes outside `vector_db/fetal_mri/`
 
 ## Quick Start
