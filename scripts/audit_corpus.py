@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit the numbered PDF corpus and rebuilt TF-IDF index."""
+"""Audit the committed PDF corpus and rebuilt TF-IDF index."""
 
 from __future__ import annotations
 
@@ -16,6 +16,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from fetal_rag.references import load_manifest
 from fetal_rag.tfidf import TfidfStore
+
+
+SOURCE_ID_RE = re.compile(r"(REF_\d{3})")
 
 
 def _title_query(citation: str) -> str:
@@ -39,6 +42,19 @@ def _load_chunks(index_dir: Path) -> list[dict[str, Any]]:
     ]
 
 
+def _pdfs_by_source(pdf_dir: Path) -> dict[str, Path]:
+    pdfs: dict[str, Path] = {}
+    for pdf_path in sorted(pdf_dir.glob("*.pdf")):
+        match = SOURCE_ID_RE.search(pdf_path.stem)
+        if not match:
+            continue
+        source_id = match.group(1)
+        if source_id in pdfs:
+            raise ValueError(f"Multiple PDFs found for {source_id} in {pdf_dir}")
+        pdfs[source_id] = pdf_path
+    return pdfs
+
+
 def build_reports(args: argparse.Namespace) -> dict[str, Any]:
     now = datetime.now(timezone.utc).isoformat()
     manifest_path = Path(args.manifest)
@@ -46,6 +62,7 @@ def build_reports(args: argparse.Namespace) -> dict[str, Any]:
     index_dir = Path(args.index_dir)
     references = load_manifest(manifest_path)
     references_by_id = {str(ref.get("source_id")): ref for ref in references}
+    pdfs = _pdfs_by_source(pdf_dir)
     fetch_report = {
         item["source_id"]: item
         for item in _load_json(Path(args.fetch_report), default=[])
@@ -62,9 +79,9 @@ def build_reports(args: argparse.Namespace) -> dict[str, Any]:
     unchunked_present: list[str] = []
     for ref in references:
         source_id = str(ref.get("source_id") or "")
-        pdf_path = pdf_dir / f"{source_id}.pdf"
+        pdf_path = pdfs.get(source_id)
         source_chunks = chunks_by_source.get(source_id, [])
-        present = pdf_path.exists()
+        present = pdf_path is not None and pdf_path.exists()
         if not present:
             missing_references.append(source_id)
         elif not source_chunks:
@@ -90,7 +107,7 @@ def build_reports(args: argparse.Namespace) -> dict[str, Any]:
                 "pmid": ref.get("pmid", ""),
                 "pmcid": ref.get("pmcid", ""),
                 "pdf_status": "present" if present else "missing",
-                "pdf_path": str(pdf_path) if present else "",
+                "pdf_path": str(pdf_path) if pdf_path else "",
                 "fetch_status": fetch.get("status", ""),
                 "fetch_message": fetch.get("message", ""),
                 "chunk_count": len(source_chunks),
@@ -216,7 +233,7 @@ def build_reports(args: argparse.Namespace) -> dict[str, Any]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", default="data/numbered_reference_manifest.json")
-    parser.add_argument("--pdf-dir", default="papers/numbered")
+    parser.add_argument("--pdf-dir", default="papers/corpus")
     parser.add_argument("--index-dir", default="vector_db/fetal_mri")
     parser.add_argument("--fetch-report", default="data/numbered_pdf_download_report.json")
     parser.add_argument("--coverage-report", default="data/numbered_pdf_coverage_report.json")

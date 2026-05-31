@@ -2,344 +2,344 @@
   {
     "source_id": "REF_001",
     "pmcid": "",
-    "destination": "papers/REF_001.pdf",
+    "destination": "papers/corpus/REF_001__ng_2022_acr_tirads_web_calculator.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_002",
     "pmcid": "",
-    "destination": "papers/REF_002.pdf",
+    "destination": "papers/corpus/REF_002__luis_2025_automated_fetal_brain_biometry_reporting.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_003",
     "pmcid": "",
-    "destination": "papers/REF_003.pdf",
+    "destination": "papers/corpus/REF_003__kyriakopoulou_2017_normative_fetal_brain_biometry_mri.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_004",
     "pmcid": "",
-    "destination": "papers/REF_004.pdf",
+    "destination": "papers/corpus/REF_004__costanzo_2025_fetas_platform.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_005",
     "pmcid": "",
-    "destination": "papers/REF_005.pdf",
+    "destination": "papers/corpus/REF_005__garel_2005_fetal_cerebral_biometry.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_006",
     "pmcid": "PMC10107509",
-    "destination": "papers/REF_006.pdf",
+    "destination": "papers/corpus/REF_006__prayer_2023_isuog_fetal_mri_guidelines.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_007",
     "pmcid": "",
-    "destination": "papers/REF_007.pdf",
+    "destination": "papers/corpus/REF_007__tilea_2009_fetal_mri_cerebral_biometry_reference_data.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_008",
     "pmcid": "",
-    "destination": "papers/REF_008.pdf",
+    "destination": "papers/corpus/REF_008__corroenne_2023_corpus_callosal_reference_ranges.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_009",
     "pmcid": "",
-    "destination": "papers/REF_009.pdf",
+    "destination": "papers/corpus/REF_009__kertes_2021_fetal_csp_mri_biometry.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_010",
     "pmcid": "",
-    "destination": "papers/REF_010.pdf",
+    "destination": "papers/corpus/REF_010__vatansever_2013_fetal_posterior_fossa_analysis.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_011",
     "pmcid": "PMC8457244",
-    "destination": "papers/REF_011.pdf",
+    "destination": "papers/corpus/REF_011__dovjak_2021_fetal_brainstem_development_mri.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_012",
     "pmcid": "",
-    "destination": "papers/REF_012.pdf",
+    "destination": "papers/corpus/REF_012__avisdris_2021_automatic_linear_fetal_brain_measurements.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_013",
     "pmcid": "",
-    "destination": "papers/REF_013.pdf",
+    "destination": "papers/corpus/REF_013__she_2023_automatic_fetal_brain_mri_biometry.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_014",
     "pmcid": "PMC10378043",
-    "destination": "papers/REF_014.pdf",
+    "destination": "papers/corpus/REF_014__vahedifard_2023_automatic_ventriculomegaly_detection.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_015",
     "pmcid": "",
-    "destination": "papers/REF_015.pdf",
+    "destination": "papers/corpus/REF_015__pagani_2014_isolated_mild_ventriculomegaly_outcomes.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_016",
     "pmcid": "PMC10099769",
-    "destination": "papers/REF_016.pdf",
+    "destination": "papers/corpus/REF_016__giorgione_2022_fetal_ventriculomegaly_counseling.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_017",
     "pmcid": "",
-    "destination": "papers/REF_017.pdf",
+    "destination": "papers/corpus/REF_017__carta_2018_severe_bilateral_ventriculomegaly_outcomes.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_018",
     "pmcid": "",
-    "destination": "papers/REF_018.pdf",
+    "destination": "papers/corpus/REF_018__barzilay_2017_ventriculomegaly_asymmetry_mri_anomalies.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_019",
     "pmcid": "",
-    "destination": "papers/REF_019.pdf",
+    "destination": "papers/corpus/REF_019__meyer_2018_isolated_ventricular_asymmetry_outcomes.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_020",
     "pmcid": "",
-    "destination": "papers/REF_020.pdf",
+    "destination": "papers/downloads/REF_020.pdf",
     "status": "failed",
     "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.5190: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.5190: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.5190: HTTP Error 403: Forbidden"
   },
   {
     "source_id": "REF_021",
     "pmcid": "PMC5035570",
-    "destination": "papers/REF_021.pdf",
+    "destination": "papers/corpus/REF_021__aldinger_2016_genetics_cerebellar_malformations.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_022",
     "pmcid": "",
-    "destination": "papers/REF_022.pdf",
+    "destination": "papers/corpus/REF_022__poretti_2014_cerebellar_hypoplasia_differential.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_023",
     "pmcid": "",
-    "destination": "papers/REF_023.pdf",
+    "destination": "papers/corpus/REF_023__smfm_2020_dandy_walker_malformation.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_024",
     "pmcid": "PMC10203430",
-    "destination": "papers/REF_024.pdf",
+    "destination": "papers/corpus/REF_024__wang_2023_fetal_microcephaly_genetic_diagnosis.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_025",
     "pmcid": "PMC5483622",
-    "destination": "papers/REF_025.pdf",
+    "destination": "papers/corpus/REF_025__hanzlik_2017_microcephaly.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_026",
     "pmcid": "",
-    "destination": "papers/REF_026.pdf",
+    "destination": "papers/corpus/REF_026__shinar_2023_fetal_macrocephaly.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_027",
     "pmcid": "PMC12521638",
-    "destination": "papers/REF_027.pdf",
+    "destination": "papers/corpus/REF_027__alarcon_2025_foetal_disruptive_brain_injuries.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_028",
     "pmcid": "",
-    "destination": "papers/REF_028.pdf",
+    "destination": "papers/corpus/REF_028__malinger_2005_absent_septum_pellucidum_differential.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_029",
     "pmcid": "",
-    "destination": "papers/REF_029.pdf",
+    "destination": "papers/downloads/REF_029.pdf",
     "status": "failed",
     "message": "no open PDF candidate"
   },
   {
     "source_id": "REF_030",
     "pmcid": "",
-    "destination": "papers/REF_030.pdf",
+    "destination": "papers/corpus/REF_030__ding_2019_dilated_cavum_septi_pellucidi.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_031",
     "pmcid": "",
-    "destination": "papers/REF_031.pdf",
+    "destination": "papers/corpus/REF_031__nunes_2024_enlarged_cavum_septum_pellucidum.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_032",
     "pmcid": "",
-    "destination": "papers/REF_032.pdf",
+    "destination": "papers/corpus/REF_032__sun_2024_fetal_agenesis_corpus_callosum.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_033",
     "pmcid": "",
-    "destination": "papers/REF_033.pdf",
+    "destination": "papers/corpus/REF_033__santo_2012_corpus_callosum_agenesis_counseling.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_034",
     "pmcid": "PMC6003036",
-    "destination": "papers/REF_034.pdf",
+    "destination": "papers/corpus/REF_034__van_dijk_2018_pontocerebellar_hypoplasia_update.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_035",
     "pmcid": "PMC4019562",
-    "destination": "papers/REF_035.pdf",
+    "destination": "papers/corpus/REF_035__sanchez_albisua_2014_pontocerebellar_hypoplasia_2a.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_036",
     "pmcid": "",
-    "destination": "papers/REF_036.pdf",
+    "destination": "papers/downloads/REF_036.pdf",
     "status": "failed",
     "message": "no open PDF candidate"
   },
   {
     "source_id": "REF_037",
     "pmcid": "PMC12157099",
-    "destination": "papers/REF_037.pdf",
+    "destination": "papers/corpus/REF_037__amugongo_2025_healthcare_rag_systematic_review.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_038",
     "pmcid": "",
-    "destination": "papers/REF_038.pdf",
+    "destination": "papers/corpus/REF_038__wada_2025_rag_radiology_contrast_consultation.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_039",
     "pmcid": "",
-    "destination": "papers/REF_039.pdf",
+    "destination": "papers/downloads/REF_039.pdf",
     "status": "failed",
     "message": "no open PDF candidate"
   },
   {
     "source_id": "REF_040",
     "pmcid": "PMC12729288",
-    "destination": "papers/REF_040.pdf",
+    "destination": "papers/corpus/REF_040__adams_2024_agentic_ai_radiology_hallucination.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_041",
     "pmcid": "",
-    "destination": "papers/REF_041.pdf",
+    "destination": "papers/corpus/REF_041__sanchez_2026_data_quality_biases_fetal_mri_normative_models.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_042",
     "pmcid": "",
-    "destination": "papers/REF_042.pdf",
+    "destination": "papers/corpus/REF_042__sanchez_2025_multicentric_fetal_brain_biometry_volumetry.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_043",
     "pmcid": "",
-    "destination": "papers/REF_043.pdf",
+    "destination": "papers/corpus/REF_043__zalevskyi_2026_feta_2024_challenge_segmentation_biometry.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_044",
     "pmcid": "",
-    "destination": "papers/REF_044.pdf",
+    "destination": "papers/downloads/REF_044.pdf",
     "status": "failed",
     "message": "no open PDF candidate"
   },
   {
     "source_id": "REF_045",
     "pmcid": "",
-    "destination": "papers/REF_045.pdf",
+    "destination": "papers/corpus/REF_045__aslan_2025_ai_ventriculomegaly_classification.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_046",
     "pmcid": "PMC4231033",
-    "destination": "papers/REF_046.pdf",
+    "destination": "papers/corpus/REF_046__woitek_2014_posterior_fossa_morphometry_neural_tube_defects.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_047",
     "pmcid": "",
-    "destination": "papers/REF_047.pdf",
+    "destination": "papers/corpus/REF_047__aertsen_2019_posterior_fossa_brainstem_measurement_reliability.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_048",
     "pmcid": "",
-    "destination": "papers/REF_048.pdf",
+    "destination": "papers/corpus/REF_048__d_addario_2001_clivus_supraocciput_angle.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   },
   {
     "source_id": "REF_049",
     "pmcid": "",
-    "destination": "papers/REF_049.pdf",
+    "destination": "papers/corpus/REF_049__bahlmann_2015_spina_bifida_cranial_cerebral_signs.pdf",
     "status": "skipped",
-    "message": "exists"
+    "message": "exists in committed corpus"
   }
 ]

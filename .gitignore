@@ -16,17 +16,18 @@ build/
 dist/
 *.egg-info/
 
-# Local scratch files and non-canonical downloads
+# Local scratch files and non-corpus downloads
 pdfs/
 indexes/
+papers/downloads/
 *.pdf
 *.npy
 *.npz
 
 # Curated example corpus and lightweight TF-IDF index are committed.
-!papers/*.pdf
-!papers/REF_*.pdf
-!papers/numbered/REF_*.pdf
+!papers/
+!papers/corpus/
+!papers/corpus/*.pdf
 !vector_db/
 vector_db/*
 !vector_db/fetal_mri/

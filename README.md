@@ -21,14 +21,14 @@ generic enough to reuse with other PDF folders.
 The repo commits a ready-to-use teaching corpus:
 
 - source code, manifests, tests, and JSON reports
-- canonical PDFs under `papers/REF_###.pdf`
-- locally downloaded publisher-named PDFs under `papers/`
-- the numbered corpus view under `papers/numbered/`
+- curated PDFs under `papers/corpus/`
+- PDF-to-reference mapping in `data/pdf_corpus_files.json`
 - the rebuilt lightweight TF-IDF index under `vector_db/fetal_mri/`
 
 It does not commit:
 
 - `.env.local` or any API key
+- scratch PDFs under `papers/downloads/`
 - scratch indexes outside `vector_db/fetal_mri/`
 
 ## Quick Start
@@ -49,20 +49,28 @@ RAG_RETRIEVAL_BACKEND=tfidf
 RAG_INDEX_DIR=vector_db/fetal_mri
 ```
 
-## Add PDFs
+The committed corpus and TF-IDF index are ready to use immediately. Rebuild only when you add,
+remove, or rename PDFs.
 
-Put PDFs in a local `papers/` directory. Filenames that match manifest IDs produce cleaner
-citations:
+## Corpus Layout
+
+The indexed PDFs live in one folder:
 
 ```text
 papers/
-  REF_002.pdf
-  REF_003.pdf
-  REF_014.pdf
+  corpus/
+    REF_001__ng_2022_acr_tirads_web_calculator.pdf
+    REF_002__luis_2025_automated_fetal_brain_biometry_reporting.pdf
+    ...
 ```
 
-For this example corpus, `papers/numbered/` is a numbered-only view of the canonical
-reference PDFs. It is committed so the included index can be used immediately.
+Each corpus filename starts with the manifest ID (`REF_###`) so citations stay stable, then
+adds a short human-readable author/year/title slug for browsing. The manifest source of truth
+is `data/numbered_reference_manifest.json`; `data/pdf_corpus_files.json` records which
+committed PDF corresponds to each available reference.
+
+The current corpus has 44 PDFs from the 49 numbered references. The missing references are
+listed in `data/corpus_summary.json`.
 
 ## Download Open PDFs
 
@@ -77,25 +85,20 @@ Best-effort download of open/direct PDFs:
 ```bash
 python3 -m fetal_rag fetch-references \
   --manifest data/numbered_reference_manifest.json \
-  --pdf-dir papers \
+  --pdf-dir papers/downloads \
   --report data/numbered_pdf_download_report.json
 ```
 
 The fetcher does not bypass paywalls, login walls, or bot-gated publisher pages. Failures are
-recorded in the report so you can add PDFs manually if you have access and permission.
-
-If you download publisher-named PDFs manually, add their mapping to
-`data/pdf_aliases.json` and refresh the canonical numbered corpus:
-
-```bash
-python3 scripts/sync_numbered_papers.py
-```
+recorded in the report so you can add PDFs manually if you have access and permission. After
+adding a paper, rename it into `papers/corpus/` with a `REF_###__short_description.pdf`
+filename and rebuild the index.
 
 ## Build The RAG Index
 
 ```bash
 python3 -m fetal_rag build \
-  --pdf-dir papers/numbered \
+  --pdf-dir papers/corpus \
   --index-dir vector_db/fetal_mri \
   --manifest data/numbered_reference_manifest.json \
   --retrieval-backend tfidf
@@ -122,6 +125,33 @@ Check the index:
 ```bash
 python3 -m fetal_rag health --index-dir vector_db/fetal_mri
 ```
+
+## How The RAG Works
+
+This project separates retrieval from generation:
+
+1. `pypdf` extracts text page by page from every PDF in `papers/corpus/`.
+2. Text is normalized for common PDF artifacts such as hyphenated line breaks, ligatures,
+   non-breaking spaces, and soft hyphens.
+3. `fetal_rag.chunking.chunk_pages` creates sentence-aware chunks with page provenance.
+   The default target is 450 words with 80 words of overlap, and long table-like spans are
+   split so chunks stay bounded.
+4. Every chunk stores `source_id`, source citation, PDF path, page range, word count,
+   character count, overlap, and chunking strategy in `vector_db/fetal_mri/chunks.jsonl`.
+5. `fetal_rag.tfidf.TfidfStore` tokenizes each chunk, removes a small stopword list,
+   computes IDF weights across the chunk corpus, and writes normalized sparse TF-IDF vectors
+   to `vector_db/fetal_mri/tfidf_vectors.jsonl`.
+6. A query is tokenized with the same vocabulary and scored against chunk vectors by dot
+   product, which is cosine similarity because both sides are normalized.
+7. `retrieve` returns ranked chunks only. `ask` wraps those chunks as `[C1]`, `[C2]`, etc.,
+   builds a grounded prompt, and calls Gemini only for answer synthesis.
+8. The prompt tells Gemini to use only retrieved context, cite every factual claim with
+   context labels, and say when the evidence is insufficient.
+
+TF-IDF is intentionally used here because it is lightweight, deterministic, cheap to run on
+Hugging Face Spaces, and good enough for a teaching corpus with citation-rich biomedical
+PDFs. You can swap in embeddings later, but first make sure lexical retrieval is finding the
+right chunks.
 
 ## Retrieve Before You Generate
 
@@ -265,7 +295,7 @@ quota.
 Good RAG systems are mostly retrieval systems. Start by checking chunks and retrieval before
 changing prompts. A practical loop is:
 
-1. Put a small set of known PDFs in `papers/`.
+1. Put a small set of known PDFs in `papers/corpus/`.
 2. Build the TF-IDF index.
 3. Run `retrieve` for questions whose source paper you know.
 4. Adjust chunk size or filenames/manifest metadata if retrieval is poor.

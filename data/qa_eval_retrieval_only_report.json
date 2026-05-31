@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-31T20:17:12.548950+00:00",
+  "generated_at": "2026-05-31T20:47:19.751621+00:00",
   "index_dir": "vector_db/fetal_mri",
   "questions": "data/qa_eval_questions.json",
   "retrieval_only": true,

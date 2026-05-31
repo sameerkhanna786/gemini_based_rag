@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-05-31T20:17:12.661764+00:00",
+  "generated_at": "2026-05-31T20:47:26.294008+00:00",
   "manifest_path": "data/numbered_reference_manifest.json",
-  "pdf_dir": "papers/numbered",
+  "pdf_dir": "papers/corpus",
   "index_dir": "vector_db/fetal_mri",
   "reference_count": 49,
   "pdfs_present": 44,

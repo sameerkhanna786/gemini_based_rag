@@ -166,7 +166,7 @@ def build_parser() -> argparse.ArgumentParser:
     extract.set_defaults(func=_cmd_extract_spec)
 
     build = subparsers.add_parser("build", help="Build a retrieval index from PDFs")
-    build.add_argument("--pdf-dir", default="papers")
+    build.add_argument("--pdf-dir", default="papers/corpus")
     build.add_argument("--index-dir", default="vector_db/fetal_mri")
     build.add_argument("--manifest", default="data/reference_manifest.json")
     build.add_argument(

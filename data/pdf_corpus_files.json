@@ -1,0 +1,224 @@
+{
+  "entries": [
+    {
+      "source_id": "REF_001",
+      "corpus_path": "papers/corpus/REF_001__ng_2022_acr_tirads_web_calculator.pdf",
+      "citation": "Ng YS, Quadri B, Baker C, et al. Use of Web-Based Calculator for the Implementation of ACR TI-RADS Risk-Stratification System. *J Digit Imaging*. 2022;35(1):21-28. https://link.springer.com/article/10.1007/s10278-021-00542-2"
+    },
+    {
+      "source_id": "REF_002",
+      "corpus_path": "papers/corpus/REF_002__luis_2025_automated_fetal_brain_biometry_reporting.pdf",
+      "citation": "Luis A, Uus A, Matthew J, et al. Towards automated fetal brain biometry reporting for 3-dimensional T2-weighted 0.55-3T magnetic resonance imaging at 20-40 weeks gestational age range. *Pediatr Radiol*. 2025;55:366-383. https://link.springer.com/article/10.1007/s00247-025-06403-2"
+    },
+    {
+      "source_id": "REF_003",
+      "corpus_path": "papers/corpus/REF_003__kyriakopoulou_2017_normative_fetal_brain_biometry_mri.pdf",
+      "citation": "Kyriakopoulou V, Vatansever D, Davidson A, et al. Normative biometry of the fetal brain using magnetic resonance imaging. *Brain Struct Funct*. 2017;222(5):2295-2307. https://link.springer.com/article/10.1007/s00429-016-1342-6"
+    },
+    {
+      "source_id": "REF_004",
+      "corpus_path": "papers/corpus/REF_004__costanzo_2025_fetas_platform.pdf",
+      "citation": "Costanzo A, Lim A, Pereira M, et al. Fetal Assessment Suite (FetAS): a web-based platform for automatic fetal MRI analysis using AI. *Sci Rep*. 2025;16(1):2502. https://www.nature.com/articles/s41598-025-32298-y"
+    },
+    {
+      "source_id": "REF_005",
+      "corpus_path": "papers/corpus/REF_005__garel_2005_fetal_cerebral_biometry.pdf",
+      "citation": "Garel C. Fetal cerebral biometry: Normal parenchymal findings and ventricular size. *Eur Radiol*. 2005;15(4):809-813. https://pubmed.ncbi.nlm.nih.gov/15726378/"
+    },
+    {
+      "source_id": "REF_006",
+      "corpus_path": "papers/corpus/REF_006__prayer_2023_isuog_fetal_mri_guidelines.pdf",
+      "citation": "Prayer D, Malinger G, De Catte L, et al. ISUOG Practice Guidelines (updated): performance of fetal magnetic resonance imaging. *Ultrasound Obstet Gynecol*. 2023;61(2):278-287. https://pmc.ncbi.nlm.nih.gov/articles/PMC10107509/"
+    },
+    {
+      "source_id": "REF_007",
+      "corpus_path": "papers/corpus/REF_007__tilea_2009_fetal_mri_cerebral_biometry_reference_data.pdf",
+      "citation": "Tilea B, Alberti C, Adamsbaum C, et al. Cerebral biometry in fetal magnetic resonance imaging: new reference data. *Ultrasound Obstet Gynecol*. 2009;33(2):173-181. https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/uog.6276"
+    },
+    {
+      "source_id": "REF_008",
+      "corpus_path": "papers/corpus/REF_008__corroenne_2023_corpus_callosal_reference_ranges.pdf",
+      "citation": "Corroenne R, Grevent D, Kasprian G, Stirnemann J, Ville Y, Mahallati H, Salomon LJ. Corpus callosal reference ranges: systematic review of methodology of biometric chart construction and measurements obtained. *Ultrasound Obstet Gynecol*. 2023;62(2):175-184. doi:10.1002/uog.26187. PMID 36864530. https://obgyn.onlinelibrary.wiley.com/doi/10.1002/uog.26187"
+    },
+    {
+      "source_id": "REF_009",
+      "corpus_path": "papers/corpus/REF_009__kertes_2021_fetal_csp_mri_biometry.pdf",
+      "citation": "Kertes I, Hoffman D, Yahal O, Berknstadt M, Bar-Yosef O, Ezra O, Katorza E. The normal fetal Cavum Septum Pellucidum in MR imaging - New biometric data. *Eur J Radiol*. 2021;135:109470. doi:10.1016/j.ejrad.2020.109470. PMID 33338761. https://doi.org/10.1016/j.ejrad.2020.109470"
+    },
+    {
+      "source_id": "REF_010",
+      "corpus_path": "papers/corpus/REF_010__vatansever_2013_fetal_posterior_fossa_analysis.pdf",
+      "citation": "Vatansever D, Kyriakopoulou V, Allsop JM, Fox M, Chew A, Hajnal JV, Rutherford MA. Multidimensional Analysis of Fetal Posterior Fossa in Health and Disease. *Cerebellum*. 2013;12(5):632-644. doi:10.1007/s12311-013-0470-2. PMID 23553467. https://link.springer.com/article/10.1007/s12311-013-0470-2"
+    },
+    {
+      "source_id": "REF_011",
+      "corpus_path": "papers/corpus/REF_011__dovjak_2021_fetal_brainstem_development_mri.pdf",
+      "citation": "Dovjak GO, Schmidbauer V, Brugger PC, et al. Normal human brainstem development in vivo: a quantitative fetal MRI study. *Ultrasound Obstet Gynecol*. 2021;58(2):254-263. doi:10.1002/uog.22162. PMID 32730667. https://pmc.ncbi.nlm.nih.gov/articles/PMC8457244/"
+    },
+    {
+      "source_id": "REF_012",
+      "corpus_path": "papers/corpus/REF_012__avisdris_2021_automatic_linear_fetal_brain_measurements.pdf",
+      "citation": "Avisdris N, Yehuda B, Ben-Zvi O, et al. Automatic linear measurements of the fetal brain on MRI with deep neural networks. *Int J Comput Assist Radiol Surg*. 2021;16(8):1481-1492. https://pubmed.ncbi.nlm.nih.gov/34185253/"
+    },
+    {
+      "source_id": "REF_013",
+      "corpus_path": "papers/corpus/REF_013__she_2023_automatic_fetal_brain_mri_biometry.pdf",
+      "citation": "She J, Huang H, Ye Z, et al. Automatic biometry of fetal brain MRIs using deep and machine learning techniques. *Sci Rep*. 2023;13(1):17860. https://www.nature.com/articles/s41598-023-43867-4"
+    },
+    {
+      "source_id": "REF_014",
+      "corpus_path": "papers/corpus/REF_014__vahedifard_2023_automatic_ventriculomegaly_detection.pdf",
+      "citation": "Vahedifard F, et al. Automatic Ventriculomegaly Detection in Fetal Brain MRI: A Step-by-Step Deep Learning Model for Novel 2D-3D Linear Measurements. *Diagnostics*. 2023;13(14):2355. https://pubmed.ncbi.nlm.nih.gov/37510099/"
+    },
+    {
+      "source_id": "REF_015",
+      "corpus_path": "papers/corpus/REF_015__pagani_2014_isolated_mild_ventriculomegaly_outcomes.pdf",
+      "citation": "Pagani G, Thilaganathan B, Prefumo F. Neurodevelopmental outcome in isolated mild fetal ventriculomegaly: systematic review and meta-analysis. *Ultrasound Obstet Gynecol*. 2014;44(3):254-260. https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/uog.13364"
+    },
+    {
+      "source_id": "REF_016",
+      "corpus_path": "papers/corpus/REF_016__giorgione_2022_fetal_ventriculomegaly_counseling.pdf",
+      "citation": "Giorgione V, Haratz KK, Constantini S, Birnbaum R, Malinger G. Fetal cerebral ventriculomegaly: What do we tell the prospective parents?. *Prenat Diagn*. 2022;42(13):1674-1681. https://pmc.ncbi.nlm.nih.gov/articles/PMC10099769/"
+    },
+    {
+      "source_id": "REF_017",
+      "corpus_path": "papers/corpus/REF_017__carta_2018_severe_bilateral_ventriculomegaly_outcomes.pdf",
+      "citation": "Carta S, Kaelin Agten A, Belcaro C, Bhide A. Outcome of fetuses with prenatal diagnosis of isolated severe bilateral ventriculomegaly: systematic review and meta-analysis. *Ultrasound Obstet Gynecol*. 2018;52(2):165-173. https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/uog.19038"
+    },
+    {
+      "source_id": "REF_018",
+      "corpus_path": "papers/corpus/REF_018__barzilay_2017_ventriculomegaly_asymmetry_mri_anomalies.pdf",
+      "citation": "Barzilay E, Bar-Yosef O, Dorembus S, Achiron R, Katorza E. Fetal Brain Anomalies Associated with Ventriculomegaly or Asymmetry: An MRI-Based Study. *AJNR Am J Neuroradiol*. 2017;38(2):371-375. https://www.ajnr.org/content/38/2/371"
+    },
+    {
+      "source_id": "REF_019",
+      "corpus_path": "papers/corpus/REF_019__meyer_2018_isolated_ventricular_asymmetry_outcomes.pdf",
+      "citation": "Meyer R, Yinon Y, Hoffmann C, Achiron R, Bar-Yosef O, Katorza E. Neurodevelopmental outcome of fetal isolated ventricular asymmetry without dilation: a cohort study. *Ultrasound Obstet Gynecol*. 2018;52(4):467-472. https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/uog.19065"
+    },
+    {
+      "source_id": "REF_021",
+      "corpus_path": "papers/corpus/REF_021__aldinger_2016_genetics_cerebellar_malformations.pdf",
+      "citation": "Aldinger KA, Doherty D. The genetics of cerebellar malformations. *Semin Fetal Neonatal Med*. 2016;21(5):321-332. https://pmc.ncbi.nlm.nih.gov/articles/PMC5035570/"
+    },
+    {
+      "source_id": "REF_022",
+      "corpus_path": "papers/corpus/REF_022__poretti_2014_cerebellar_hypoplasia_differential.pdf",
+      "citation": "Poretti A, Boltshauser E, Doherty D. Cerebellar hypoplasia: differential diagnosis and diagnostic approach. *Am J Med Genet C Semin Med Genet*. 2014;166C(2):211-226. https://onlinelibrary.wiley.com/doi/abs/10.1002/ajmg.c.31398"
+    },
+    {
+      "source_id": "REF_023",
+      "corpus_path": "papers/corpus/REF_023__smfm_2020_dandy_walker_malformation.pdf",
+      "citation": "Society for Maternal-Fetal Medicine (SMFM), Monteagudo A. Dandy-Walker Malformation. *Am J Obstet Gynecol*. 2020;223(6):B38-B41. https://www.ajog.org/article/S0002-9378(20)31113-3/fulltext"
+    },
+    {
+      "source_id": "REF_024",
+      "corpus_path": "papers/corpus/REF_024__wang_2023_fetal_microcephaly_genetic_diagnosis.pdf",
+      "citation": "Wang Y, Lei T, Zhen L, et al. Genetic diagnosis of fetal microcephaly at a single tertiary center in China. *Front Genet*. 2023;14:1112153. https://pmc.ncbi.nlm.nih.gov/articles/PMC10203430/"
+    },
+    {
+      "source_id": "REF_025",
+      "corpus_path": "papers/corpus/REF_025__hanzlik_2017_microcephaly.pdf",
+      "citation": "Hanzlik E, Gigante J. Microcephaly. *Children (Basel)*. 2017;4(6):47. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5483622/"
+    },
+    {
+      "source_id": "REF_026",
+      "corpus_path": "papers/corpus/REF_026__shinar_2023_fetal_macrocephaly.pdf",
+      "citation": "Shinar S, Chitayat D, Shannon P, Blaser S. Fetal macrocephaly: pathophysiology, prenatal diagnosis and management. *Prenat Diagn*. 2023;43(13):1650-1661. https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/pd.6473"
+    },
+    {
+      "source_id": "REF_027",
+      "corpus_path": "papers/corpus/REF_027__alarcon_2025_foetal_disruptive_brain_injuries.pdf",
+      "citation": "Alarc\u00f3n A, Carreras N, Muehlbacher T, et al. Foetal disruptive brain injuries: Diagnosing the underlying pathogenetic mechanisms with cranial ultrasonography. *Dev Med Child Neurol*. 2025;67(11):1383-1408. https://pmc.ncbi.nlm.nih.gov/articles/PMC12521638/"
+    },
+    {
+      "source_id": "REF_028",
+      "corpus_path": "papers/corpus/REF_028__malinger_2005_absent_septum_pellucidum_differential.pdf",
+      "citation": "Malinger G, Lev D, Kidron D, Heredia F, Hershkovitz R, Lerman-Sagie T. Differential diagnosis in fetuses with absent septum pellucidum. *Ultrasound Obstet Gynecol*. 2005;25(1):42-49. doi:10.1002/uog.1787. PMID 15593321. https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/uog.1787"
+    },
+    {
+      "source_id": "REF_030",
+      "corpus_path": "papers/corpus/REF_030__ding_2019_dilated_cavum_septi_pellucidi.pdf",
+      "citation": "Ding H, Zhao D, Cai A, Wei Q. Dilated cavum septi pellucidi as sole prenatal ultrasound defect: Case-base analysis of fetal outcomes. *Eur J Obstet Gynecol Reprod Biol*. 2019;237:85-88. https://www.sciencedirect.com/science/article/pii/S0301211519301782"
+    },
+    {
+      "source_id": "REF_031",
+      "corpus_path": "papers/corpus/REF_031__nunes_2024_enlarged_cavum_septum_pellucidum.pdf",
+      "citation": "Nunes JS, et al. Enlarged Cavum Septum Pellucidum: Diagnosis, Implications, and Prognosis. *J Med Ultrasound*. 2024;33(3):289-290. https://journals.lww.com/jmut/fulltext/2025/07000/enlarged_cavum_septum_pellucidum__diagnosis,.21.aspx"
+    },
+    {
+      "source_id": "REF_032",
+      "corpus_path": "papers/corpus/REF_032__sun_2024_fetal_agenesis_corpus_callosum.pdf",
+      "citation": "Sun H, Li K, Wang L, Zhao L, Yan C, Kong X, Liu N. Fetal agenesis of the corpus callosum: Clinical and genetic analysis in a series of 40 patients. *Eur J Obstet Gynecol Reprod Biol*. 2024;298:146-152. doi:10.1016/j.ejogrb.2024.05.005. PMID 38756055. https://pubmed.ncbi.nlm.nih.gov/38756055/"
+    },
+    {
+      "source_id": "REF_033",
+      "corpus_path": "papers/corpus/REF_033__santo_2012_corpus_callosum_agenesis_counseling.pdf",
+      "citation": "Santo S, D'Antonio F, Homfray T, et al. Counseling in fetal medicine: agenesis of the corpus callosum. *Ultrasound Obstet Gynecol*. 2012;40(5):513-521. https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/uog.12315"
+    },
+    {
+      "source_id": "REF_034",
+      "corpus_path": "papers/corpus/REF_034__van_dijk_2018_pontocerebellar_hypoplasia_update.pdf",
+      "citation": "van Dijk T, Baas F, Barth PG, Poll-The BT. What's new in pontocerebellar hypoplasia? An update on genes and subtypes. *Orphanet J Rare Dis*. 2018;13(1):92. https://pmc.ncbi.nlm.nih.gov/articles/PMC6003036/"
+    },
+    {
+      "source_id": "REF_035",
+      "corpus_path": "papers/corpus/REF_035__sanchez_albisua_2014_pontocerebellar_hypoplasia_2a.pdf",
+      "citation": "S\u00e1nchez-Albisua I, Fr\u00f6lich S, Barth PG, Steinlin M, Kr\u00e4geloh-Mann I. Natural course of pontocerebellar hypoplasia type 2A. *Orphanet J Rare Dis*. 2014;9:70. https://pmc.ncbi.nlm.nih.gov/articles/PMC4019562/"
+    },
+    {
+      "source_id": "REF_037",
+      "corpus_path": "papers/corpus/REF_037__amugongo_2025_healthcare_rag_systematic_review.pdf",
+      "citation": "Amugongo LM, et al. Retrieval augmented generation for large language models in healthcare: A systematic review. *Comput Biol Med*. 2025;184:109355. https://pmc.ncbi.nlm.nih.gov/articles/PMC12157099/"
+    },
+    {
+      "source_id": "REF_038",
+      "corpus_path": "papers/corpus/REF_038__wada_2025_rag_radiology_contrast_consultation.pdf",
+      "citation": "Wada A, et al. Retrieval-augmented generation elevates local LLM quality for radiology contrast media consultation. *npj Digit Med*. 2025;8:1. https://www.nature.com/articles/s41746-025-01802-z"
+    },
+    {
+      "source_id": "REF_040",
+      "corpus_path": "papers/corpus/REF_040__adams_2024_agentic_ai_radiology_hallucination.pdf",
+      "citation": "Adams LC, et al. Agentic AI and Large Language Models in Radiology: Opportunities and Hallucination Challenges. *Bioengineering*. 2024;11(12):1303. https://pmc.ncbi.nlm.nih.gov/articles/PMC12729288/"
+    },
+    {
+      "source_id": "REF_041",
+      "corpus_path": "papers/corpus/REF_041__sanchez_2026_data_quality_biases_fetal_mri_normative_models.pdf",
+      "citation": "Sanchez T, Mihailov A, Mart\u00ed-Juan G, et al. Data quality biases normative models derived from fetal brain MRI. *bioRxiv*. 2026. https://www.biorxiv.org/content/10.64898/2026.01.22.700996v1"
+    },
+    {
+      "source_id": "REF_042",
+      "corpus_path": "papers/corpus/REF_042__sanchez_2025_multicentric_fetal_brain_biometry_volumetry.pdf",
+      "citation": "Sanchez T, et al. Biometry and volumetry in multi-centric fetal brain magnetic resonance imaging. *Pediatr Radiol*. 2025. https://link.springer.com/article/10.1007/s00247-025-06347-7"
+    },
+    {
+      "source_id": "REF_043",
+      "corpus_path": "papers/corpus/REF_043__zalevskyi_2026_feta_2024_challenge_segmentation_biometry.pdf",
+      "citation": "Zalevskyi V, Sanchez T, Kaandorp M, et al. Advances in automated fetal brain MRI segmentation and biometry: Insights from the FeTA 2024 challenge. *Med Image Anal*. 2026;109:103941. https://www.sciencedirect.com/science/article/pii/S1361841526000101"
+    },
+    {
+      "source_id": "REF_045",
+      "corpus_path": "papers/corpus/REF_045__aslan_2025_ai_ventriculomegaly_classification.pdf",
+      "citation": "Aslan H, et al. AI-Driven Clinical Decision Support System for Automated Ventriculomegaly Classification from Fetal Brain MRI. Journal of Imaging (MDPI). 2025;11(12):444. https://www.mdpi.com/2313-433X/11/12/444"
+    },
+    {
+      "source_id": "REF_046",
+      "corpus_path": "papers/corpus/REF_046__woitek_2014_posterior_fossa_morphometry_neural_tube_defects.pdf",
+      "citation": "Woitek R, Dvorak A, Weber M, et al. MR-based morphometry of the posterior fossa in fetuses with neural tube defects of the spine. PLOS One. 2014;9(11):e112585. https://pmc.ncbi.nlm.nih.gov/articles/PMC4231033/"
+    },
+    {
+      "source_id": "REF_047",
+      "corpus_path": "papers/corpus/REF_047__aertsen_2019_posterior_fossa_brainstem_measurement_reliability.pdf",
+      "citation": "Aertsen M, Verduyckt J, De Keyzer F, et al. Reliability of MR Imaging-Based Posterior Fossa and Brain Stem Measurements in Open Spinal Dysraphism in the Era of Fetal Surgery. AJNR Am J Neuroradiol. 2019;40(1):191-198. https://www.ajnr.org/content/40/1/191"
+    },
+    {
+      "source_id": "REF_048",
+      "corpus_path": "papers/corpus/REF_048__d_addario_2001_clivus_supraocciput_angle.pdf",
+      "citation": "D'Addario V, Pinto V, Di Cagno L, Pintucci A. The clivus-supraocciput angle: a useful measurement to evaluate the shape and size of the fetal posterior fossa and to diagnose Chiari II malformation. Ultrasound Obstet Gynecol. 2001;18(2):146-149. https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1046/j.1469-0705.2001.00409.x"
+    },
+    {
+      "source_id": "REF_049",
+      "corpus_path": "papers/corpus/REF_049__bahlmann_2015_spina_bifida_cranial_cerebral_signs.pdf",
+      "citation": "Bahlmann F, Reinhard I, Schramm T, Geipel A, Gembruch U, von Kaisenberg CS, Schmitz R, Stupin J, Chaoui R, Karl K, Kalache K, Faschingbauer F, Ponnath M, Rempen A, Kozlowski P. Cranial and cerebral signs in the diagnosis of spina bifida between 18 and 22 weeks of gestation: a German multicentre study. *Prenat Diagn*. 2015;35(3):228-235. doi:10.1002/pd.4524. PMID 25346419. https://obgyn.onlinelibrary.wiley.com/doi/10.1002/pd.4524"
+    }
+  ]
+}

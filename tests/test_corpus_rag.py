@@ -9,7 +9,7 @@ from fetal_rag.references import load_manifest
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST_PATH = ROOT / "data" / "numbered_reference_manifest.json"
-PDF_DIR = ROOT / "papers" / "numbered"
+PDF_DIR = ROOT / "papers" / "corpus"
 INDEX_DIR = ROOT / "vector_db" / "fetal_mri"
 SUMMARY_PATH = ROOT / "data" / "corpus_summary.json"
 QA_QUESTIONS_PATH = ROOT / "data" / "qa_eval_questions.json"
@@ -19,6 +19,10 @@ def _title_query(citation: str) -> str:
     query = re.sub(r"https?://\S+", "", citation)
     query = query.replace("*", "")
     return " ".join(query.split())[:220]
+
+
+def _source_id_from_pdf(path: Path) -> str:
+    return path.stem.split("__", 1)[0]
 
 
 class _CitationGenerator:
@@ -39,9 +43,9 @@ class CorpusRagTest(unittest.TestCase):
         cls.chunks = cls.store.chunks
         cls.indexed_source_ids = {chunk.source_id for chunk in cls.chunks}
 
-    def test_committed_numbered_pdf_corpus_matches_summary(self):
+    def test_committed_pdf_corpus_matches_summary(self):
         pdf_paths = sorted(PDF_DIR.glob("REF_*.pdf"))
-        pdf_source_ids = {path.stem for path in pdf_paths}
+        pdf_source_ids = {_source_id_from_pdf(path) for path in pdf_paths}
 
         self.assertEqual(len(pdf_paths), self.summary["pdfs_present"])
         self.assertEqual(pdf_source_ids, self.indexed_source_ids)
@@ -52,6 +56,8 @@ class CorpusRagTest(unittest.TestCase):
         for path in pdf_paths:
             self.assertTrue(path.exists(), f"{path} does not resolve")
             self.assertGreater(path.stat().st_size, 10_000, f"{path} is unexpectedly small")
+            self.assertIn("__", path.stem)
+            self.assertRegex(path.name, r"^REF_\d{3}__[a-z0-9_]+\.pdf$")
 
     def test_committed_pdfs_are_readable_and_have_extractable_text(self):
         from pypdf import PdfReader

@@ -3,10 +3,10 @@
     "chunk_words": 450,
     "manifest_path": "data/numbered_reference_manifest.json",
     "overlap_words": 80,
-    "pdf_dir": "papers/numbered"
+    "pdf_dir": "papers/corpus"
   },
   "chunk_count": 930,
-  "created_at": "2026-05-31T20:04:06.337966+00:00",
+  "created_at": "2026-05-31T20:43:24.478986+00:00",
   "format_version": 1,
   "idf": {
     "a-": 6.737646988608957,
