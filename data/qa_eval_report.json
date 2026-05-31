@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-05-31T16:29:07.593092+00:00",
+  "index_dir": "vector_db/fetal_mri",
+  "questions": "data/qa_eval_questions.json",
+  "retrieval_only": false,
+  "passed": 5,
+  "failed": 0,
+  "cases": [
+    {
+      "id": "automatic_linear_measurements",
+      "question": "In Avisdris et al. automatic linear measurements of the fetal brain on MRI, what mean differences were reported for CBD, BBD, and TCD measurements in the experimental results on 214 volumes?",
+      "expected_sources": [
+        "REF_012"
+      ],
+      "retrieved_sources": [
+        "REF_012",
+        "REF_012",
+        "REF_012",
+        "REF_012"
+      ],
+      "source_pass": true,
+      "answer": "In experimental results on 214 volumes, the reported mean L1 differences for fetal brain MRI linear measurements were 1.55mm for Cerebral Biparietal Diameter (CBD), 1.45mm for Bone Biparietal Diameter (BBD), and 1.23mm for Trans Cerebellum Diameter (TCD) [C3].",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "brainstem_ratio",
+      "question": "In the fetal brainstem development paper, how did the midbrain-to-pons-to-medulla oblongata area ratio change from the early second trimester to the end of pregnancy?",
+      "expected_sources": [
+        "REF_011"
+      ],
+      "retrieved_sources": [
+        "REF_011",
+        "REF_011",
+        "REF_011",
+        "REF_011",
+        "REF_011",
+        "REF_011"
+      ],
+      "source_pass": true,
+      "answer": "The midbrain to pons to medulla oblongata area ratio changed from 2:1:1 in the early second trimester to 2:3:2 at the end of pregnancy [C1]. This change was driven mainly by a relative increase in the areal contribution of the pons and a relative decrease in the areal contribution of the midbrain [C1, C2]. The areal contribution of the pons changed significantly from 30.9% to 44.1%, while the midbrain's contribution changed from 41.2% to 28.9% between the first 5 and last 5 evaluated weeks of gestation [C2]. The medulla oblongata's areal contribution remained relatively stable [C2].",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "lateral_ventricle_measurement",
+      "question": "According to the fetal ventriculomegaly measurement paper, where should lateral ventricular width be measured and what ventricular width is considered normal?",
+      "expected_sources": [
+        "REF_014"
+      ],
+      "retrieved_sources": [
+        "REF_014",
+        "REF_018",
+        "REF_014",
+        "REF_045",
+        "REF_045",
+        "REF_018"
+      ],
+      "source_pass": true,
+      "answer": "Lateral ventricular width should be measured in the axial plane, in the thalamic section, at the level of the atrium, and at the posterior margin of the glomus of the choroid plexus [C1]. Ventricular width less than 10 mm is considered normal during pregnancy [C1].",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "rag_accuracy",
+      "question": "In the healthcare RAG systematic review, what happened to GPT-4 average accuracy on medical multiple-choice questions when external knowledge was included?",
+      "expected_sources": [
+        "REF_037"
+      ],
+      "retrieved_sources": [
+        "REF_037",
+        "REF_037",
+        "REF_037",
+        "REF_037",
+        "REF_037",
+        "REF_037"
+      ],
+      "source_pass": true,
+      "answer": "Inclusion of external knowledge increased GPT-4 average accuracy over multi-choice questions from 73.44% to 79.97% [C1].",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "error": "",
+      "passed": true
+    },
+    {
+      "id": "vm_classification_thresholds",
+      "question": "In the AI-driven ventriculomegaly classification paper, what lateral ventricle width thresholds define mild, moderate, and severe ventriculomegaly?",
+      "expected_sources": [
+        "REF_045"
+      ],
+      "retrieved_sources": [
+        "REF_018",
+        "REF_018",
+        "REF_018",
+        "REF_045",
+        "REF_045",
+        "REF_018"
+      ],
+      "source_pass": true,
+      "answer": "In the AI-driven ventriculomegaly classification paper, mild ventriculomegaly is defined as a lateral ventricle atrial width of 10\u201312.5 mm, moderate as 12.5\u201315 mm, and severe as \u226515 mm [C5].",
+      "citation_pass": true,
+      "required_term_pass": true,
+      "missing_terms": [],
+      "error": "",
+      "passed": true
+    }
+  ]
+}

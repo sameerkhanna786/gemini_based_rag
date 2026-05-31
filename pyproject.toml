@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fetal-brain-mri-rag"
+version = "0.1.0"
+description = "Lightweight Gemini-backed PDF RAG helper for fetal brain MRI literature."
+requires-python = ">=3.11"
+dependencies = [
+  "google-genai>=1.9.0",
+  "numpy>=2.0",
+  "pypdf>=4.3",
+]
+
+[project.optional-dependencies]
+web = [
+  "fastapi>=0.115",
+  "python-multipart>=0.0.12",
+  "uvicorn[standard]>=0.30",
+]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+fetal-rag = "fetal_rag.__main__:main"
+
+[tool.setuptools]
+packages = ["fetal_rag"]

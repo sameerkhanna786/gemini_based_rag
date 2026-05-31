@@ -1,0 +1,681 @@
+{
+  "generated_at": "2026-05-31T16:25:01.763736+00:00",
+  "index_dir": "vector_db/fetal_mri",
+  "retrieval_backend": "tfidf",
+  "checks": [
+    {
+      "name": "automated_biometry_reporting",
+      "question": "automated fetal brain biometry reporting 3-dimensional T2-weighted MRI 20-40 weeks gestational age",
+      "expected_source_id": "REF_002",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_002",
+          "score": 0.25649482793330025,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_002:0001:44ae9cc4e4633c05"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_002",
+          "score": 0.24934676028363922,
+          "page_start": 13,
+          "page_end": 15,
+          "chunk_id": "REF_002:0013:2b13bf0d6ec34c9f"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_002",
+          "score": 0.22687064559609088,
+          "page_start": 4,
+          "page_end": 6,
+          "chunk_id": "REF_002:0006:c173e7abbc0af740"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_002",
+          "score": 0.2183205006066992,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_002:0007:7e0f94f1ec5ad4da"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_002",
+          "score": 0.2085077176799234,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_002:0003:c040039ed56bf3f7"
+        }
+      ]
+    },
+    {
+      "name": "normative_biometry",
+      "question": "normative biometry of the fetal brain using magnetic resonance imaging measurements gestational age",
+      "expected_source_id": "REF_003",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_003",
+          "score": 0.24520589089920958,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_003:0000:cfb7cfbd47ccc012"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_002",
+          "score": 0.2256133320406696,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_002:0001:44ae9cc4e4633c05"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_002",
+          "score": 0.19055252709432674,
+          "page_start": 10,
+          "page_end": 13,
+          "chunk_id": "REF_002:0011:97e89b2eed5f6563"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_013",
+          "score": 0.18593719927735128,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_013:0014:4b2c8d774f77b1c8"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_002",
+          "score": 0.17810357967578344,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_002:0003:c040039ed56bf3f7"
+        }
+      ]
+    },
+    {
+      "name": "fetas_platform",
+      "question": "Fetal Assessment Suite FetAS web-based platform automatic fetal MRI analysis AI",
+      "expected_source_id": "REF_004",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_004",
+          "score": 0.3042207489232147,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_004:0000:9d6886aee4a056fe"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_004",
+          "score": 0.254047979839954,
+          "page_start": 16,
+          "page_end": 17,
+          "chunk_id": "REF_004:0017:be86d0004aa545f2"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_004",
+          "score": 0.24269455981569796,
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "REF_004:0002:f85a59254f4b5fc7"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_004",
+          "score": 0.23660815095842339,
+          "page_start": 17,
+          "page_end": 17,
+          "chunk_id": "REF_004:0018:6f891685621d6490"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_004",
+          "score": 0.21780514333225331,
+          "page_start": 15,
+          "page_end": 17,
+          "chunk_id": "REF_004:0016:dbad0f6886751733"
+        }
+      ]
+    },
+    {
+      "name": "isuog_guidelines",
+      "question": "ISUOG practice guidelines updated performance of fetal magnetic resonance imaging",
+      "expected_source_id": "REF_006",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_006",
+          "score": 0.2916042858192863,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_006:0000:b22c2153dccdf5fd"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_006",
+          "score": 0.23320413345217003,
+          "page_start": 9,
+          "page_end": 9,
+          "chunk_id": "REF_006:0014:8c4812357535c2de"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_006",
+          "score": 0.23031839034868962,
+          "page_start": 9,
+          "page_end": 10,
+          "chunk_id": "REF_006:0016:4e073a68f74b4fe1"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_006",
+          "score": 0.22938632802885417,
+          "page_start": 9,
+          "page_end": 9,
+          "chunk_id": "REF_006:0013:3e8d7d2ae14d461b"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_004",
+          "score": 0.22728646804670014,
+          "page_start": 17,
+          "page_end": 18,
+          "chunk_id": "REF_004:0019:ad284eeaf5b22d6a"
+        }
+      ]
+    },
+    {
+      "name": "brainstem_development",
+      "question": "normal human brainstem development fetal MRI pons medulla quantitative study",
+      "expected_source_id": "REF_011",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_011",
+          "score": 0.2855425437637569,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_011:0008:b1d36b29154e9fb2"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_011",
+          "score": 0.2842151202937048,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_011:0014:233801285b6b98fb"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_011",
+          "score": 0.24455322157398188,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_011:0002:8f0326286f18ab74"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_011",
+          "score": 0.2440136790369937,
+          "page_start": 6,
+          "page_end": 8,
+          "chunk_id": "REF_011:0011:6cb2f0d9085b0095"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_011",
+          "score": 0.24130681623358471,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_011:0005:10c18b1e995db57a"
+        }
+      ]
+    },
+    {
+      "name": "automatic_linear_measurements",
+      "question": "automatic linear measurements fetal brain MRI deep neural networks cerebral biparietal diameter",
+      "expected_source_id": "REF_012",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_012",
+          "score": 0.25017188392593304,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_012:0001:b6b20ff1a878d3a1"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_012",
+          "score": 0.22566592327421003,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_012:0004:ec16fe62112212dc"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_013",
+          "score": 0.22562326502726412,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_013:0000:61c774921782bb76"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_012",
+          "score": 0.225422339447183,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_012:0000:98d774dbc9f3a632"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_014",
+          "score": 0.20809263610865464,
+          "page_start": 14,
+          "page_end": 15,
+          "chunk_id": "REF_014:0022:1040d7a5e32551d7"
+        }
+      ]
+    },
+    {
+      "name": "automatic_biometry_ml",
+      "question": "automatic biometry fetal brain MRIs deep machine learning techniques",
+      "expected_source_id": "REF_013",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_013",
+          "score": 0.23778714551089827,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_013:0000:61c774921782bb76"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_013",
+          "score": 0.20872557046289775,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_013:0003:496ca77843845fb7"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_013",
+          "score": 0.19359299034325028,
+          "page_start": 11,
+          "page_end": 11,
+          "chunk_id": "REF_013:0014:4b2c8d774f77b1c8"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_013",
+          "score": 0.19302719179056033,
+          "page_start": 8,
+          "page_end": 9,
+          "chunk_id": "REF_013:0008:8b8ff263d26fddb5"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_013",
+          "score": 0.18104894640922814,
+          "page_start": 9,
+          "page_end": 9,
+          "chunk_id": "REF_013:0009:82e789191eccb1a0"
+        }
+      ]
+    },
+    {
+      "name": "ventriculomegaly_deep_learning",
+      "question": "automatic ventriculomegaly detection fetal brain MRI step-by-step deep learning 2D 3D linear measurements",
+      "expected_source_id": "REF_014",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_014",
+          "score": 0.2719157076728316,
+          "page_start": 14,
+          "page_end": 15,
+          "chunk_id": "REF_014:0022:1040d7a5e32551d7"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_014",
+          "score": 0.2621725403795814,
+          "page_start": 15,
+          "page_end": 16,
+          "chunk_id": "REF_014:0023:cb70783a73fac1c7"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_014",
+          "score": 0.26067665159599446,
+          "page_start": 18,
+          "page_end": 18,
+          "chunk_id": "REF_014:0028:ad0685cead2fd3a9"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_014",
+          "score": 0.23613057531005227,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_014:0000:d1ef27212b768d82"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_014",
+          "score": 0.23057402079949302,
+          "page_start": 14,
+          "page_end": 15,
+          "chunk_id": "REF_014:0021:34b9b4a28612eadb"
+        }
+      ]
+    },
+    {
+      "name": "ventriculomegaly_counseling",
+      "question": "fetal cerebral ventriculomegaly what tell prospective parents prenatal diagnosis",
+      "expected_source_id": "REF_016",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_016",
+          "score": 0.2738938584311101,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_016:0012:27e2c4d44f96d19f"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_016",
+          "score": 0.25317793213396234,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_016:0000:01e4d0ea9e280350"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_016",
+          "score": 0.21636179089270524,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_016:0007:e5b90cd1eb89ac7e"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_016",
+          "score": 0.21038952122575505,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_016:0001:1039b463255cb0ec"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_016",
+          "score": 0.1917196562904642,
+          "page_start": 7,
+          "page_end": 7,
+          "chunk_id": "REF_016:0010:2a034b5fbbfe6f5d"
+        }
+      ]
+    },
+    {
+      "name": "rag_healthcare",
+      "question": "retrieval augmented generation large language models healthcare systematic review",
+      "expected_source_id": "REF_037",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_037",
+          "score": 0.3090643956238114,
+          "page_start": 4,
+          "page_end": 6,
+          "chunk_id": "REF_037:0005:6db656fa1b0c9026"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_037",
+          "score": 0.281049326618062,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_037:0000:76272a26c7736900"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_037",
+          "score": 0.2641064841573963,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_037:0003:760194bd14d711bd"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_037",
+          "score": 0.26141796100251957,
+          "page_start": 33,
+          "page_end": 33,
+          "chunk_id": "REF_037:0048:a640591452613229"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_037",
+          "score": 0.2594872514031128,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_037:0001:5d535e06a0193b59"
+        }
+      ]
+    },
+    {
+      "name": "feta_2024",
+      "question": "FeTA 2024 challenge automated fetal brain MRI segmentation and biometry",
+      "expected_source_id": "REF_043",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_043",
+          "score": 0.2481652533713164,
+          "page_start": 102,
+          "page_end": 102,
+          "chunk_id": "REF_043:0100:7ab31551f491e9e3"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_043",
+          "score": 0.23455435869421132,
+          "page_start": 101,
+          "page_end": 102,
+          "chunk_id": "REF_043:0099:e89a213d3eb66f6c"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_043",
+          "score": 0.23061579694251158,
+          "page_start": 28,
+          "page_end": 29,
+          "chunk_id": "REF_043:0044:23743bd0ae796b34"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_043",
+          "score": 0.22888869529938996,
+          "page_start": 103,
+          "page_end": 105,
+          "chunk_id": "REF_043:0103:7c7d3d3d22fc7934"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_043",
+          "score": 0.2123149508403447,
+          "page_start": 105,
+          "page_end": 106,
+          "chunk_id": "REF_043:0104:3e589b6242b7726d"
+        }
+      ]
+    },
+    {
+      "name": "ventriculomegaly_classification_cdss",
+      "question": "AI-driven clinical decision support automated ventriculomegaly classification fetal brain MRI",
+      "expected_source_id": "REF_045",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_045",
+          "score": 0.2789253664925614,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_045:0000:3801826f5c03f984"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_045",
+          "score": 0.26284578589202,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_045:0002:1ba0d5280a9c8e15"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_045",
+          "score": 0.23583590921444414,
+          "page_start": 16,
+          "page_end": 17,
+          "chunk_id": "REF_045:0019:8bdfb262d4871b1e"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_045",
+          "score": 0.21931417058352493,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_045:0001:5c726552e58b7591"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_045",
+          "score": 0.20202076081696502,
+          "page_start": 4,
+          "page_end": 6,
+          "chunk_id": "REF_045:0006:d94dafefa53f5be0"
+        }
+      ]
+    },
+    {
+      "name": "posterior_fossa_ntd",
+      "question": "posterior fossa morphometry fetuses neural tube defects spine MR-based morphometry",
+      "expected_source_id": "REF_046",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_046",
+          "score": 0.3208812554527581,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_046:0000:cf4af3eea093b8d9"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_046",
+          "score": 0.31174335469085046,
+          "page_start": 2,
+          "page_end": 3,
+          "chunk_id": "REF_046:0004:c3006defe109e828"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_046",
+          "score": 0.3098331496885982,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_046:0007:9929ab280dc1aa4a"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_046",
+          "score": 0.29926176391611886,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_046:0005:91ae50ebb694580a"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_046",
+          "score": 0.28910420255050795,
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "REF_046:0010:749132327063fa81"
+        }
+      ]
+    },
+    {
+      "name": "posterior_fossa_brain_stem_reliability",
+      "question": "reliability MR imaging posterior fossa brain stem measurements open spinal dysraphism fetal surgery",
+      "expected_source_id": "REF_047",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_047",
+          "score": 0.4057453278491656,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_047:0000:fb630937bc518921"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_047",
+          "score": 0.27186482778262755,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_047:0004:f0fccf46f63d28ab"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_047",
+          "score": 0.26710074589329075,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_047:0002:cf1eaa8bddafdca4"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_047",
+          "score": 0.25689422969542175,
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "REF_047:0010:e3c0e5b1c5687ad1"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_047",
+          "score": 0.25280681270184396,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_047:0003:797791ffc837cd41"
+        }
+      ]
+    }
+  ],
+  "passed": 14,
+  "failed": 0
+}

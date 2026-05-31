@@ -1,0 +1,345 @@
+[
+  {
+    "source_id": "REF_001",
+    "pmcid": "",
+    "destination": "papers/REF_001.pdf",
+    "status": "failed",
+    "message": "https://link.springer.com/content/pdf/10.1007/s10278-021-00542-2.pdf: downloaded content was not a PDF; https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8854452&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC8854452/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_002",
+    "pmcid": "",
+    "destination": "papers/REF_002.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_003",
+    "pmcid": "",
+    "destination": "papers/REF_003.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_004",
+    "pmcid": "",
+    "destination": "papers/REF_004.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_005",
+    "pmcid": "",
+    "destination": "papers/REF_005.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_006",
+    "pmcid": "PMC10107509",
+    "destination": "papers/REF_006.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_007",
+    "pmcid": "",
+    "destination": "papers/REF_007.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.6276: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.6276: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.6276: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_008",
+    "pmcid": "",
+    "destination": "papers/REF_008.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.26187: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.26187: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.26187: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_009",
+    "pmcid": "",
+    "destination": "papers/REF_009.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_010",
+    "pmcid": "",
+    "destination": "papers/REF_010.pdf",
+    "status": "failed",
+    "message": "https://link.springer.com/content/pdf/10.1007/s12311-013-0470-2.pdf: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_011",
+    "pmcid": "PMC8457244",
+    "destination": "papers/REF_011.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_012",
+    "pmcid": "",
+    "destination": "papers/REF_012.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_013",
+    "pmcid": "",
+    "destination": "papers/REF_013.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_014",
+    "pmcid": "PMC10378043",
+    "destination": "papers/REF_014.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_015",
+    "pmcid": "",
+    "destination": "papers/REF_015.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.13364: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.13364: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.13364: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_016",
+    "pmcid": "PMC10099769",
+    "destination": "papers/REF_016.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_017",
+    "pmcid": "",
+    "destination": "papers/REF_017.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.19038: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19038: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19038: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_018",
+    "pmcid": "",
+    "destination": "papers/REF_018.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_019",
+    "pmcid": "",
+    "destination": "papers/REF_019.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.19065: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19065: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19065: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_020",
+    "pmcid": "",
+    "destination": "papers/REF_020.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.5190: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.5190: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.5190: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_021",
+    "pmcid": "PMC5035570",
+    "destination": "papers/REF_021.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC5035570&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC5035570/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_022",
+    "pmcid": "",
+    "destination": "papers/REF_022.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ajmg.c.31398: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/ajmg.c.31398: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/ajmg.c.31398: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_023",
+    "pmcid": "",
+    "destination": "papers/REF_023.pdf",
+    "status": "failed",
+    "message": "https://www.ajog.org/article/S0002-9378(20)31113-3/fulltext/pdf: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_024",
+    "pmcid": "PMC10203430",
+    "destination": "papers/REF_024.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_025",
+    "pmcid": "PMC5483622",
+    "destination": "papers/REF_025.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_026",
+    "pmcid": "",
+    "destination": "papers/REF_026.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.6473: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.6473: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.6473: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_027",
+    "pmcid": "PMC12521638",
+    "destination": "papers/REF_027.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_028",
+    "pmcid": "",
+    "destination": "papers/REF_028.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.1787: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.1787: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.1787: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_029",
+    "pmcid": "",
+    "destination": "papers/REF_029.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_030",
+    "pmcid": "",
+    "destination": "papers/REF_030.pdf",
+    "status": "failed",
+    "message": "https://www.sciencedirect.com/science/article/pii/S0301211519301782/pdfft?isDTMRedir=true&download=true: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_031",
+    "pmcid": "",
+    "destination": "papers/REF_031.pdf",
+    "status": "failed",
+    "message": "https://journals.lww.com/jmut/fulltext/2025/07000/enlarged_cavum_septum_pellucidum__diagnosis,.21.aspx/pdf: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_032",
+    "pmcid": "",
+    "destination": "papers/REF_032.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_033",
+    "pmcid": "",
+    "destination": "papers/REF_033.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.12315: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.12315: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.12315: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_034",
+    "pmcid": "PMC6003036",
+    "destination": "papers/REF_034.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_035",
+    "pmcid": "PMC4019562",
+    "destination": "papers/REF_035.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_036",
+    "pmcid": "",
+    "destination": "papers/REF_036.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_037",
+    "pmcid": "PMC12157099",
+    "destination": "papers/REF_037.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_038",
+    "pmcid": "",
+    "destination": "papers/REF_038.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_039",
+    "pmcid": "",
+    "destination": "papers/REF_039.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_040",
+    "pmcid": "PMC12729288",
+    "destination": "papers/REF_040.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_041",
+    "pmcid": "",
+    "destination": "papers/REF_041.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_042",
+    "pmcid": "",
+    "destination": "papers/REF_042.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_043",
+    "pmcid": "",
+    "destination": "papers/REF_043.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_044",
+    "pmcid": "",
+    "destination": "papers/REF_044.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_045",
+    "pmcid": "",
+    "destination": "papers/REF_045.pdf",
+    "status": "downloaded",
+    "message": ""
+  },
+  {
+    "source_id": "REF_046",
+    "pmcid": "PMC4231033",
+    "destination": "papers/REF_046.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_047",
+    "pmcid": "",
+    "destination": "papers/REF_047.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_048",
+    "pmcid": "",
+    "destination": "papers/REF_048.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1046/j.1469-0705.2001.00409.x: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1046/j.1469-0705.2001.00409.x: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1046/j.1469-0705.2001.00409.x: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_049",
+    "pmcid": "",
+    "destination": "papers/REF_049.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.4524: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.4524: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.4524: downloaded content was not a PDF"
+  }
+]

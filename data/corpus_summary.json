@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-31T16:25:01.763736+00:00",
+  "manifest_path": "data/numbered_reference_manifest.json",
+  "pdf_dir": "papers/numbered",
+  "index_dir": "vector_db/fetal_mri",
+  "reference_count": 49,
+  "pdfs_present": 24,
+  "pdfs_missing": 25,
+  "chunked_pdfs": 24,
+  "chunk_count": 618,
+  "vocabulary_size": 17029,
+  "chunking": {
+    "strategy_counts": {
+      "sentence_window_v1": 618
+    },
+    "min_words": 89,
+    "max_words": 450,
+    "avg_words": 421.4,
+    "chunk_words": 450,
+    "overlap_words": 80
+  },
+  "missing_references": [
+    "REF_001",
+    "REF_005",
+    "REF_007",
+    "REF_008",
+    "REF_009",
+    "REF_010",
+    "REF_015",
+    "REF_017",
+    "REF_019",
+    "REF_020",
+    "REF_021",
+    "REF_022",
+    "REF_023",
+    "REF_026",
+    "REF_028",
+    "REF_029",
+    "REF_030",
+    "REF_031",
+    "REF_032",
+    "REF_033",
+    "REF_036",
+    "REF_039",
+    "REF_044",
+    "REF_048",
+    "REF_049"
+  ],
+  "validation": {
+    "path": "data/retrieval_validation_report.json",
+    "passed": 14,
+    "failed": 0
+  },
+  "qa_evaluation": {
+    "path": "data/qa_eval_report.json",
+    "passed": 5,
+    "failed": 0,
+    "question_count": 5
+  }
+}

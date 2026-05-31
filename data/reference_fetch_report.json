@@ -1,0 +1,527 @@
+[
+  {
+    "source_id": "LUIS_2025",
+    "pmcid": "PMC12881129",
+    "destination": "papers/LUIS_2025.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12881129&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC12881129/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "DOVJAK_2021",
+    "pmcid": "PMC8457244",
+    "destination": "papers/DOVJAK_2021.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8457244&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC8457244/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "BIRNBAUM_2018",
+    "pmcid": "",
+    "destination": "papers/BIRNBAUM_2018.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.5292: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.5292: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.5292: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "HERTZBERG_1997",
+    "pmcid": "",
+    "destination": "papers/HERTZBERG_1997.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "KYRIAKOPOULOU_2017",
+    "pmcid": "PMC5504265",
+    "destination": "papers/KYRIAKOPOULOU_2017.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC5504265&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC5504265/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "TILEA_2009",
+    "pmcid": "",
+    "destination": "papers/TILEA_2009.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.6276: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.6276: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.6276: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "KATORZA_2016",
+    "pmcid": "PMC7960333",
+    "destination": "papers/KATORZA_2016.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "KERTES_2021",
+    "pmcid": "",
+    "destination": "papers/KERTES_2021.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "CONTE_2018",
+    "pmcid": "PMC7410661",
+    "destination": "papers/CONTE_2018.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "HARRELD_2011",
+    "pmcid": "PMC8013091",
+    "destination": "papers/HARRELD_2011.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "CORROENNE_2023",
+    "pmcid": "",
+    "destination": "papers/CORROENNE_2023.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.26187: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.26187: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.26187: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "MA_2019",
+    "pmcid": "PMC6616102",
+    "destination": "papers/MA_2019.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC6616102&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC6616102/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "VATANSEVER_2013",
+    "pmcid": "",
+    "destination": "papers/VATANSEVER_2013.pdf",
+    "status": "failed",
+    "message": "https://link.springer.com/content/pdf/10.1007/s12311-013-0470-2.pdf: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "WOITEK_2014",
+    "pmcid": "PMC4231033",
+    "destination": "papers/WOITEK_2014.pdf",
+    "status": "downloaded",
+    "message": ""
+  },
+  {
+    "source_id": "AERTSEN_2019",
+    "pmcid": "PMC7048594",
+    "destination": "papers/AERTSEN_2019.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC7048594&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC7048594/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "DADDARIO_2001",
+    "pmcid": "",
+    "destination": "papers/DADDARIO_2001.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1046/j.1469-0705.2001.00409.x: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1046/j.1469-0705.2001.00409.x: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1046/j.1469-0705.2001.00409.x: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "PAGANI_2014",
+    "pmcid": "",
+    "destination": "papers/PAGANI_2014.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.13364: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.13364: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.13364: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "SMFM_2018",
+    "pmcid": "",
+    "destination": "papers/SMFM_2018.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "SMFM_2020_CSP",
+    "pmcid": "",
+    "destination": "papers/SMFM_2020_CSP.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "SANTO_2012",
+    "pmcid": "",
+    "destination": "papers/SANTO_2012.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.12315: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.12315: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.12315: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "SUN_2024",
+    "pmcid": "",
+    "destination": "papers/SUN_2024.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "VAN_DIJK_2018",
+    "pmcid": "PMC6003019",
+    "destination": "papers/VAN_DIJK_2018.pdf",
+    "status": "downloaded",
+    "message": ""
+  },
+  {
+    "source_id": "HEAPHY_HENAULT_2018",
+    "pmcid": "PMC7410663",
+    "destination": "papers/HEAPHY_HENAULT_2018.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "MALINGER_2005",
+    "pmcid": "",
+    "destination": "papers/MALINGER_2005.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.1787: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.1787: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.1787: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "GAREL_2003",
+    "pmcid": "",
+    "destination": "papers/GAREL_2003.pdf",
+    "status": "failed",
+    "message": "https://link.springer.com/content/pdf/10.1007/s00381-003-0795-0.pdf: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "BAHLMANN_2015",
+    "pmcid": "",
+    "destination": "papers/BAHLMANN_2015.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.4524: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.4524: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.4524: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_001",
+    "pmcid": "",
+    "destination": "papers/REF_001.pdf",
+    "status": "failed",
+    "message": "https://link.springer.com/content/pdf/10.1007/s10278-021-00542-2.pdf: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_002",
+    "pmcid": "",
+    "destination": "papers/REF_002.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_003",
+    "pmcid": "",
+    "destination": "papers/REF_003.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_004",
+    "pmcid": "",
+    "destination": "papers/REF_004.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_005",
+    "pmcid": "",
+    "destination": "papers/REF_005.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_006",
+    "pmcid": "PMC10107509",
+    "destination": "papers/REF_006.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC10107509&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC10107509/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_007",
+    "pmcid": "",
+    "destination": "",
+    "status": "duplicate",
+    "message": "doi:10.1002/uog.6276"
+  },
+  {
+    "source_id": "REF_008",
+    "pmcid": "",
+    "destination": "",
+    "status": "duplicate",
+    "message": "doi:10.1002/uog.26187"
+  },
+  {
+    "source_id": "REF_009",
+    "pmcid": "",
+    "destination": "",
+    "status": "duplicate",
+    "message": "doi:10.1016/j.ejrad.2020.109470"
+  },
+  {
+    "source_id": "REF_010",
+    "pmcid": "",
+    "destination": "",
+    "status": "duplicate",
+    "message": "doi:10.1007/s12311-013-0470-2"
+  },
+  {
+    "source_id": "REF_011",
+    "pmcid": "",
+    "destination": "",
+    "status": "duplicate",
+    "message": "pmcid:pmc8457244"
+  },
+  {
+    "source_id": "REF_012",
+    "pmcid": "",
+    "destination": "papers/REF_012.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_013",
+    "pmcid": "",
+    "destination": "papers/REF_013.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_014",
+    "pmcid": "",
+    "destination": "papers/REF_014.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_015",
+    "pmcid": "",
+    "destination": "",
+    "status": "duplicate",
+    "message": "doi:10.1002/uog.13364"
+  },
+  {
+    "source_id": "REF_016",
+    "pmcid": "PMC10099769",
+    "destination": "papers/REF_016.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC10099769&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC10099769/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_017",
+    "pmcid": "",
+    "destination": "papers/REF_017.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.19038: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19038: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19038: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_018",
+    "pmcid": "",
+    "destination": "papers/REF_018.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_019",
+    "pmcid": "",
+    "destination": "papers/REF_019.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.19065: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19065: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19065: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_020",
+    "pmcid": "",
+    "destination": "papers/REF_020.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.5190: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.5190: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.5190: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_021",
+    "pmcid": "PMC5035570",
+    "destination": "papers/REF_021.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC5035570&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC5035570/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_022",
+    "pmcid": "",
+    "destination": "papers/REF_022.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ajmg.c.31398: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/ajmg.c.31398: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/ajmg.c.31398: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_023",
+    "pmcid": "",
+    "destination": "papers/REF_023.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_024",
+    "pmcid": "PMC10203430",
+    "destination": "papers/REF_024.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC10203430&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC10203430/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_025",
+    "pmcid": "PMC5483622",
+    "destination": "papers/REF_025.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_026",
+    "pmcid": "",
+    "destination": "papers/REF_026.pdf",
+    "status": "failed",
+    "message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.6473: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.6473: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.6473: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_027",
+    "pmcid": "PMC12521638",
+    "destination": "papers/REF_027.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12521638&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC12521638/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_028",
+    "pmcid": "",
+    "destination": "",
+    "status": "duplicate",
+    "message": "doi:10.1002/uog.1787"
+  },
+  {
+    "source_id": "REF_029",
+    "pmcid": "",
+    "destination": "papers/REF_029.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_030",
+    "pmcid": "",
+    "destination": "papers/REF_030.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_031",
+    "pmcid": "",
+    "destination": "papers/REF_031.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_032",
+    "pmcid": "",
+    "destination": "",
+    "status": "duplicate",
+    "message": "doi:10.1016/j.ejogrb.2024.05.005"
+  },
+  {
+    "source_id": "REF_033",
+    "pmcid": "",
+    "destination": "",
+    "status": "duplicate",
+    "message": "doi:10.1002/uog.12315"
+  },
+  {
+    "source_id": "REF_034",
+    "pmcid": "PMC6003036",
+    "destination": "papers/REF_034.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC6003036&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC6003036/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_035",
+    "pmcid": "PMC4019562",
+    "destination": "papers/REF_035.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC4019562&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC4019562/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_036",
+    "pmcid": "",
+    "destination": "papers/REF_036.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_037",
+    "pmcid": "PMC12157099",
+    "destination": "papers/REF_037.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12157099&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC12157099/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_038",
+    "pmcid": "",
+    "destination": "papers/REF_038.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_039",
+    "pmcid": "",
+    "destination": "papers/REF_039.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_040",
+    "pmcid": "PMC12729288",
+    "destination": "papers/REF_040.pdf",
+    "status": "failed",
+    "message": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12729288&blobtype=pdf: Remote end closed connection without response; https://pmc.ncbi.nlm.nih.gov/articles/PMC12729288/pdf/: downloaded content was not a PDF"
+  },
+  {
+    "source_id": "REF_041",
+    "pmcid": "",
+    "destination": "papers/REF_041.pdf",
+    "status": "downloaded",
+    "message": ""
+  },
+  {
+    "source_id": "REF_042",
+    "pmcid": "",
+    "destination": "papers/REF_042.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_043",
+    "pmcid": "",
+    "destination": "papers/REF_043.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_044",
+    "pmcid": "",
+    "destination": "papers/REF_044.pdf",
+    "status": "failed",
+    "message": "no open PDF candidate"
+  },
+  {
+    "source_id": "REF_045",
+    "pmcid": "",
+    "destination": "papers/REF_045.pdf",
+    "status": "failed",
+    "message": "https://www.mdpi.com/2313-433X/11/12/444/pdf?download=1: HTTP Error 403: Forbidden"
+  },
+  {
+    "source_id": "REF_046",
+    "pmcid": "",
+    "destination": "",
+    "status": "duplicate",
+    "message": "pmcid:pmc4231033"
+  },
+  {
+    "source_id": "REF_047",
+    "pmcid": "",
+    "destination": "papers/REF_047.pdf",
+    "status": "skipped",
+    "message": "exists"
+  },
+  {
+    "source_id": "REF_048",
+    "pmcid": "",
+    "destination": "",
+    "status": "duplicate",
+    "message": "doi:10.1046/j.1469-0705.2001.00409.x"
+  },
+  {
+    "source_id": "REF_049",
+    "pmcid": "",
+    "destination": "",
+    "status": "duplicate",
+    "message": "doi:10.1002/pd.4524"
+  }
+]

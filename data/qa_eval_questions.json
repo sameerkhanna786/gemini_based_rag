@@ -1,0 +1,37 @@
+[
+  {
+    "id": "automatic_linear_measurements",
+    "question": "In Avisdris et al. automatic linear measurements of the fetal brain on MRI, what mean differences were reported for CBD, BBD, and TCD measurements in the experimental results on 214 volumes?",
+    "expected_sources": ["REF_012"],
+    "required_terms": ["CBD", "BBD", "TCD", "1.55", "1.45", "1.23"],
+    "top_k": 4
+  },
+  {
+    "id": "brainstem_ratio",
+    "question": "In the fetal brainstem development paper, how did the midbrain-to-pons-to-medulla oblongata area ratio change from the early second trimester to the end of pregnancy?",
+    "expected_sources": ["REF_011"],
+    "required_terms": ["2:1:1", "2:3:2", "pons"],
+    "top_k": 6
+  },
+  {
+    "id": "lateral_ventricle_measurement",
+    "question": "According to the fetal ventriculomegaly measurement paper, where should lateral ventricular width be measured and what ventricular width is considered normal?",
+    "expected_sources": ["REF_014"],
+    "required_terms": ["thalam", "atrium", "10 mm"],
+    "top_k": 6
+  },
+  {
+    "id": "rag_accuracy",
+    "question": "In the healthcare RAG systematic review, what happened to GPT-4 average accuracy on medical multiple-choice questions when external knowledge was included?",
+    "expected_sources": ["REF_037"],
+    "required_terms": ["73.44", "79.97", "external"],
+    "top_k": 6
+  },
+  {
+    "id": "vm_classification_thresholds",
+    "question": "In the AI-driven ventriculomegaly classification paper, what lateral ventricle width thresholds define mild, moderate, and severe ventriculomegaly?",
+    "expected_sources": ["REF_045"],
+    "required_terms": ["10", "12.5", "15", "mild", "moderate", "severe"],
+    "top_k": 6
+  }
+]
