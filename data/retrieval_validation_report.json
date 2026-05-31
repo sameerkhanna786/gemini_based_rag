@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-31T16:25:01.763736+00:00",
+  "generated_at": "2026-05-31T19:13:39.524885+00:00",
   "index_dir": "vector_db/fetal_mri",
   "retrieval_backend": "tfidf",
   "checks": [
@@ -12,7 +12,7 @@
         {
           "rank": 1,
           "source_id": "REF_002",
-          "score": 0.25649482793330025,
+          "score": 0.257999808072295,
           "page_start": 2,
           "page_end": 2,
           "chunk_id": "REF_002:0001:44ae9cc4e4633c05"
@@ -20,7 +20,7 @@
         {
           "rank": 2,
           "source_id": "REF_002",
-          "score": 0.24934676028363922,
+          "score": 0.25069720614350816,
           "page_start": 13,
           "page_end": 15,
           "chunk_id": "REF_002:0013:2b13bf0d6ec34c9f"
@@ -28,7 +28,7 @@
         {
           "rank": 3,
           "source_id": "REF_002",
-          "score": 0.22687064559609088,
+          "score": 0.2266377266118412,
           "page_start": 4,
           "page_end": 6,
           "chunk_id": "REF_002:0006:c173e7abbc0af740"
@@ -36,7 +36,7 @@
         {
           "rank": 4,
           "source_id": "REF_002",
-          "score": 0.2183205006066992,
+          "score": 0.2191966740442987,
           "page_start": 6,
           "page_end": 7,
           "chunk_id": "REF_002:0007:7e0f94f1ec5ad4da"
@@ -44,7 +44,7 @@
         {
           "rank": 5,
           "source_id": "REF_002",
-          "score": 0.2085077176799234,
+          "score": 0.20869373203729474,
           "page_start": 3,
           "page_end": 3,
           "chunk_id": "REF_002:0003:c040039ed56bf3f7"
@@ -60,7 +60,7 @@
         {
           "rank": 1,
           "source_id": "REF_003",
-          "score": 0.24520589089920958,
+          "score": 0.24482849567935083,
           "page_start": 1,
           "page_end": 1,
           "chunk_id": "REF_003:0000:cfb7cfbd47ccc012"
@@ -68,7 +68,7 @@
         {
           "rank": 2,
           "source_id": "REF_002",
-          "score": 0.2256133320406696,
+          "score": 0.22526059756641786,
           "page_start": 2,
           "page_end": 2,
           "chunk_id": "REF_002:0001:44ae9cc4e4633c05"
@@ -76,7 +76,7 @@
         {
           "rank": 3,
           "source_id": "REF_002",
-          "score": 0.19055252709432674,
+          "score": 0.19182644062844378,
           "page_start": 10,
           "page_end": 13,
           "chunk_id": "REF_002:0011:97e89b2eed5f6563"
@@ -84,7 +84,7 @@
         {
           "rank": 4,
           "source_id": "REF_013",
-          "score": 0.18593719927735128,
+          "score": 0.18680432504774908,
           "page_start": 11,
           "page_end": 11,
           "chunk_id": "REF_013:0014:4b2c8d774f77b1c8"
@@ -92,7 +92,7 @@
         {
           "rank": 5,
           "source_id": "REF_002",
-          "score": 0.17810357967578344,
+          "score": 0.17846902087841468,
           "page_start": 3,
           "page_end": 3,
           "chunk_id": "REF_002:0003:c040039ed56bf3f7"
@@ -108,7 +108,7 @@
         {
           "rank": 1,
           "source_id": "REF_004",
-          "score": 0.3042207489232147,
+          "score": 0.30637172865638057,
           "page_start": 1,
           "page_end": 1,
           "chunk_id": "REF_004:0000:9d6886aee4a056fe"
@@ -116,7 +116,7 @@
         {
           "rank": 2,
           "source_id": "REF_004",
-          "score": 0.254047979839954,
+          "score": 0.2550428404200902,
           "page_start": 16,
           "page_end": 17,
           "chunk_id": "REF_004:0017:be86d0004aa545f2"
@@ -124,7 +124,7 @@
         {
           "rank": 3,
           "source_id": "REF_004",
-          "score": 0.24269455981569796,
+          "score": 0.2433158740509372,
           "page_start": 2,
           "page_end": 2,
           "chunk_id": "REF_004:0002:f85a59254f4b5fc7"
@@ -132,7 +132,7 @@
         {
           "rank": 4,
           "source_id": "REF_004",
-          "score": 0.23660815095842339,
+          "score": 0.23827913058782638,
           "page_start": 17,
           "page_end": 17,
           "chunk_id": "REF_004:0018:6f891685621d6490"
@@ -140,7 +140,7 @@
         {
           "rank": 5,
           "source_id": "REF_004",
-          "score": 0.21780514333225331,
+          "score": 0.21845307024172186,
           "page_start": 15,
           "page_end": 17,
           "chunk_id": "REF_004:0016:dbad0f6886751733"
@@ -156,7 +156,7 @@
         {
           "rank": 1,
           "source_id": "REF_006",
-          "score": 0.2916042858192863,
+          "score": 0.2777840222663025,
           "page_start": 1,
           "page_end": 1,
           "chunk_id": "REF_006:0000:b22c2153dccdf5fd"
@@ -164,7 +164,7 @@
         {
           "rank": 2,
           "source_id": "REF_006",
-          "score": 0.23320413345217003,
+          "score": 0.2290455959151422,
           "page_start": 9,
           "page_end": 9,
           "chunk_id": "REF_006:0014:8c4812357535c2de"
@@ -172,23 +172,23 @@
         {
           "rank": 3,
           "source_id": "REF_006",
-          "score": 0.23031839034868962,
-          "page_start": 9,
-          "page_end": 10,
-          "chunk_id": "REF_006:0016:4e073a68f74b4fe1"
-        },
-        {
-          "rank": 4,
-          "source_id": "REF_006",
-          "score": 0.22938632802885417,
+          "score": 0.22316008477230903,
           "page_start": 9,
           "page_end": 9,
           "chunk_id": "REF_006:0013:3e8d7d2ae14d461b"
         },
         {
+          "rank": 4,
+          "source_id": "REF_006",
+          "score": 0.2213174623779027,
+          "page_start": 9,
+          "page_end": 10,
+          "chunk_id": "REF_006:0016:4e073a68f74b4fe1"
+        },
+        {
           "rank": 5,
           "source_id": "REF_004",
-          "score": 0.22728646804670014,
+          "score": 0.22075952329925744,
           "page_start": 17,
           "page_end": 18,
           "chunk_id": "REF_004:0019:ad284eeaf5b22d6a"
@@ -204,39 +204,39 @@
         {
           "rank": 1,
           "source_id": "REF_011",
-          "score": 0.2855425437637569,
-          "page_start": 5,
-          "page_end": 6,
-          "chunk_id": "REF_011:0008:b1d36b29154e9fb2"
-        },
-        {
-          "rank": 2,
-          "source_id": "REF_011",
-          "score": 0.2842151202937048,
+          "score": 0.2887499375169576,
           "page_start": 8,
           "page_end": 9,
           "chunk_id": "REF_011:0014:233801285b6b98fb"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "source_id": "REF_011",
-          "score": 0.24455322157398188,
-          "page_start": 3,
-          "page_end": 3,
-          "chunk_id": "REF_011:0002:8f0326286f18ab74"
+          "score": 0.28746247588282964,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_011:0008:b1d36b29154e9fb2"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "source_id": "REF_011",
-          "score": 0.2440136790369937,
+          "score": 0.2471532293542354,
           "page_start": 6,
           "page_end": 8,
           "chunk_id": "REF_011:0011:6cb2f0d9085b0095"
         },
         {
+          "rank": 4,
+          "source_id": "REF_011",
+          "score": 0.24579965177336688,
+          "page_start": 3,
+          "page_end": 3,
+          "chunk_id": "REF_011:0002:8f0326286f18ab74"
+        },
+        {
           "rank": 5,
           "source_id": "REF_011",
-          "score": 0.24130681623358471,
+          "score": 0.24254655058011104,
           "page_start": 4,
           "page_end": 5,
           "chunk_id": "REF_011:0005:10c18b1e995db57a"
@@ -252,7 +252,7 @@
         {
           "rank": 1,
           "source_id": "REF_012",
-          "score": 0.25017188392593304,
+          "score": 0.25014522481379053,
           "page_start": 1,
           "page_end": 2,
           "chunk_id": "REF_012:0001:b6b20ff1a878d3a1"
@@ -260,31 +260,31 @@
         {
           "rank": 2,
           "source_id": "REF_012",
-          "score": 0.22566592327421003,
+          "score": 0.22965686744070973,
           "page_start": 3,
           "page_end": 4,
           "chunk_id": "REF_012:0004:ec16fe62112212dc"
         },
         {
           "rank": 3,
-          "source_id": "REF_013",
-          "score": 0.22562326502726412,
-          "page_start": 1,
-          "page_end": 1,
-          "chunk_id": "REF_013:0000:61c774921782bb76"
-        },
-        {
-          "rank": 4,
           "source_id": "REF_012",
-          "score": 0.225422339447183,
+          "score": 0.2256948525085035,
           "page_start": 1,
           "page_end": 1,
           "chunk_id": "REF_012:0000:98d774dbc9f3a632"
         },
         {
+          "rank": 4,
+          "source_id": "REF_013",
+          "score": 0.223054142322601,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_013:0000:61c774921782bb76"
+        },
+        {
           "rank": 5,
           "source_id": "REF_014",
-          "score": 0.20809263610865464,
+          "score": 0.20583469012683142,
           "page_start": 14,
           "page_end": 15,
           "chunk_id": "REF_014:0022:1040d7a5e32551d7"
@@ -300,7 +300,7 @@
         {
           "rank": 1,
           "source_id": "REF_013",
-          "score": 0.23778714551089827,
+          "score": 0.2418370985367888,
           "page_start": 1,
           "page_end": 1,
           "chunk_id": "REF_013:0000:61c774921782bb76"
@@ -308,7 +308,7 @@
         {
           "rank": 2,
           "source_id": "REF_013",
-          "score": 0.20872557046289775,
+          "score": 0.2112127915479769,
           "page_start": 2,
           "page_end": 3,
           "chunk_id": "REF_013:0003:496ca77843845fb7"
@@ -316,7 +316,7 @@
         {
           "rank": 3,
           "source_id": "REF_013",
-          "score": 0.19359299034325028,
+          "score": 0.1980566263009086,
           "page_start": 11,
           "page_end": 11,
           "chunk_id": "REF_013:0014:4b2c8d774f77b1c8"
@@ -324,7 +324,7 @@
         {
           "rank": 4,
           "source_id": "REF_013",
-          "score": 0.19302719179056033,
+          "score": 0.19618326234584507,
           "page_start": 8,
           "page_end": 9,
           "chunk_id": "REF_013:0008:8b8ff263d26fddb5"
@@ -332,7 +332,7 @@
         {
           "rank": 5,
           "source_id": "REF_013",
-          "score": 0.18104894640922814,
+          "score": 0.18477843729667487,
           "page_start": 9,
           "page_end": 9,
           "chunk_id": "REF_013:0009:82e789191eccb1a0"
@@ -348,7 +348,7 @@
         {
           "rank": 1,
           "source_id": "REF_014",
-          "score": 0.2719157076728316,
+          "score": 0.27273413981889616,
           "page_start": 14,
           "page_end": 15,
           "chunk_id": "REF_014:0022:1040d7a5e32551d7"
@@ -356,23 +356,23 @@
         {
           "rank": 2,
           "source_id": "REF_014",
-          "score": 0.2621725403795814,
-          "page_start": 15,
-          "page_end": 16,
-          "chunk_id": "REF_014:0023:cb70783a73fac1c7"
-        },
-        {
-          "rank": 3,
-          "source_id": "REF_014",
-          "score": 0.26067665159599446,
+          "score": 0.26306747889247784,
           "page_start": 18,
           "page_end": 18,
           "chunk_id": "REF_014:0028:ad0685cead2fd3a9"
         },
         {
+          "rank": 3,
+          "source_id": "REF_014",
+          "score": 0.2623005364507247,
+          "page_start": 15,
+          "page_end": 16,
+          "chunk_id": "REF_014:0023:cb70783a73fac1c7"
+        },
+        {
           "rank": 4,
           "source_id": "REF_014",
-          "score": 0.23613057531005227,
+          "score": 0.23618610611149807,
           "page_start": 1,
           "page_end": 1,
           "chunk_id": "REF_014:0000:d1ef27212b768d82"
@@ -380,7 +380,7 @@
         {
           "rank": 5,
           "source_id": "REF_014",
-          "score": 0.23057402079949302,
+          "score": 0.2305087746564285,
           "page_start": 14,
           "page_end": 15,
           "chunk_id": "REF_014:0021:34b9b4a28612eadb"
@@ -396,7 +396,7 @@
         {
           "rank": 1,
           "source_id": "REF_016",
-          "score": 0.2738938584311101,
+          "score": 0.2787030757359985,
           "page_start": 8,
           "page_end": 8,
           "chunk_id": "REF_016:0012:27e2c4d44f96d19f"
@@ -404,7 +404,7 @@
         {
           "rank": 2,
           "source_id": "REF_016",
-          "score": 0.25317793213396234,
+          "score": 0.24762527623981886,
           "page_start": 1,
           "page_end": 1,
           "chunk_id": "REF_016:0000:01e4d0ea9e280350"
@@ -412,7 +412,7 @@
         {
           "rank": 3,
           "source_id": "REF_016",
-          "score": 0.21636179089270524,
+          "score": 0.21347201408455685,
           "page_start": 5,
           "page_end": 6,
           "chunk_id": "REF_016:0007:e5b90cd1eb89ac7e"
@@ -420,7 +420,7 @@
         {
           "rank": 4,
           "source_id": "REF_016",
-          "score": 0.21038952122575505,
+          "score": 0.20524009505374202,
           "page_start": 1,
           "page_end": 2,
           "chunk_id": "REF_016:0001:1039b463255cb0ec"
@@ -428,7 +428,7 @@
         {
           "rank": 5,
           "source_id": "REF_016",
-          "score": 0.1917196562904642,
+          "score": 0.18820600559960554,
           "page_start": 7,
           "page_end": 7,
           "chunk_id": "REF_016:0010:2a034b5fbbfe6f5d"
@@ -444,7 +444,7 @@
         {
           "rank": 1,
           "source_id": "REF_037",
-          "score": 0.3090643956238114,
+          "score": 0.3110614903424821,
           "page_start": 4,
           "page_end": 6,
           "chunk_id": "REF_037:0005:6db656fa1b0c9026"
@@ -452,7 +452,7 @@
         {
           "rank": 2,
           "source_id": "REF_037",
-          "score": 0.281049326618062,
+          "score": 0.28148794294240626,
           "page_start": 1,
           "page_end": 1,
           "chunk_id": "REF_037:0000:76272a26c7736900"
@@ -460,7 +460,7 @@
         {
           "rank": 3,
           "source_id": "REF_037",
-          "score": 0.2641064841573963,
+          "score": 0.2632557719979423,
           "page_start": 2,
           "page_end": 3,
           "chunk_id": "REF_037:0003:760194bd14d711bd"
@@ -468,18 +468,18 @@
         {
           "rank": 4,
           "source_id": "REF_037",
-          "score": 0.26141796100251957,
-          "page_start": 33,
-          "page_end": 33,
-          "chunk_id": "REF_037:0048:a640591452613229"
+          "score": 0.26155177926576506,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_037:0001:5d535e06a0193b59"
         },
         {
           "rank": 5,
           "source_id": "REF_037",
-          "score": 0.2594872514031128,
-          "page_start": 1,
-          "page_end": 2,
-          "chunk_id": "REF_037:0001:5d535e06a0193b59"
+          "score": 0.25867048362169015,
+          "page_start": 33,
+          "page_end": 33,
+          "chunk_id": "REF_037:0048:a640591452613229"
         }
       ]
     },
@@ -492,7 +492,7 @@
         {
           "rank": 1,
           "source_id": "REF_043",
-          "score": 0.2481652533713164,
+          "score": 0.2523417292578068,
           "page_start": 102,
           "page_end": 102,
           "chunk_id": "REF_043:0100:7ab31551f491e9e3"
@@ -500,7 +500,7 @@
         {
           "rank": 2,
           "source_id": "REF_043",
-          "score": 0.23455435869421132,
+          "score": 0.2373822721061752,
           "page_start": 101,
           "page_end": 102,
           "chunk_id": "REF_043:0099:e89a213d3eb66f6c"
@@ -508,7 +508,7 @@
         {
           "rank": 3,
           "source_id": "REF_043",
-          "score": 0.23061579694251158,
+          "score": 0.23482371395316354,
           "page_start": 28,
           "page_end": 29,
           "chunk_id": "REF_043:0044:23743bd0ae796b34"
@@ -516,7 +516,7 @@
         {
           "rank": 4,
           "source_id": "REF_043",
-          "score": 0.22888869529938996,
+          "score": 0.23333197691756435,
           "page_start": 103,
           "page_end": 105,
           "chunk_id": "REF_043:0103:7c7d3d3d22fc7934"
@@ -524,7 +524,7 @@
         {
           "rank": 5,
           "source_id": "REF_043",
-          "score": 0.2123149508403447,
+          "score": 0.21545046381973884,
           "page_start": 105,
           "page_end": 106,
           "chunk_id": "REF_043:0104:3e589b6242b7726d"
@@ -540,7 +540,7 @@
         {
           "rank": 1,
           "source_id": "REF_045",
-          "score": 0.2789253664925614,
+          "score": 0.28002209195169003,
           "page_start": 1,
           "page_end": 1,
           "chunk_id": "REF_045:0000:3801826f5c03f984"
@@ -548,7 +548,7 @@
         {
           "rank": 2,
           "source_id": "REF_045",
-          "score": 0.26284578589202,
+          "score": 0.26226064425466006,
           "page_start": 2,
           "page_end": 3,
           "chunk_id": "REF_045:0002:1ba0d5280a9c8e15"
@@ -556,7 +556,7 @@
         {
           "rank": 3,
           "source_id": "REF_045",
-          "score": 0.23583590921444414,
+          "score": 0.2366009067841428,
           "page_start": 16,
           "page_end": 17,
           "chunk_id": "REF_045:0019:8bdfb262d4871b1e"
@@ -564,7 +564,7 @@
         {
           "rank": 4,
           "source_id": "REF_045",
-          "score": 0.21931417058352493,
+          "score": 0.2207762240545628,
           "page_start": 1,
           "page_end": 2,
           "chunk_id": "REF_045:0001:5c726552e58b7591"
@@ -572,7 +572,7 @@
         {
           "rank": 5,
           "source_id": "REF_045",
-          "score": 0.20202076081696502,
+          "score": 0.20123733676980216,
           "page_start": 4,
           "page_end": 6,
           "chunk_id": "REF_045:0006:d94dafefa53f5be0"
@@ -588,7 +588,7 @@
         {
           "rank": 1,
           "source_id": "REF_046",
-          "score": 0.3208812554527581,
+          "score": 0.31937067649291495,
           "page_start": 1,
           "page_end": 1,
           "chunk_id": "REF_046:0000:cf4af3eea093b8d9"
@@ -596,7 +596,7 @@
         {
           "rank": 2,
           "source_id": "REF_046",
-          "score": 0.31174335469085046,
+          "score": 0.3096512157659238,
           "page_start": 2,
           "page_end": 3,
           "chunk_id": "REF_046:0004:c3006defe109e828"
@@ -604,7 +604,7 @@
         {
           "rank": 3,
           "source_id": "REF_046",
-          "score": 0.3098331496885982,
+          "score": 0.3072562178046339,
           "page_start": 4,
           "page_end": 5,
           "chunk_id": "REF_046:0007:9929ab280dc1aa4a"
@@ -612,7 +612,7 @@
         {
           "rank": 4,
           "source_id": "REF_046",
-          "score": 0.29926176391611886,
+          "score": 0.29801498276454824,
           "page_start": 3,
           "page_end": 4,
           "chunk_id": "REF_046:0005:91ae50ebb694580a"
@@ -620,7 +620,7 @@
         {
           "rank": 5,
           "source_id": "REF_046",
-          "score": 0.28910420255050795,
+          "score": 0.28849889474040236,
           "page_start": 6,
           "page_end": 7,
           "chunk_id": "REF_046:0010:749132327063fa81"
@@ -636,7 +636,7 @@
         {
           "rank": 1,
           "source_id": "REF_047",
-          "score": 0.4057453278491656,
+          "score": 0.40707129985508994,
           "page_start": 1,
           "page_end": 2,
           "chunk_id": "REF_047:0000:fb630937bc518921"
@@ -644,7 +644,7 @@
         {
           "rank": 2,
           "source_id": "REF_047",
-          "score": 0.27186482778262755,
+          "score": 0.2744627780716739,
           "page_start": 3,
           "page_end": 4,
           "chunk_id": "REF_047:0004:f0fccf46f63d28ab"
@@ -652,7 +652,7 @@
         {
           "rank": 3,
           "source_id": "REF_047",
-          "score": 0.26710074589329075,
+          "score": 0.2674585164153474,
           "page_start": 3,
           "page_end": 3,
           "chunk_id": "REF_047:0002:cf1eaa8bddafdca4"
@@ -660,7 +660,7 @@
         {
           "rank": 4,
           "source_id": "REF_047",
-          "score": 0.25689422969542175,
+          "score": 0.25903216101432747,
           "page_start": 7,
           "page_end": 8,
           "chunk_id": "REF_047:0010:e3c0e5b1c5687ad1"
@@ -668,14 +668,158 @@
         {
           "rank": 5,
           "source_id": "REF_047",
-          "score": 0.25280681270184396,
+          "score": 0.2544555312676204,
           "page_start": 3,
           "page_end": 3,
           "chunk_id": "REF_047:0003:797791ffc837cd41"
         }
       ]
+    },
+    {
+      "name": "tilea_new_reference_data",
+      "question": "cerebral biometry in fetal magnetic resonance imaging new reference data Tilea Alberti Adamsbaum",
+      "expected_source_id": "REF_007",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_007",
+          "score": 0.2534932284722685,
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "REF_007:0000:b01fea9a93ca5804"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_007",
+          "score": 0.25275499293137316,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_007:0001:1a12744a84cd381d"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_007",
+          "score": 0.24095392474759358,
+          "page_start": 4,
+          "page_end": 5,
+          "chunk_id": "REF_007:0007:881d6bc847655e3d"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_007",
+          "score": 0.21826364198582107,
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "REF_007:0008:993eb05408031538"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_007",
+          "score": 0.21437519848458947,
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_id": "REF_007:0005:7ebf6f8a4b296a9f"
+        }
+      ]
+    },
+    {
+      "name": "severe_bilateral_ventriculomegaly_review",
+      "question": "isolated severe bilateral ventriculomegaly systematic review meta-analysis neurodevelopmental outcome Carta Kaelin Agten Belcaro Bhide",
+      "expected_source_id": "REF_017",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_017",
+          "score": 0.4765693568403715,
+          "page_start": 33,
+          "page_end": 34,
+          "chunk_id": "REF_017:0019:001d8eea6b0de394"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_017",
+          "score": 0.29517523948723734,
+          "page_start": 32,
+          "page_end": 34,
+          "chunk_id": "REF_017:0018:597f43bfb082f9c0"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_017",
+          "score": 0.29084794639484385,
+          "page_start": 19,
+          "page_end": 22,
+          "chunk_id": "REF_017:0012:a34815fafaf85234"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_017",
+          "score": 0.28748518307151005,
+          "page_start": 1,
+          "page_end": 3,
+          "chunk_id": "REF_017:0000:5271a4159c2d7e0e"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_016",
+          "score": 0.27175285039878666,
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "REF_016:0012:27e2c4d44f96d19f"
+        }
+      ]
+    },
+    {
+      "name": "corpus_callosum_counseling",
+      "question": "counseling in fetal medicine agenesis of the corpus callosum Santo D'Antonio Homfray",
+      "expected_source_id": "REF_033",
+      "passed": true,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source_id": "REF_033",
+          "score": 0.28039026948942086,
+          "page_start": 1,
+          "page_end": 2,
+          "chunk_id": "REF_033:0000:c68b18fce2b0d387"
+        },
+        {
+          "rank": 2,
+          "source_id": "REF_033",
+          "score": 0.24597919594228296,
+          "page_start": 20,
+          "page_end": 23,
+          "chunk_id": "REF_033:0017:c2e2d4e3810e649a"
+        },
+        {
+          "rank": 3,
+          "source_id": "REF_033",
+          "score": 0.23581141511535236,
+          "page_start": 19,
+          "page_end": 21,
+          "chunk_id": "REF_033:0016:048044a189fb3a26"
+        },
+        {
+          "rank": 4,
+          "source_id": "REF_033",
+          "score": 0.23375221672972843,
+          "page_start": 16,
+          "page_end": 19,
+          "chunk_id": "REF_033:0014:dfc1b206f7687901"
+        },
+        {
+          "rank": 5,
+          "source_id": "REF_033",
+          "score": 0.22100798633705215,
+          "page_start": 22,
+          "page_end": 24,
+          "chunk_id": "REF_033:0018:b203b2528c6b9139"
+        }
+      ]
     }
   ],
-  "passed": 14,
+  "passed": 17,
   "failed": 0
 }

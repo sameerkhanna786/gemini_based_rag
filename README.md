@@ -80,6 +80,16 @@ python3 -m fetal_rag fetch-references \
 The fetcher does not bypass paywalls, login walls, or bot-gated publisher pages. Failures are
 recorded in the report so you can add PDFs manually if you have access and permission.
 
+Refresh the ignored numbered-only PDF view before building the example corpus:
+
+```bash
+mkdir -p papers/numbered
+find papers/numbered -maxdepth 1 -type l -name 'REF_*.pdf' -delete
+for f in papers/REF_*.pdf; do
+  ln -sfn "../$(basename "$f")" "papers/numbered/$(basename "$f")"
+done
+```
+
 ## Build The RAG Index
 
 ```bash
@@ -195,12 +205,14 @@ The script sleeps between LLM calls by default to stay friendlier to free-tier r
 Current local reports show:
 
 - 49 numbered references in the manifest
-- 24 PDFs downloaded locally
-- 24 PDFs chunked successfully
-- 618 chunks in the rebuilt TF-IDF index
-- 17,029 TF-IDF vocabulary terms
-- retrieval validation passed 14/14 checks
+- 27 PDFs downloaded locally
+- 27 PDFs chunked successfully
+- 673 chunks in the rebuilt TF-IDF index
+- 17,941 TF-IDF vocabulary terms
+- retrieval validation passed 17/17 checks
 - Gemini grounded QA evaluation passed 5/5 checks
+- 22 references still unresolved because no open PDF was found or the publisher returned
+  non-PDF/403/bot-gated content
 
 Detailed reports:
 

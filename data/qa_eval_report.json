@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-31T16:29:07.593092+00:00",
+  "generated_at": "2026-05-31T19:15:43.445944+00:00",
   "index_dir": "vector_db/fetal_mri",
   "questions": "data/qa_eval_questions.json",
   "retrieval_only": false,
@@ -19,7 +19,7 @@
         "REF_012"
       ],
       "source_pass": true,
-      "answer": "In experimental results on 214 volumes, the reported mean L1 differences for fetal brain MRI linear measurements were 1.55mm for Cerebral Biparietal Diameter (CBD), 1.45mm for Bone Biparietal Diameter (BBD), and 1.23mm for Trans Cerebellum Diameter (TCD) [C3].",
+      "answer": "In experimental results on 214 volumes, the reported mean L1 differences for fetal brain MRI measurements were 1.55mm for Cerebral Biparietal Diameter (CBD), 1.45mm for Bone Biparietal Diameter (BBD), and 1.23mm for Trans Cerebellum Diameter (TCD) [C3].",
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
@@ -41,7 +41,7 @@
         "REF_011"
       ],
       "source_pass": true,
-      "answer": "The midbrain to pons to medulla oblongata area ratio changed from 2:1:1 in the early second trimester to 2:3:2 at the end of pregnancy [C1]. This change was driven mainly by a relative increase in the areal contribution of the pons and a relative decrease in the areal contribution of the midbrain [C1, C2]. The areal contribution of the pons changed significantly from 30.9% to 44.1%, while the midbrain's contribution changed from 41.2% to 28.9% between the first 5 and last 5 evaluated weeks of gestation [C2]. The medulla oblongata's areal contribution remained relatively stable [C2].",
+      "answer": "The midbrain to pons to medulla oblongata area ratio changed from 2:1:1 in the early second trimester to 2:3:2 at the end of pregnancy [C1]. This change reflects a relative increase in the area of the pons and a relative decrease in the area of the midbrain during gestation [C3]. The areal contribution of the pons to the brainstem changed significantly from 30.9% to 44.1%, while the midbrain's contribution changed from 41.2% to 28.9% between the first and last five weeks of gestation [C2]. The medulla oblongata's areal contribution remained relatively stable [C2].",
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
@@ -85,7 +85,7 @@
         "REF_037"
       ],
       "source_pass": true,
-      "answer": "Inclusion of external knowledge increased GPT-4 average accuracy over multi-choice questions from 73.44% to 79.97% [C1].",
+      "answer": "When external knowledge was included, GPT-4's average accuracy on medical multiple-choice questions increased from 73.44% to 79.97% [C1].",
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
@@ -107,7 +107,7 @@
         "REF_018"
       ],
       "source_pass": true,
-      "answer": "In the AI-driven ventriculomegaly classification paper, mild ventriculomegaly is defined as a lateral ventricle atrial width of 10\u201312.5 mm, moderate as 12.5\u201315 mm, and severe as \u226515 mm [C5].",
+      "answer": "Based on the provided literature, the lateral ventricle width thresholds for defining mild, moderate, and severe ventriculomegaly are as follows:\n\n*   **Mild:** 10\u201312.5 mm [C5]\n*   **Moderate:** 12.5\u201315 mm [C5]\n*   **Severe:** \u226515 mm [C5]",
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],

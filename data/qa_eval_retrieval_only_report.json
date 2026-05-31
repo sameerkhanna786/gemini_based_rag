@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-31T16:26:24.906860+00:00",
+  "generated_at": "2026-05-31T19:14:15.209636+00:00",
   "index_dir": "vector_db/fetal_mri",
   "questions": "data/qa_eval_questions.json",
   "retrieval_only": true,
@@ -8,23 +8,22 @@
   "cases": [
     {
       "id": "automatic_linear_measurements",
-      "question": "According to the automatic linear measurements paper, which fetal brain measurements were computed and what mean differences were reported for them?",
+      "question": "In Avisdris et al. automatic linear measurements of the fetal brain on MRI, what mean differences were reported for CBD, BBD, and TCD measurements in the experimental results on 214 volumes?",
       "expected_sources": [
         "REF_012"
       ],
       "retrieved_sources": [
-        "REF_013",
         "REF_012",
         "REF_012",
-        "REF_014",
-        "REF_014",
-        "REF_013"
+        "REF_012",
+        "REF_012"
       ],
       "source_pass": true,
       "answer": "",
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "error": "",
       "passed": true
     },
     {
@@ -46,6 +45,7 @@
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "error": "",
       "passed": true
     },
     {
@@ -67,6 +67,7 @@
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "error": "",
       "passed": true
     },
     {
@@ -88,6 +89,7 @@
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "error": "",
       "passed": true
     },
     {
@@ -109,6 +111,7 @@
       "citation_pass": true,
       "required_term_pass": true,
       "missing_terms": [],
+      "error": "",
       "passed": true
     }
   ]

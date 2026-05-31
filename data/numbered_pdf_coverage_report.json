@@ -1,22 +1,20 @@
 {
-  "generated_at": "2026-05-31T16:25:01.763736+00:00",
+  "generated_at": "2026-05-31T19:13:39.524885+00:00",
   "manifest_path": "data/numbered_reference_manifest.json",
   "pdf_dir": "papers/numbered",
   "index_dir": "vector_db/fetal_mri",
   "reference_count": 49,
-  "pdfs_present": 24,
-  "pdfs_missing": 25,
-  "chunked_pdfs": 24,
+  "pdfs_present": 27,
+  "pdfs_missing": 22,
+  "chunked_pdfs": 27,
   "unchunked_present_pdfs": [],
   "missing_references": [
     "REF_001",
     "REF_005",
-    "REF_007",
     "REF_008",
     "REF_009",
     "REF_010",
     "REF_015",
-    "REF_017",
     "REF_019",
     "REF_020",
     "REF_021",
@@ -28,7 +26,6 @@
     "REF_030",
     "REF_031",
     "REF_032",
-    "REF_033",
     "REF_036",
     "REF_039",
     "REF_044",
@@ -37,7 +34,7 @@
   ],
   "chunking": {
     "strategy_counts": {
-      "sentence_window_v1": 618
+      "sentence_window_v1": 673
     },
     "min_words": 89,
     "max_words": 450,
@@ -46,8 +43,8 @@
     "overlap_words": 80
   },
   "index": {
-    "chunk_count": 618,
-    "vocabulary_size": 17029,
+    "chunk_count": 673,
+    "vocabulary_size": 17941,
     "retrieval_backend": "tfidf"
   },
   "entries": [
@@ -148,13 +145,13 @@
       "doi": "10.1002/uog.6276",
       "pmid": "",
       "pmcid": "",
-      "pdf_status": "missing",
-      "pdf_path": "",
-      "fetch_status": "failed",
-      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.6276: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.6276: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.6276: downloaded content was not a PDF",
-      "chunk_count": 0,
-      "page_start": null,
-      "page_end": null
+      "pdf_status": "present",
+      "pdf_path": "papers/numbered/REF_007.pdf",
+      "fetch_status": "downloaded",
+      "fetch_message": "",
+      "chunk_count": 15,
+      "page_start": 1,
+      "page_end": 9
     },
     {
       "source_id": "REF_008",
@@ -166,7 +163,7 @@
       "pdf_status": "missing",
       "pdf_path": "",
       "fetch_status": "failed",
-      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.26187: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.26187: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.26187: HTTP Error 403: Forbidden",
+      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.26187: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.26187: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.26187: HTTP Error 403: Forbidden",
       "chunk_count": 0,
       "page_start": null,
       "page_end": null
@@ -271,7 +268,7 @@
       "pdf_status": "missing",
       "pdf_path": "",
       "fetch_status": "failed",
-      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.13364: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.13364: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.13364: downloaded content was not a PDF",
+      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.13364: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.13364: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.13364: HTTP Error 403: Forbidden",
       "chunk_count": 0,
       "page_start": null,
       "page_end": null
@@ -298,13 +295,13 @@
       "doi": "10.1002/uog.19038",
       "pmid": "",
       "pmcid": "",
-      "pdf_status": "missing",
-      "pdf_path": "",
-      "fetch_status": "failed",
-      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.19038: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19038: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19038: HTTP Error 403: Forbidden",
-      "chunk_count": 0,
-      "page_start": null,
-      "page_end": null
+      "pdf_status": "present",
+      "pdf_path": "papers/numbered/REF_017.pdf",
+      "fetch_status": "downloaded",
+      "fetch_message": "",
+      "chunk_count": 20,
+      "page_start": 1,
+      "page_end": 34
     },
     {
       "source_id": "REF_018",
@@ -331,7 +328,7 @@
       "pdf_status": "missing",
       "pdf_path": "",
       "fetch_status": "failed",
-      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.19065: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19065: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19065: HTTP Error 403: Forbidden",
+      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.19065: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19065: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.19065: HTTP Error 403: Forbidden",
       "chunk_count": 0,
       "page_start": null,
       "page_end": null
@@ -346,7 +343,7 @@
       "pdf_status": "missing",
       "pdf_path": "",
       "fetch_status": "failed",
-      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.5190: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.5190: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.5190: downloaded content was not a PDF",
+      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.5190: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.5190: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.5190: HTTP Error 403: Forbidden",
       "chunk_count": 0,
       "page_start": null,
       "page_end": null
@@ -376,7 +373,7 @@
       "pdf_status": "missing",
       "pdf_path": "",
       "fetch_status": "failed",
-      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ajmg.c.31398: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/ajmg.c.31398: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/ajmg.c.31398: HTTP Error 403: Forbidden",
+      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ajmg.c.31398: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/ajmg.c.31398: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/ajmg.c.31398: HTTP Error 403: Forbidden",
       "chunk_count": 0,
       "page_start": null,
       "page_end": null
@@ -436,7 +433,7 @@
       "pdf_status": "missing",
       "pdf_path": "",
       "fetch_status": "failed",
-      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.6473: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.6473: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.6473: HTTP Error 403: Forbidden",
+      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.6473: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.6473: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.6473: HTTP Error 403: Forbidden",
       "chunk_count": 0,
       "page_start": null,
       "page_end": null
@@ -466,7 +463,7 @@
       "pdf_status": "missing",
       "pdf_path": "",
       "fetch_status": "failed",
-      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.1787: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.1787: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.1787: HTTP Error 403: Forbidden",
+      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.1787: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.1787: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.1787: HTTP Error 403: Forbidden",
       "chunk_count": 0,
       "page_start": null,
       "page_end": null
@@ -538,13 +535,13 @@
       "doi": "10.1002/uog.12315",
       "pmid": "",
       "pmcid": "",
-      "pdf_status": "missing",
-      "pdf_path": "",
-      "fetch_status": "failed",
-      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/uog.12315: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1002/uog.12315: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/uog.12315: downloaded content was not a PDF",
-      "chunk_count": 0,
-      "page_start": null,
-      "page_end": null
+      "pdf_status": "present",
+      "pdf_path": "papers/numbered/REF_033.pdf",
+      "fetch_status": "downloaded",
+      "fetch_message": "",
+      "chunk_count": 20,
+      "page_start": 1,
+      "page_end": 28
     },
     {
       "source_id": "REF_034",
@@ -720,8 +717,8 @@
       "pmcid": "",
       "pdf_status": "present",
       "pdf_path": "papers/numbered/REF_045.pdf",
-      "fetch_status": "downloaded",
-      "fetch_message": "",
+      "fetch_status": "skipped",
+      "fetch_message": "exists",
       "chunk_count": 25,
       "page_start": 1,
       "page_end": 19
@@ -766,7 +763,7 @@
       "pdf_status": "missing",
       "pdf_path": "",
       "fetch_status": "failed",
-      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1046/j.1469-0705.2001.00409.x: downloaded content was not a PDF; https://onlinelibrary.wiley.com/doi/pdf/10.1046/j.1469-0705.2001.00409.x: downloaded content was not a PDF; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1046/j.1469-0705.2001.00409.x: downloaded content was not a PDF",
+      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1046/j.1469-0705.2001.00409.x: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1046/j.1469-0705.2001.00409.x: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1046/j.1469-0705.2001.00409.x: HTTP Error 403: Forbidden",
       "chunk_count": 0,
       "page_start": null,
       "page_end": null
@@ -781,7 +778,7 @@
       "pdf_status": "missing",
       "pdf_path": "",
       "fetch_status": "failed",
-      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.4524: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.4524: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.4524: downloaded content was not a PDF",
+      "fetch_message": "https://obgyn.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pd.4524: HTTP Error 403: Forbidden; https://onlinelibrary.wiley.com/doi/pdf/10.1002/pd.4524: HTTP Error 403: Forbidden; https://obgyn.onlinelibrary.wiley.com/doi/pdf/10.1002/pd.4524: HTTP Error 403: Forbidden",
       "chunk_count": 0,
       "page_start": null,
       "page_end": null
